@@ -1,6 +1,76 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "days": [
+  {
+   "date": "2026-11-29",
+   "count": 8,
+   "items": [
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217894",
+     "at": "2026-11-29 01:09",
+     "desc": "바이트댄스가 AI 에이전트의 강화학습에 필요한 GPU 자원을 크게 줄이는 오픈소스 도구를 공개했다. 코딩 에이전트 학습 실험에서 기존 방식 대비 GPU 사용 시간을 64%, 학습 샘플을 33% 줄이면서도 모델 성능을 높였다.바이트댄스의 AI 연구 조직 시드(Seed)와 홍콩대학교 공동 연구진은 24일 대형언어모델(LLM)과 장시간 작업을 수행하는 AI…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217893",
+     "at": "2026-11-29 01:20",
+     "desc": "프리즘ML(PrismML)이 270억개 매개변수 규모의 AI 모델을 5.9GB로 압축한 오픈웨이트 모델을 출시했다. 기존 버전과 동일한 용량을 유지하면서도 원본 모델의 99%에 달하는 도구 호출 성능과 90% 수준의 에이전트 코딩 성능을 구현, 개인용 기기에서 AI 에이전트를 실행할 가능성을 높였다.프리즘ML은 24일(현지시간) 공식 블로그를 통해…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "사카나 AI, 30B급 추론 모델 '나마즈 스몰' 공개...웹 검색서 120B 모델 압도",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217892",
+     "at": "2026-11-29 01:38",
+     "desc": "일본의 사카나 AI가 엔비디아의 오픈 모델을 기반으로 웹 검색과 장문서 이해 능력을 강화한 소형 추론 모델을 공개했다. 자체 평가에서 매개변수가 4배 많은 엔비디아 모델의 평균 성능을 넘어섰으며, 기업의 자체 서버에서도 운영할 수 있도록 개발했다.사카나 AI는 25일 공식 블로그를 통해 300억개 매개변수 규모의 추론 모델 '사카나 나마즈…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
+     "url": "https://news.hada.io/topic?id=38021",
+     "at": "2026-11-29 05:50",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "[11월27일] 16세 고등학생도 AI로 수학 난제 해결 주장…이제는 검증이 문제",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217855",
+     "at": "2026-11-28 16:00",
+     "desc": "16세 고등학생이 AI를 활용해 100개 이상의 수학 추측을 해결했다고 주장해 화제입니다. AI의 발전으로 전문 연구자가 아닌 사람도 수학이나 과학 난제에 도전할 수 있게 됐지만, 쏟아지는 연구 결과를 어떻게 검증할지가 새로운 문제로 떠오르고 있습니다.미국의 수학·과학 영재교육 고등학교에 재학 중인 16세 시나 데이비스는 24일(현지시간) X를 통해 올해…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Show GN: cell-mcp - MCP 서버 자동 탐색과 Zero-Copy 데이터 전달을 지원하는 단일 Go 게이트웨이",
+     "url": "https://news.hada.io/topic?id=38043",
+     "at": "2026-11-29 11:13",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "12개월 사이 세 번의 LLM 변곡점: 코딩 에이전트, Fable급 모델, 3D·게임 개발",
+     "url": "https://news.hada.io/topic?id=38004",
+     "at": "2026-11-28 22:42",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "ShellBench - 실제 에이전트 사용 패턴으로 만든 업무형 에이전트 벤치마크",
+     "url": "https://news.hada.io/topic?id=37994",
+     "at": "2026-11-28 17:12",
+     "desc": ""
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "count": 7,
@@ -1186,98 +1256,6 @@
      "title": "No AI Slop 선언문",
      "url": "https://news.hada.io/topic?id=37128",
      "at": "2026-11-14 07:09",
-     "desc": ""
-    }
-   ]
-  },
-  {
-   "date": "2026-11-14",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "ChatGPT 지갑 소개",
-     "url": "https://openai.com/index/introducing-chatgpt-wallet",
-     "at": "2026-11-14 00:00",
-     "desc": "ChatGPT Wallet을 소개합니다. ChatGPT Work, Codex, dots의 상담원이 사용자 승인과 기존 카드 보호 기능을 통해 구매를 완료할 수 있는 안전한 방법입니다.",
-     "title_en": "Introducing ChatGPT Wallet",
-     "desc_en": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "Shield는 기술자가 OpenAI를 통해 기존 포털 작업을 이관하는 데 도움이 됩니다.",
-     "url": "https://openai.com/business/customer-stories/shield",
-     "at": "2026-11-13 17:00",
-     "desc": "Shield는 OpenAI를 사용하여 IT 기술자가 레거시 포털에서 작업을 인계할 수 있도록 지원합니다. Forge 에이전트는 시스템을 탐색하므로 기술자는 자신의 판단이 필요한 문제에 집중할 수 있습니다.",
-     "title_en": "Shield helps technicians hand off legacy portal work with OpenAI",
-     "desc_en": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "개인 재무 인사이트를 얻기 위해 Google 지갑을 Gemini에 연결하세요.",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
-     "at": "2026-11-14 02:00",
-     "desc": "개인 인텔리전스",
-     "title_en": "Connect Google Wallet to Gemini for personal finance insights",
-     "desc_en": "Personal Intelligence"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "앤트로픽, 제조업용 '클로드' 출시…오픈AI와 산업별 AI 시장 경쟁 확대",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217361",
-     "at": "2026-11-14 03:03",
-     "desc": "앤트로픽이 견적 산출과 품질 검사, 설비 고장 분석 등을 지원하는 제조업용 '클로드'를 출시했다. 의료와 금융, 법률에 이어 제조업까지 산업별 AI 제품을 확대하는 것으로, 오픈AI와의 경쟁도 고성능 파운데이션 모델 개발을 넘어 기업의 실제 업무에 AI를 적용하고 매출을 늘리는 분야로 확대되고 있다.앤트로픽은 12일(현지시간) 제조업 전용 플러그인…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "메타, AI 데이터 처리 최대 45배 빠르게 하는 'e-민즈' 공개",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217327",
-     "at": "2026-11-13 03:00",
-     "desc": "메타가 기존 데이터 군집화 알고리즘보다 GPU에서 최대 45배 빠르게 작동하는 'e-민즈(e-means)'를 오픈소스로 공개했다. 대규모 데이터를 비슷한 특성끼리 묶는 데 필요한 연산 시간과 비용을 크게 줄여 AI 검색과 추천 시스템의 구축 효율을 높일 수 있다는 설명이다.메타 연구진은 6일(현지시간) 아카이브에 e-민즈 연구 논문을 공개했다. 기존…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "구글·삼성, AI 안경 시장 출사표… 12월10일 메타와 정식 격돌",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217346",
-     "at": "2026-11-13 08:00",
-     "desc": "메타가 선점했던 AI 안경 시장에 구글과 삼성전자가 가세하면서 경쟁을 예고했다.구글은 삼성전자·젠틀몬스터·와비파커와 협업한 제미나이 기반 '인텔리전트 아이웨어' 라인업을 공개하고 12일(현지 시간)부터 한국과 미국에서 사전 예약판매에 들어 간다고 밝혔다.정식 출시일은 오는 12월10일이다. 젠틀몬스터 컬렉션은 한국과 미국에서, 와비파커 컬렉션은 미국에서만…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "스페이스X·테슬라 합병 협상 진전...이르면 12월 발표",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217367",
-     "at": "2026-11-14 02:37",
-     "desc": "일론 머스크 CEO가 이끄는 스페이스X와 테슬라의 합병 논의가 진전을 보이며 이르면 12월 거래가 발표될 가능성이 제기됐다. 전기차와 로봇, AI, 우주항공 사업을 하나의 기업으로 통합하는 역대 최대 규모의 합병이 현실화할지 주목된다.블룸버그는 12일(현지시간) 정통한 소식통들을 인용해 양사의 이사회와 자문단이 합병 조건과 통합 기업의 지배구조 등을…"
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Show GN: ModelsThatRun - RTX 4090에서 잰 오픈 모델 속도, VRAM, 정확도, 라이선스",
-     "url": "https://news.hada.io/topic?id=37099",
-     "at": "2026-11-13 15:32",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Gemini 4 Hydrogen - 일상적인 코딩과 에이전트 작업을 위한 빠른 실행 모델",
-     "url": "https://news.hada.io/topic?id=37068",
-     "at": "2026-11-13 04:43",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Ace - 내 Mac에서 팀원과 AI 에이전트가 함께 작업하는 코딩 환경",
-     "url": "https://news.hada.io/topic?id=37137",
-     "at": "2026-11-14 09:30",
      "desc": ""
     }
    ]
