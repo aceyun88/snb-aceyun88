@@ -43,7 +43,7 @@ def top_items(font, pad):
     items = []
     items.append(('소개', w('소개', font) + 13 + pad * 2 + 6))          # + 캐럿
     items.append(('기관 의뢰', w('기관 의뢰', font) + 7 + pad * 2 + 7))   # + 금색 점
-    items.append(('PK-PDCA', w('PK-PDCA', font) + pad * 2))
+    items.append(('PK-PDCA', w('PK-PDCA', font) + 13 + pad * 2 + 6))   # + 캐럿(묶음 메뉴)
     items.append(('AI 업무지시서', w('AI 업무지시서', font) + pad * 2))
     items.append(('칼럼·저서', w('칼럼·저서', font) + 13 + pad * 2 + 6))
     return items
