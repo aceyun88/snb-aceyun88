@@ -1,2 +1,5 @@
 # Netlify CLI가 만드는 로컬 상태
 .netlify/
+
+# 스크립트를 돌리면 생기는 파이썬 캐시
+__pycache__/

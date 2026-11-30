@@ -20,6 +20,12 @@
   status = 404
   force = true
 
+# 정적 하위 페이지의 공용 스타일 — 한 번 받으면 하루 동안 기억
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
 # 보안 헤더 — 정적 사이트라 서버 공격면은 없지만, 끼워넣기(iframe)·스니핑·참조 정보 노출을 막는다
 [[headers]]
   for = "/*"

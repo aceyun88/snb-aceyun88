@@ -1,0 +1,22 @@
+{
+  "updated": "2026-11-27",
+  "note": "아티클 허브 목록 데이터. 새 글을 올릴 때 여기 한 줄을 추가하고 articles/index.html 카드와 sitemap.xml을 함께 갱신합니다.",
+  "items": [
+    {
+      "slug": "ai-question-method",
+      "url": "https://socialnbiz.com/articles/ai-question-method/",
+      "title": "AI 질문법 — 같은 AI인데 결과가 다른 이유, 메타인지 4칸과 질문 3문장",
+      "summary": "만드는 값은 내려갔고 확인하는 값은 올라갔습니다. 서울대 「샤로잡다 시즌2」의 설명을 4칸 표와 질문 3문장으로 정리했습니다.",
+      "tags": ["AI 질문법", "메타인지", "AI 리터러시"],
+      "published": "2026-11-27",
+      "modified": "2026-11-27",
+      "image": "/articles/ai-question-method/img/ai-question-method-title.png",
+      "series": "AI 리터러시",
+      "naver_twin": {
+        "status": "draft",
+        "note": "네이버 블로그에는 요약·관점 재해석본을 올리고 이 페이지로 링크한다. 발행 후 URL을 여기에 적는다.",
+        "url": ""
+      }
+    }
+  ]
+}
