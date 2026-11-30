@@ -21,7 +21,8 @@
   {"@context":"https://schema.org","@graph":[
     {"@type":"Person","@id":"https://socialnbiz.com/#person","name":"윤성임","alternateName":"Yun Sung Im","honorificSuffix":"기술창업학박사","jobTitle":"AI융합교육전문가","worksFor":{"@id":"https://socialnbiz.com/#org"},"url":"https://socialnbiz.com/","image":"https://socialnbiz.com/profile-yun-sung-im.jpg","email":"aceyun88@gmail.com","telephone":"+82-10-2777-5004","alumniOf":[{"@type":"CollegeOrUniversity","name":"동국대학교"},{"@type":"CollegeOrUniversity","name":"한성대학교"},{"@type":"CollegeOrUniversity","name":"서울시립대학교"}],"knowsAbout":["생성형 AI","AI 리터러시","AX/DX","AI 에이전트","업무자동화","바이브코딩","디지털마케팅","창업","소상공인","농업","시니어 교육"],"sameAs":["https://bridge.socialnbiz.com/about","https://prompt.socialnbiz.com/"]},
     {"@type":"Organization","@id":"https://socialnbiz.com/#org","name":"소셜앤비즈","alternateName":"Social & Biz","url":"https://socialnbiz.com/","logo":"https://socialnbiz.com/profile-yun-sung-im.jpg","founder":{"@id":"https://socialnbiz.com/#person"},"address":{"@type":"PostalAddress","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR","streetAddress":"황새울로 200번길 36 동부루트빌딩 1015호"},"contactPoint":{"@type":"ContactPoint","telephone":"+82-10-2777-5004","email":"aceyun88@gmail.com","contactType":"강의 문의","availableLanguage":"ko"}},
-    {"@type":"WebSite","@id":"https://socialnbiz.com/#site","url":"https://socialnbiz.com/","name":"소셜앤비즈 · AI융합교육전문가 윤성임","publisher":{"@id":"https://socialnbiz.com/#org"},"inLanguage":"ko"}
+    {"@type":"WebSite","@id":"https://socialnbiz.com/#site","url":"https://socialnbiz.com/","name":"소셜앤비즈 · AI융합교육전문가 윤성임","publisher":{"@id":"https://socialnbiz.com/#org"},"inLanguage":"ko"},
+    {"@type":"Service","@id":"https://socialnbiz.com/#institution-training","name":"기관·기업·소상공인 맞춤 AI 교육·컨설팅 의뢰","serviceType":"AI 리터러시·AI 에이전트·AX 교육 및 컨설팅","provider":{"@id":"https://socialnbiz.com/#org"},"areaServed":{"@type":"Country","name":"대한민국"},"url":"https://socialnbiz.com/#institutions","audience":[{"@type":"Audience","audienceType":"공공기관·대학·도서관"},{"@type":"Audience","audienceType":"소상공인·6차산업·농업인"},{"@type":"Audience","audienceType":"기업·임직원"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"대상별 교육 트랙","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Course","name":"공공기관·대학·도서관 — AI 리터러시·AI 에이전트·시니어 AI 인문학"}},{"@type":"Offer","itemOffered":{"@type":"Course","name":"소상공인·6차산업·농업 — 매출·홍보·실무 AI"}},{"@type":"Offer","itemOffered":{"@type":"Course","name":"기업·임직원 AX — AI 리더십·업무 자동화"}}]}}
   ]}
   </script>
   <style>
@@ -61,8 +62,8 @@
     .logo{flex:none}
     .logo{white-space:nowrap}
     .nav-links a:not(.nav-bridge):hover{background:#EEF3F8}
-    /* 메뉴 항목이 11개라 1400px 아래에서는 글자·여백을 한 단계 줄여 겹치지 않게 한다(2026-09-06) */
-    @media(max-width:1400px){.nav-links{font-size:15px;gap:0}.nav-links a:not(.nav-bridge){padding:8px 8px}.nav .btn-gold{padding:10px 14px;font-size:14.5px}}
+    /* 메뉴 항목이 11개라 1700px 아래에서는 글자·여백을 한 단계 줄여 겹치지 않게 한다(2026-09-06 제정, 2026-11-30 1400→1700으로 넓힘 — 1440·1500·1600에서 로고와 브릿지 메뉴가 겹쳤다) */
+    @media(max-width:1700px){.nav-links{font-size:15px;gap:0}.nav-links a:not(.nav-bridge){padding:8px 8px}.nav .btn-gold{padding:10px 14px;font-size:14.5px}}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:14px 22px;font-weight:900;border:0;cursor:pointer;transition:.2s}
     .btn-primary{background:linear-gradient(135deg,var(--navy),var(--blue));color:white;box-shadow:0 10px 22px rgba(6,27,58,.22)}
     .btn-primary:hover{transform:translateY(-2px)}
@@ -405,6 +406,75 @@
     .ask-ext a:hover,.ask-ext button:hover{background:var(--light)}
     .ask-note{font-size:12px;color:var(--gray)}
     @media(max-width:640px){.ainews,.books{padding:52px 0}.day-list summary{grid-template-columns:1fr;gap:4px}.ask-fab{padding:12px 14px;font-size:14px;bottom:14px;right:14px}.floating{right:14px;bottom:76px}.ask-panel{right:12px;bottom:74px}}
+
+    /* 기관·기업·소상공인 의뢰 — 대상별 3트랙 · 1분 의뢰 동선 · 수의계약 안내 (2026-11-30) */
+    .instit{padding:78px 0;background:#fff;border-top:1px solid var(--line)}
+    .track-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+    .track{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:26px;padding:26px 24px;box-shadow:0 14px 34px rgba(6,27,58,.08);border-top:6px solid var(--c,var(--navy))}
+    .track:nth-child(1){--c:var(--c1)}.track:nth-child(2){--c:var(--c4)}.track:nth-child(3){--c:var(--c2)}
+    .track .t-no{display:inline-flex;align-items:center;font-size:12.5px;font-weight:900;letter-spacing:.1em;color:var(--c);background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:999px;padding:5px 11px;align-self:flex-start}
+    .track h3{margin:14px 0 4px;font-size:22px;line-height:1.3;color:var(--navy);letter-spacing:-.03em;word-break:keep-all}
+    .track .t-sub{margin:0 0 14px;font-size:15.5px;font-weight:800;color:var(--c);line-height:1.5;word-break:keep-all}
+    .track .t-who{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+    .track .t-who li{font-size:13px;font-weight:800;color:#344054;background:var(--light);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+    .track .t-label{font-size:12.5px;font-weight:900;color:var(--gray);letter-spacing:.06em;margin:0 0 6px}
+    .track ul.t-list{margin:0 0 16px;padding:0;list-style:none;display:grid;gap:7px}
+    .track ul.t-list li{position:relative;padding-left:14px;font-size:15.5px;line-height:1.6;color:#344054;word-break:keep-all}
+    .track ul.t-list li::before{content:'';position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--c)}
+    .track ul.t-list li b{color:var(--navy);font-weight:900}
+    .track .t-out{margin-top:auto;background:var(--light);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14.5px;line-height:1.6;color:#344054;word-break:keep-all}
+    .track .t-out b{display:block;font-size:12.5px;letter-spacing:.06em;color:var(--gray);margin-bottom:3px}
+    .instit .fmt{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0 0}
+    .instit .fmt span{font-size:14px;font-weight:800;color:var(--navy);background:var(--light);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+    .who{display:grid;grid-template-columns:190px 1fr;gap:30px;align-items:center;background:#fff;border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:22px;padding:28px 32px;margin-top:34px;box-shadow:0 12px 30px rgba(6,27,58,.07)}
+    .who img{width:100%;height:auto;border-radius:18px;display:block;background:var(--light)}
+    .who h3{margin:0 0 8px;font-size:24px;color:var(--navy);letter-spacing:-.03em}
+    .who h3 small{font-size:14px;font-weight:800;color:var(--gold-ink);margin-left:8px;letter-spacing:0}
+    .who ul{margin:0 0 12px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px}
+    .who ul li{font-size:15.5px;font-weight:800;color:#344054}
+    .who ul li::before{content:'·';color:var(--gold);margin-right:6px;font-weight:900}
+    .who p{margin:0;font-size:15.5px;line-height:1.75;color:var(--gray);word-break:keep-all}
+    .who p a{color:var(--blue);font-weight:800;white-space:nowrap}
+    .req{margin-top:34px;background:linear-gradient(135deg,var(--navy),#0b3b77);border-radius:26px;padding:34px;color:#fff;box-shadow:var(--shadow)}
+    .req .r-tag{display:inline-block;font-size:12px;font-weight:900;letter-spacing:.14em;color:#ffe6b0;background:rgba(255,255,255,.12);border-radius:999px;padding:6px 12px;margin-bottom:12px}
+    .req h3{margin:0 0 10px;font-size:28px;color:#fff;letter-spacing:-.04em}
+    .req > p{margin:0 0 18px;font-size:16.5px;line-height:1.7;color:#dbe7ff;max-width:820px}
+    .req ol{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 22px;padding:0;list-style:none;counter-reset:rq}
+    .req ol li{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:12px 14px;font-size:15px;font-weight:800;color:#fff;line-height:1.45;word-break:keep-all}
+    .req ol li::before{counter-increment:rq;content:counter(rq);display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#231502;font-weight:900;font-size:12.5px;align-items:center;justify-content:center;margin-right:8px;vertical-align:1px}
+    .req-btns{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:10px}
+    .req-btns .btn{width:100%;font-size:16px;padding:16px 18px;text-align:center}
+    .req .r-note{margin:14px 0 0;font-size:13.5px;color:#b9cbe8;line-height:1.6}
+    .req .r-note a{color:#ffe6b0;text-decoration:underline}
+    .req details{margin-top:16px;border-top:1px solid rgba(255,255,255,.16);padding-top:14px}
+    .req summary{cursor:pointer;font-size:14.5px;font-weight:900;color:#ffe6b0}
+    .req textarea{width:100%;min-height:150px;margin-top:10px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.97);color:var(--text);font:inherit;font-size:14.5px;line-height:1.7;padding:12px 14px;resize:vertical}
+    .req .copy-btn{margin-top:8px;background:#fff;color:var(--navy);border:0;border-radius:999px;padding:10px 18px;font-weight:900;font-size:14px;cursor:pointer;font-family:inherit}
+    .b2g{margin-top:30px;background:#fff;border:1px solid var(--line);border-top:5px solid #017A84;border-radius:22px;padding:28px 30px;box-shadow:0 12px 30px rgba(6,27,58,.07)}
+    .b2g h3{margin:0 0 8px;font-size:22px;color:var(--navy);letter-spacing:-.03em}
+    .b2g > p{margin:0 0 16px;font-size:15.5px;color:var(--gray);word-break:keep-all}
+    .b2g-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 22px;margin:0;padding:0;list-style:none}
+    .b2g-grid li{position:relative;padding-left:26px;font-size:15.5px;line-height:1.7;color:#344054;word-break:keep-all}
+    .b2g-grid li::before{content:'✓';position:absolute;left:0;top:0;color:#017A84;font-weight:900}
+    .b2g-grid li b{color:var(--navy)}
+    .b2g .b2g-note{margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:13.5px;color:var(--gray);line-height:1.6}
+    @media(max-width:980px){
+      .instit{padding:56px 0}
+      .track-grid{grid-template-columns:1fr}
+      .who{grid-template-columns:1fr;padding:22px;gap:18px}
+      .who img{max-width:170px}
+      .req{padding:26px 22px}.req h3{font-size:23px}
+      .req ol{grid-template-columns:1fr 1fr}
+      .req-btns{grid-template-columns:1fr}
+      .b2g{padding:22px 20px}
+      .b2g-grid{grid-template-columns:1fr}
+    }
+    /* 좁은 휴대폰에서는 로고·브릿지 메뉴·강의요청 단추가 서로 겹쳤다(2026-11-30 측정). 단추는 아래 떠 있는 단추에 있으니 머리띠에서 빼고, 브릿지 메뉴는 한 단계 줄인다 */
+    @media(max-width:560px){
+      .nav .btn-gold{display:none}
+      .logo{font-size:16px}
+      .nav-bridge{font-size:12px;padding:5px 10px;gap:5px}
+    }
 </style>
   <script>
   /* 글자 크기 — 보통·크게·최대 3단계, 기본은 크게(PK-PDCA 브릿지와 같은 규칙). 기기에 기억한다. 화면 전체를 zoom으로 키워 px 크기 설계를 그대로 쓴다 */
@@ -419,7 +489,7 @@
       <nav class="nav-links">
         <a href="#expertise">전문분야</a>
         <a href="#courses">강의주제</a>
-        <a href="#apply">강의신청</a>
+        <a href="#institutions">기관 의뢰</a>
         <a href="#process">교육방식</a>
         <a href="#events" id="navEvents" hidden>강의·행사</a>
         <a href="#schedule" hidden>교육일정</a>
@@ -456,7 +526,7 @@
           <img src="profile-yun-sung-im.jpg" alt="AI융합교육전문가 윤성임 강사 YUN SUNG IM 프로필 사진" fetchpriority="high" width="874" height="912" />
           <div class="profile-caption">
             <div class="mini">🎓 기술창업학 박사 · 건양사이버대학교 겸임교수</div>
-            <div class="mini">🏢 소셜앤비즈 · 한국AI융합비즈연구소 대표</div>
+            <div class="mini">🏢 소셜앤비즈 · 한국AI융합비즈연구원 대표</div>
             <div class="mini">🤝 (사)기술벤처스타트업협회 · AI융합비즈포럼 부회장</div>
             <div class="mini">✍️ 파이낸스투데이 · 소상공인뉴스 칼럼니스트</div>
           </div>
@@ -469,7 +539,7 @@
         <div class="proof">
           <h3>주요 경력</h3>
           <ul>
-            <li><b>소셜앤비즈 · 한국AI융합비즈연구소 대표</b> (2016~) — 생성형 AI·AX/DX·디지털마케팅 교육과 컨설팅</li>
+            <li><b>소셜앤비즈 · 한국AI융합비즈연구원 대표</b> (2016~) — 생성형 AI·AX/DX·디지털마케팅 교육과 컨설팅</li>
             <li><b>건양사이버대학교 디지털마케팅학과 겸임교수</b> (2025~) — 생성형 AI·데이터 시각화·창업 교과</li>
             <li><b>농협대학교 · 국립목포대학교 · 동국대학교 · 한성대학교 등 외래교수</b> (2015~) — AI·SNS·온라인 마케팅, AI 리터러시 교육</li>
             <li><b>공공기관 · 기업 · 단체 · 소상공인 · 농축산수산업인 · 퇴직자/시니어 맞춤형 실전 교육과 그룹·1:1 AI 코칭</b> (2014~)</li>
@@ -505,6 +575,127 @@
           <div class="feature"><div class="icon">👥</div><h3>비전공자 친화</h3><p>복잡한 AI 개념과 프롬프트 설계를 누구나 이해할 수 있는 언어로 설명</p></div>
           <div class="feature"><div class="icon">🧩</div><h3>맞춤형 커리큘럼</h3><p>공공기관, 기업, 대학, 소상공인 등 대상별 니즈에 맞춘 교육 설계</p></div>
           <div class="feature"><div class="icon">🚀</div><h3>최신 도구 활용</h3><p>ChatGPT, Claude, Gemini, NotebookLM, AI Agent 등 최신 AI 도구 큐레이션</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 기관·기업·소상공인 강의·컨설팅 의뢰 — 대상별 3트랙 · 1분 의뢰 동선 · 수의계약 안내 (2026-11-30) -->
+    <section id="institutions" class="instit">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow">FOR ORGANIZATIONS</div>
+          <h2>기관·기업·소상공인 강의·컨설팅 의뢰</h2>
+          <p>가르칠 대상이 다르면 수업도 달라야 합니다. 공공기관·대학·도서관, 소상공인·농업, 기업 임직원 — 세 갈래 트랙으로 나누어 기관의 목적과 교육생 수준에 맞춰 설계합니다.</p>
+        </div>
+
+        <div class="track-grid">
+          <article class="track">
+            <span class="t-no">TRACK 01 · 공공·교육</span>
+            <h3>공공기관·대학·도서관</h3>
+            <p class="t-sub">AI 리터러시 · AI 에이전트 · 시니어 AI 인문학</p>
+            <ul class="t-who"><li>지자체·공공기관</li><li>대학·평생교육원</li><li>도서관·문화원</li><li>협회·복지관</li></ul>
+            <p class="t-label">이런 수업을 합니다</p>
+            <ul class="t-list">
+              <li><b>AI 리터러시 기초</b> — 생성형 AI가 무엇이고, 무엇을 믿고 무엇을 의심해야 하는지</li>
+              <li><b>공공 업무에 쓰는 AI</b> — 보도자료·공문·회의록·정책자료 요약과 초안</li>
+              <li><b>AI 에이전트 실무</b> — 조사·자료 정리 같은 반복 업무를 맡기는 법</li>
+              <li><b>시니어 AI 인문학</b> — 퇴직자·중장년의 경험과 노하우에 AI를 붙이는 수업</li>
+              <li><b>교사·강사·평생교육 담당자</b> — 수업안·교재·평가 문항 만들기</li>
+            </ul>
+            <div class="t-out"><b>수업 뒤에 남는 것</b>기관 업무에 그대로 쓰는 프롬프트와 점검표, 교육생이 직접 만든 산출물</div>
+          </article>
+
+          <article class="track">
+            <span class="t-no">TRACK 02 · 소상공인·농업</span>
+            <h3>소상공인·6차산업·농업</h3>
+            <p class="t-sub">매출 · 홍보 · 실무 AI</p>
+            <ul class="t-who"><li>소상공인·자영업자</li><li>농업인·농협</li><li>농업기술센터</li><li>6차산업·체험농장</li><li>전통시장·상인회</li></ul>
+            <p class="t-label">이런 수업을 합니다</p>
+            <ul class="t-list">
+              <li><b>가게·상품 홍보 콘텐츠</b> — 소개글, 사진 보정, 릴스·숏폼 대본</li>
+              <li><b>블로그·인스타·스마트스토어</b> — 검색에 걸리는 글쓰기와 상세페이지</li>
+              <li><b>매출·고객 읽기</b> — 매출표와 리뷰를 AI로 정리해 다음 달 계획 세우기</li>
+              <li><b>견적·안내문·서식</b> — 자주 쓰는 문서를 템플릿으로 만들어 두기</li>
+              <li><b>농산물·체험 프로그램</b> — 시기별 판매 문구와 예약 안내</li>
+            </ul>
+            <div class="t-out"><b>수업 뒤에 남는 것</b>우리 가게·농장 전용 홍보 문구 세트와 한 달 게시 일정표</div>
+          </article>
+
+          <article class="track">
+            <span class="t-no">TRACK 03 · 기업·임직원</span>
+            <h3>기업·임직원 AX</h3>
+            <p class="t-sub">AI 리더십 · 업무 자동화</p>
+            <ul class="t-who"><li>중견·중소기업</li><li>관리자·팀장</li><li>공기업·공공법인</li><li>스타트업</li></ul>
+            <p class="t-label">이런 수업을 합니다</p>
+            <ul class="t-list">
+              <li><b>AI 리더십 워크숍</b> — 무엇을 AI에 맡기고 무엇을 사람이 승인할지 정하기</li>
+              <li><b>직무별 생성형 AI 실무</b> — 영업·인사·재무·생산의 문서와 보고</li>
+              <li><b>업무 자동화와 에이전트</b> — 반복 업무를 흐름으로 바꿔 맡기기</li>
+              <li><b>보고 품질 표준화</b> — 부서마다 다른 보고서를 같은 규격으로</li>
+              <li><b>AI 거버넌스·보안</b> — 사내 규칙, 개인정보와 저작권 점검</li>
+            </ul>
+            <div class="t-out"><b>수업 뒤에 남는 것</b>부서별 AI 활용 과제와 실행 순서를 담은 적용 로드맵</div>
+          </article>
+        </div>
+        <div class="fmt"><span>2시간 특강</span><span>반나절·1일 실습</span><span>4~8주 정규 과정</span><span>관리자 워크숍</span><span>찾아가는 교육</span><span>온라인(Zoom) 진행</span></div>
+
+        <div class="who">
+          <img src="profile-yun-sung-im.jpg" alt="윤성임 박사 프로필 사진" width="874" height="912" loading="lazy" />
+          <div>
+            <h3>강사 소개 — 윤성임 <small>기술창업학 박사</small></h3>
+            <ul>
+              <li>소셜앤비즈 대표</li>
+              <li>한국AI융합비즈연구원 대표</li>
+              <li>건양사이버대학교 겸임교수</li>
+              <li>AI 리터러시·AI 인문학 강사 코치</li>
+            </ul>
+            <p>생성형 AI와 AI 에이전트, AI 리터러시, 시니어 AI 인문학을 현장 실습 중심으로 가르칩니다. 공공기관·기업·대학·도서관·농업 현장에서 교육해 온 경험으로, 교육생 손에 결과물이 남는 수업을 설계합니다. <a href="#career">이력과 전문성 더 보기 ›</a></p>
+          </div>
+        </div>
+
+        <div class="req" id="request">
+          <span class="r-tag">1분 의뢰</span>
+          <h3>네 가지만 적어 보내주시면 됩니다</h3>
+          <p>기관명과 담당자, 희망 주제, 일정과 인원, 예산대 — 이 네 가지만 있으면 어떤 수업으로 채울지 함께 정리해 회신드립니다.</p>
+          <ol>
+            <li>기관명·담당자</li>
+            <li>희망 주제(트랙)</li>
+            <li>일정·대상 인원</li>
+            <li>예산대</li>
+          </ol>
+          <div class="req-btns">
+            <a class="btn btn-gold" href="https://forms.gle/zseFvFP8LaFWBUG29" target="_blank" rel="noopener">출강 요청서 작성 (1분)</a>
+            <a class="btn btn-outline" href="tel:01027775004">전화 010-2777-5004</a>
+            <a class="btn btn-outline" href="mailto:aceyun88@gmail.com?subject=기관 강의·컨설팅 의뢰&amp;body=기관명:%0A담당자 성함/직함:%0A연락처:%0A희망 주제(트랙):%0A희망 일정:%0A교육 대상 및 인원:%0A예산대:%0A문의 내용:%0A">메일 초안 열기</a>
+          </div>
+          <p class="r-note">요청서와 메일은 새 창에서 열립니다. 보내주신 내용은 강의 검토와 회신 목적으로만 씁니다. <a href="/privacy">개인정보처리방침</a></p>
+          <details>
+            <summary>문자·카카오톡으로 보낼 때 쓰는 문구 보기</summary>
+            <textarea id="reqTpl" readonly aria-label="의뢰 문구">안녕하세요. 강의를 의뢰드립니다.
+기관명:
+담당자 성함/직함:
+연락처:
+희망 주제(트랙):
+희망 일정:
+교육 대상 및 인원:
+예산대:
+문의 내용:</textarea>
+            <button type="button" class="copy-btn" id="reqCopy">문구 복사</button>
+          </details>
+        </div>
+
+        <div class="b2g">
+          <h3>공공기관 수의계약·B2G 협업 안내</h3>
+          <p>지자체·공공기관 담당자분이 계약까지 한 번에 진행하실 수 있도록 서류와 절차를 맞춰 드립니다.</p>
+          <ul class="b2g-grid">
+            <li><b>계약 서류</b> — 견적서, 강의계획서, 제안서, 사업자등록증·통장사본 등 요청하신 서류를 갖춰 보냅니다.</li>
+            <li><b>수의계약 근거</b> — 지방계약법 시행령 제25조에 따라 추정가격 2천만 원 이하 용역은 수의계약이 가능하고, 같은 법 시행령 제30조에 따라 여성기업은 5천만 원 이하 1인 견적 수의계약 대상입니다.</li>
+            <li><b>여성기업확인서</b> — 소셜앤비즈는 중소벤처기업부 여성기업확인서 발급을 준비하고 있습니다. 발급이 끝나면 확인서 사본을 함께 보내드리고, 공공기관 여성기업 제품 구매 실적에 잡히도록 안내드립니다.</li>
+            <li><b>조달 등록</b> — 나라장터(G2B)·학교장터(S2B) 등록을 순서대로 준비하고 있습니다. 그 전이라도 기관과 직접 견적·계약은 가능합니다.</li>
+            <li><b>교육 뒤 서류</b> — 결과보고, 수료 명단, 만족도 정리가 필요하시면 함께 준비합니다.</li>
+            <li><b>사업장</b> — 소셜앤비즈(개인사업자) · 경기 성남시 분당구 황새울로 200번길 36 동부루트빌딩 1015호</li>
+          </ul>
+          <p class="b2g-note">제도와 기준은 시점에 따라 달라질 수 있습니다. 계약 전에 기관 담당자와 다시 확인하며, 확인되지 않은 내용은 안내하지 않습니다.</p>
         </div>
       </div>
     </section>
@@ -1154,6 +1345,18 @@
       out.innerHTML = html;
       out.querySelectorAll('[data-copy]').forEach(b => b.onclick = () => { navigator.clipboard && navigator.clipboard.writeText(b.dataset.copy).then(() => { b.textContent = '복사되었습니다 — 제미나이·클로드 창에 붙여 넣으세요'; }); });
     }
+  })();
+  </script>
+  <script>
+  /* 1분 의뢰 문구 복사 — 문자·카카오톡으로 그대로 붙여 넣을 수 있게 */
+  (function(){
+    var b = document.getElementById('reqCopy'), t = document.getElementById('reqTpl');
+    if(!b || !t) return;
+    b.onclick = function(){
+      var done = function(){ b.textContent = '복사되었습니다'; setTimeout(function(){ b.textContent = '문구 복사'; }, 1800); };
+      var fallback = function(){ try{ t.select(); t.setSelectionRange(0, t.value.length); document.execCommand('copy'); done(); }catch(e){ b.textContent = '길게 눌러 직접 복사해 주세요'; } };
+      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t.value).then(done, fallback); } else { fallback(); }
+    };
   })();
   </script>
 </body>
