@@ -1,6 +1,906 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "posts": [
+  {
+   "date": "2026-11-30",
+   "label": "2026년 11월 5주",
+   "title": "와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원",
+   "count": 41,
+   "topics": [
+    {
+     "key": "agent",
+     "name": "AI 에이전트·자동화",
+     "count": 22,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=217924",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-30",
+       "desc": "AI 전문 와포(대표 노두호)가 웹 검색부터 쇼핑, 예약, 문서 작성, 코딩까지 자연어 명령으로 처리하는 AI 브라우저를 선보였다.와포는 AI 에이전트를 탑재한 '스노피 브라우저(SnowPea Browser)'를 출시했다고 30일 밝혔다.스노피는 사용자가 자연어로 명령하면 여러 웹사이트를 직접 탐색하고 필요한 정보를 수집·비교·분석해 결과물을 작성한다. 기",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=217904",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-30",
+       "desc": "텐센트가 LLM의 추론 속도를 높이는 투기적 디코딩(Speculative Decoding) 기술 'DFly2'를 오픈소스로 공개했다. 기존 모델의 연산 정보를 재사용해 GPU 메모리 부담을 줄이는 것이 핵심으로, 긴 문맥을 처리하는 AI 에이전트의 추론 속도를 높이고 운영 비용을 줄일 수 있다.텐센트는 25일 X를 통해 희소 어텐션 구조를 적용한 AI 모델",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=217893",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-29",
+       "desc": "프리즘ML(PrismML)이 270억개 매개변수 규모의 AI 모델을 5.9GB로 압축한 오픈웨이트 모델을 출시했다. 기존 버전과 동일한 용량을 유지하면서도 원본 모델의 99%에 달하는 도구 호출 성능과 90% 수준의 에이전트 코딩 성능을 구현, 개인용 기기에서 AI 에이전트를 실행할 가능성을 높였다.프리즘ML은 24일(현지시간) 공식 블로그를 통해 '터너리",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=217894",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-29",
+       "desc": "바이트댄스가 AI 에이전트의 강화학습에 필요한 GPU 자원을 크게 줄이는 오픈소스 도구를 공개했다. 코딩 에이전트 학습 실험에서 기존 방식 대비 GPU 사용 시간을 64%, 학습 샘플을 33% 줄이면서도 모델 성능을 높였다.바이트댄스의 AI 연구 조직 시드(Seed)와 홍콩대학교 공동 연구진은 24일 대형언어모델(LLM)과 장시간 작업을 수행하는 AI 에이",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "래블업, 로컬AI PC 앱 '에이아이고 2.0' 출시",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=217872",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-28",
+       "desc": "AI 인프라 솔루션 전문 래블업(대표 신정규)이 개인 PC에서 AI 모델과 에이전트를 직접 실행할 수 있는 로컬 AI 데스크톱 앱 '에이아이고(AI:GO) 2.0'을 출시했다.AI:GO 2.0은 언어·비전·이미지·음성 로컬 AI 모델을 하나의 앱에서 구동한다. 올해 1월 CES 2026에서 '백엔드.AI:GO'로 공개한 제품명을 'AI:GO'로 정립한 것으",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI 에이전트·자동화",
+       "title": "앤트로픽, MCP 서버에 '스킬' 도입…에이전트에 업무 노하우 전달",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01TlBXbWhOcVNILUtwQnJoNUNpOFRPaW1RT1pXWjJxQVFFNGpRVmt2ZERaVVBITGNMT0ZQWFh4bTNvRlc3X19RTEVWNTFKR1pNQ2t4bGRyRnAzNV9zeTFzY0ZWTWxGNDVDWnc?oc=5",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-27",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "mvanhorn/last30days-skill",
+       "url": "https://github.com/mvanhorn/last30days-skill",
+       "source": "Python",
+       "note": "4,898 stars (이번 주)",
+       "at": "",
+       "desc": "Reddit, X, YouTube, HN, Polymarket 및 웹 전반에 걸쳐 모든 주제를 조사한 다음 근거 있는 요약을 생성하는 AI 에이전트 스킬",
+       "desc_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "kajisho5/ffmpeg-skill",
+       "url": "https://github.com/kajisho5/ffmpeg-skill",
+       "source": "Python",
+       "note": "3,016 stars (이번 주)",
+       "at": "",
+       "desc": "코딩 에이전트를 위한 로컬 동영상 편집기: Claude Code, Cursor 및 Codex용 기계 판독 가능 계약 및 MCP 서버가 포함된 42개의 FFmpeg 도구. 자르기, 자막, 리프레임, 음량, 플랫폼 내보내기. 클라우드도, API 키도 필요 없습니다.",
+       "desc_en": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "google-labs-code/stitch-skills",
+       "url": "https://github.com/google-labs-code/stitch-skills",
+       "source": "TypeScript",
+       "note": "2,387 stars (이번 주)",
+       "at": "",
+       "desc": "Stitch MCP 서버와 함께 작동하도록 설계된 에이전트 스킬 라이브러리입니다. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다.",
+       "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "n8n-io/nod",
+       "url": "https://github.com/n8n-io/nod",
+       "source": "TypeScript",
+       "note": "2,065 stars (이번 주)",
+       "at": "",
+       "desc": "자체 컴퓨터를 갖춘 오픈 소스 개인 에이전트. 청구서를 추적하고, 통화를 준비하고, 실제 웹사이트에서 체험을 취소하며, 조치를 취하기 전에 사용자에게 확인을 요청합니다. 선택한 모델로 사용자의 기기에서 실행됩니다. n8n 제공.",
+       "desc_en": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n."
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "alibaba/open-code-review",
+       "url": "https://github.com/alibaba/open-code-review",
+       "source": "Go",
+       "note": "1,958 stars (이번 주)",
+       "at": "",
+       "desc": "알리바바의 규모에서 안전하고 빠르고 효율적이며 실전 검증을 거쳤습니다. 하이브리드 아키텍처 코드 검토 도구: 결정적 파이프라인 + LLM 에이전트, 정확한 라인 수준의 코멘트, 내장된 다국어 규칙 세트(NPE, 스레드 안전성, XSS, SQL 주입), OpenAI 및 Anthropic 호환.",
+       "desc_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "meta/astryx",
+       "url": "https://github.com/meta/astryx",
+       "source": "TypeScript",
+       "note": "1,803 stars (이번 주)",
+       "at": "",
+       "desc": "완전히 맞춤 설정이 가능하고 상담원 사용에 적합한 오픈 소스 디자인 시스템",
+       "desc_en": "An open source design system that's fully customizable and agent ready"
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "GoogleChrome/modern-web-guidance-src",
+       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+       "source": "TypeScript",
+       "note": "1,662 stars (이번 주)",
+       "at": "",
+       "desc": "최신 웹 모범 사례를 반영하여 코딩 에이전트를 최신 상태로 유지하세요.",
+       "desc_en": "Keep your coding agent up to date with the latest web best practices"
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "obsidianmd/obsidian-skills",
+       "url": "https://github.com/obsidianmd/obsidian-skills",
+       "source": "Shell",
+       "note": "1,465 stars (이번 주)",
+       "at": "",
+       "desc": "에이전트에게 Obsidian과 Markdown, Bases, JSON Canvas를 포함한 개방형 형식을 사용하도록 가르치세요.",
+       "desc_en": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "AI 덕분에 셀프 호스팅이 다시 즐거워졌다",
+       "url": "https://news.hada.io/topic?id=37928",
+       "source": "GeekNews",
+       "note": "14 points",
+       "at": "2026-11-27",
+       "desc": "기존 서비스를 유지하는 데 그쳤던 개인 셀프 호스팅 환경에서 AI 코딩 에이전트 가 설정 변경과 실험의 수고를 줄이면서, 새로운 기술과 서비스를 시도하는 재미가 되살아남 Git 저장소 로 관리하던 Docker Compose 파일과 스크립트를 AI와 함께 수정하고, 익숙하지 않았던 NixOS와 Debian 기반 bootc 이미지까지 활용 범위를 넓힘 Renovate가 업데이트 PR을 만들고…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "Ternary Bonsai 2.5 27B - 5.9GB 크기를 유지하며 에이전트 코딩을 강화한 로컬 AI 모델",
+       "url": "https://news.hada.io/topic?id=37796",
+       "source": "GeekNews",
+       "note": "10 points",
+       "at": "2026-11-25",
+       "desc": "PrismML이 Qwen3.8 27B 기반 Ternary Bonsai 2.5 27B 를 공개함. 이전 버전의 5.9GB 모델 크기 를 유지하면서 에이전트 코딩, 여러 턴에 걸친 도구 사용, 다단계 작업 실행을 강화함 연속된 도구 호출에서 결과 해석, 실패 시 대응, 작업 목표 유지 능력을 개선하고 과도한 추론과 반복 루프 를 줄임. PrismML에 따르면 이전 버전보다 적은 턴과 토큰으로…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "Show GN: agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버",
+       "url": "https://news.hada.io/topic?id=38055",
+       "source": "GeekNews",
+       "note": "7 points",
+       "at": "2026-11-29",
+       "desc": "Claude Code 같은 AI 에이전트가 카카오톡 데스크톱 앱(Windows·macOS)의 방을 읽고 메시지를 보내게 해 주는 CLI이자 MCP 서버입니다. pipx 로 설치하고 방을 등록한 뒤 \"주식방 오늘 대화 요약해서 나한테 보내줘\" 처럼 말로 시키면 됩니다. 만든 이유 단톡방이 많아 밀린 대화를 따라가기 어려워서, 에이전트에게 요약·검색·답장을 맡기고 싶었습니다. 할 수 있는 일…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "AI보다 잘하는 일이 하나는 있어야 한다",
+       "url": "https://news.hada.io/topic?id=38090",
+       "source": "GeekNews",
+       "note": "5 points",
+       "at": "2026-11-30",
+       "desc": "AI가 코드를 저렴하게 작성하는 시대에는 같은 일을 AI에 맡겼을 때보다 내가 더 잘할 수 있는 일이 무엇인지 가 엔지니어의 가치를 가름함 고난도 전문 기술만으로 우위를 유지하기는 어려우며, 현재 더 주목할 영역은 코드베이스에 대한 깊은 이해 와 기술 커뮤니케이션 임 코딩 에이전트는 시스템 맥락을 몰라 기존 기능을 재구현하거나 불필요한 방어 코드를 추가하므로, 이를 잡아내고 에이전트에 자신…",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "[AI리더의 서가] AI 엔지니어를 위한 트랜스포머",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=217873",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-30",
+       "desc": "AI 엔지니어를 위한 트랜스포머니콜 쾨니히슈타인 | 한빛미디어2026년 11월 30일추천이유저자는 토큰화와 어텐션 같은 핵심 원리에서 출발하여 시계열, 비전, 이미지 생성, 오디오 등 다양한 도메인에 트랜스포머를 적용하는 방법을 실제 코드와 함께 보여줍니다. 멀티 에이전트 아키텍처 설계부터 최적화와 배포까지 실무 중심으로 다루어 언어 모델을 넘어 AI 시스",
+       "desc_en": ""
+      },
+      {
+       "platform": "마이크로소프트 · 코파일럿",
+       "title": "코파일럿은 업무 운영체제로, 에이전트는 비용까지 관리",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rNFc1WjBNNjd3cVRxenppZGNTWFZLTDlDNmVZYmRLVGRQWjhMNWo4b2pvdHM3S2k3b1JNTElyV0FKb256NENheA?oc=5",
+       "source": "플래텀(Platum)",
+       "note": "",
+       "at": "2026-11-27",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "네이버 · 국내 AI",
+       "title": "SKT·KT·LG유플·네이버, AI 에이전트가 건 고객센터 상담 막는다",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51N0NwMFp2TzBtbHMtd05DWE00QTdjMG13eF9zZWRwQkJTazBHWVc1UFJtcUxCN0NoZ3hyaHJ5Y01fTkRmTTE3NWIwRDFqV1RJODhwbzNB?oc=5",
+       "source": "지디넷코리아",
+       "note": "",
+       "at": "2026-11-24",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI 에이전트·자동화",
+       "title": "OWASP 코리아 데이, 집단지성으로 푼 AI 에이전트 보안",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtWWo0dU4xbHlOYi1sNXpaYkVjb2JwTWRZQmtxc2l6T0xqWFNHNUV1MHdWaFVjWnhGa1ZKNWVGc3NHUzNaRnIxcVZVUFlfY0ZWV3N2OWJzWEFhXzZxS3JtQTA3WDVqM1l5WEQw?oc=5",
+       "source": "보안뉴스",
+       "note": "",
+       "at": "2026-11-28",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "image",
+     "name": "이미지·영상·음성 생성",
+     "count": 4,
+     "items": [
+      {
+       "platform": "이미지·영상 생성",
+       "title": "네이버클라우드, 행정망에 이미지 생성 AI 도입",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIeGExeU4zS0FkSHRuczBCNk5VMHBFdWdsVEhHeW9JZktBMlJ6ZTdTamcyaDRZcG5FdUF6ZDE0NHM5WjZ0X2ZHWjhXS0JvbUJQRWNSX2tpSGhjZ05B?oc=5",
+       "source": "뉴스핌",
+       "note": "",
+       "at": "2026-11-26",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "드위치, '2026 ACDC'서 AI 개인정보 보호 솔루션 소개",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=217926",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-30",
+       "desc": "AI 기반 개인정보 처리 전문 드위치(대표 이태석)는 12월1~2일 그랜드 인터컨티넨탈 서울 파르나스에서 열리는 '2026 ACDC(AI Cyber Defense Contest)'에 참가한다고 밝혔다.이번 행사에서는 영상과 이미지의 개인정보를 자동으로 비식별화하는 '피아노(PIANO) v2.0'과 정형 데이터 가명처리 및 합성 데이터 생성 솔루션 '포르테(",
+       "desc_en": ""
+      },
+      {
+       "platform": "OpenAI · 챗GPT",
+       "title": "오픈AI, 챗GPT에 'GPT-6.2 솔' 탑재…지시 수행·이미지 이해 강화",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnWlFQaWR3emNqdkpOU2taQWQ3Vms0YzhSZEdiRkx4c2ZDV3lPb0RWTlJ1V1JFQU52RUZHcFdwX19QNkZLd0pqbnRPZHNrY1pDVC03OVFMeFQyTk9qaHJWV3BFVlM1VkkyWnc?oc=5",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-24",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "이미지·영상 생성",
+       "title": "누구나 포스터·카드뉴스 만든다…네이버클라우드, 행정망서 이미지 생성 AI 활용",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaNWoxc0owTldlSEplSmJLaUdOa00xQVJnUVZLb0xQWE1TQUdfaThjM2JmMnVZdm0tRl9XNjlDOWEzZ3NPblhSRmpwNmcydkJOSEFwQ3ZYTlJkS1JIeWM4cGlxdVR6M2tKcm1kYXllNWM3NWlTNGfSAWZBVV95cUxPOWQtN0VfYkZPT0tmcnNQR1NVU1NzTUpEdVBNNm1Rd2lhZmlyQV9aOFRHYkVTTWlGc0pXUUs2MEJoeFV3eHlCWFlvcUxGS0phdEN2VWVlZ00tQlR0RGdpeW1HVm8xSHc?oc=5",
+       "source": "동아일보",
+       "note": "",
+       "at": "2026-11-26",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "gemini",
+     "name": "제미나이·구글",
+     "count": 4,
+     "items": [
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "Google DeepCrossAttention, 같은 모델 품질에 필요한 학습 시간을 최대 3분의 1로 단축",
+       "url": "https://news.hada.io/topic?id=37987",
+       "source": "GeekNews",
+       "note": "5 points",
+       "at": "2026-11-28",
+       "desc": "DeepCrossAttention(DCA) 은 트랜스포머의 잔차 연결을 바꿔, 각 레이어가 지금 처리 중인 토큰에 필요한 정보를 이전 레이어에서 골라 가져오게 함 기존 잔차 연결은 앞선 레이어의 출력을 같은 비중으로 더함. DCA는 토큰마다 레이어별 가중치를 달리해 초기 레이어의 세밀한 정보가 희석되는 문제를 줄임 C4와 LM1B 언어 모델링 실험에서 표준 트랜스포머가 쓴 훈련 스텝의…",
+       "desc_en": ""
+      },
+      {
+       "platform": "구글 · 제미나이",
+       "title": "‘큰 형님’ 구글의 귀환 … 제미나이 네온·무료 비서 태스크 “꽤 쓸만하네”",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54M3BCc1dtN05KLWlUcEp4OUlKX3dRUlhpWkhhb2wyaVc0MWQxa3ZxTkhMV2EwTklkaVUyZWdDSUpYdGgyQUkwUjhyeE1VNnZQSVE?oc=5",
+       "source": "매일경제",
+       "note": "",
+       "at": "2026-11-26",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "구글 · 제미나이",
+       "title": "명지대, 청년 대상 ‘구글 제미나이 아카데미’ 개최",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5bzBIVTA1OEZEMVhrX2NyV3RJNE1XajNCRTRZdTNQbUpZazNqUDlpV0ZRa2h1ZXVIVmtRa2hpM0phQUdxUkw1UmJHZXZTemdueWc3WU5B?oc=5",
+       "source": "중앙일보",
+       "note": "",
+       "at": "2026-11-25",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "퍼플렉시티 · AI 검색",
+       "title": "구글, AI 검색에 월렛·드라이브 연결…결제 내역·개인 문서까지 활용",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTZFNPSVFVME1aRk9jNkR3WExrSDlfQ0RYTGQ3RmpETnBGaVVYeEVmQTRlZEw2VXJGNUlKQW56aTZtbHlERmhrVmY0elBfVzdEU29uUE9OWHZxWHFGZkROV2JIZ3lhVWtUOXc?oc=5",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-24",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "search",
+     "name": "AI 검색·퍼플렉시티",
+     "count": 2,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "사카나 AI, 30B급 추론 모델 '나마즈 스몰' 공개...웹 검색서 120B 모델 압도",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=217892",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-29",
+       "desc": "일본의 사카나 AI가 엔비디아의 오픈 모델을 기반으로 웹 검색과 장문서 이해 능력을 강화한 소형 추론 모델을 공개했다. 자체 평가에서 매개변수가 4배 많은 엔비디아 모델의 평균 성능을 넘어섰으며, 기업의 자체 서버에서도 운영할 수 있도록 개발했다.사카나 AI는 25일 공식 블로그를 통해 300억개 매개변수 규모의 추론 모델 '사카나 나마즈 스몰(Sakana",
+       "desc_en": ""
+      },
+      {
+       "platform": "퍼플렉시티 · AI 검색",
+       "title": "홈페이지 제작부터 AI 검색까지…카페24, 로컬 매장 DX 지원",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aMXhnMUQ2Wi1jeElXcTRTT01QbHdCMlpSVTRsaXhhczVBelE3UUxSYTBhTjdmX1dqVWJWTVZTTzB3TC1Qd2p1aU1fMzdCQQ?oc=5",
+       "source": "전자신문",
+       "note": "",
+       "at": "2026-11-25",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "coding",
+     "name": "바이브 코딩·개발 도구",
+     "count": 1,
+     "items": [
+      {
+       "platform": "앤트로픽 · 클로드",
+       "title": "자동 승인 한 번에 비밀번호까지... 클로드 코드 설정 파일 1122개서 비밀 값 무더기 노출",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aSlRCcmRKbmFMd0VINUtxSHY2YXAxbzQ5RXpoMW9LVG1KQmhqa1plR1ZHeUxVOUlfT2k1UTJRRjBzU283cHRvdFM4VVgtYVRpMGdwVFUxT3VrMG84SmJ2dTJBVV85SWpwelVB?oc=5",
+       "source": "보안뉴스",
+       "note": "",
+       "at": "2026-11-24",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "chatgpt",
+     "name": "챗GPT·OpenAI",
+     "count": 1,
+     "items": [
+      {
+       "platform": "OpenAI · 챗GPT",
+       "title": "“30만원으로 일본 여행 짜줘” 했더니 “옥상에서 환생”…챗GPT 정말 이렇게 답할까",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmTGlMNWk0UmJEcHdocFFEX2JjTVBBbE1Kem4wTE01LTdDMW9tLW9mSjZaT2FwWkl3QzJsWlBxeTlYX25iU2p6OEgtZWRjT194cjlFUnNQdmVrLUpHaWc?oc=5",
+       "source": "주간경향",
+       "note": "",
+       "at": "2026-11-23",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "claude",
+     "name": "클로드·앤트로픽",
+     "count": 1,
+     "items": [
+      {
+       "platform": "앤트로픽 · 클로드",
+       "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wV1duLUVtUkVHNFVjQ1V3RXF0Q0lZM3RYZTd0amFIczY0TUJLSHJjTTlrT3R5dTZlSnBWWUFnN1RDWTZWcGdkZXo1SEtXcWlXTE9TMVdWbXV2WV9YZV9mRmJaelhCUTlvNXc?oc=5",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-11-29",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "korea",
+     "name": "국내 AI·네이버",
+     "count": 1,
+     "items": [
+      {
+       "platform": "네이버 · 국내 AI",
+       "title": "네이버, AI 팩토리 구축 속도…수익성도 잡을까",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxWWtrZnA5ZjU3UjcyOHBYOFYyVnN5LVBiUG5uTUNUTEQzQlZEcHpkWklRNkV0WDRoUzdCM0lpd3Z1LTR4OHI3d3oxbklkQ0phdnFpeEV0M2h4QQ?oc=5",
+       "source": "한국경제",
+       "note": "",
+       "at": "2026-11-29",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "work",
+     "name": "업무 활용·생산성",
+     "count": 1,
+     "items": [
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "오픈 소스에서 월 반복 매출 2만 달러까지: EmailEngine의 여정",
+       "url": "https://news.hada.io/topic?id=37804",
+       "source": "GeekNews",
+       "note": "21 points",
+       "at": "2026-11-25",
+       "desc": "이메일 계정을 REST API로 다루는 EmailEngine 은 무료 오픈소스와 선택적 상업용 라이선스 판매에서 사용에 유료 구독이 필요한 소스 공개형 소프트웨어 로 전환한 뒤, 월 반복 매출 2만 달러에 도달함 고객들은 AGPL 대신 MIT 라이선스를 쓰는 데에는 거의 돈을 내지 않았지만 , 이미 업무에 쓰던 소프트웨어를 계속 사용하고 업데이트받는 데에는 비용을 지불함 전환 전 1년 반…",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "other",
+     "name": "그 밖의 AI 소식",
+     "count": 4,
+     "items": [
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "평가는 AI 엔지니어링에서 가장 과소평가된 역량이다",
+       "url": "https://news.hada.io/topic?id=37745",
+       "source": "GeekNews",
+       "note": "25 points",
+       "at": "2026-11-24",
+       "desc": "모델이나 프롬프트를 바꿨을 때 실제로 개선됐는지 판단하려면 , 평가 지표보다 실제 실패 사례 분석부터 시작해야 함. 운영 기록 100개 이상에서 실패를 분류하고 가장 빈번한 문제부터 평가함 입력과 기대 결과, 평가 기준을 담은 기준 데이터셋을 버전 관리 해야 함. 합성 데이터도 사용자 유형, 질문 의도, 난도와 경계 조건을 조합해 만들어야 비슷한 예시만 반복되는 일을 피할 수 있음 결정론적…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+       "url": "https://news.hada.io/topic?id=38029",
+       "source": "GeekNews",
+       "note": "11 points",
+       "at": "2026-11-29",
+       "desc": "게임 개발 경험이 없던 Optima Arch 김민 대표 가 AI로 첫 게임 《슬롯바운드》를 만들어, 개발 시작 392일 만에 스팀에 직접 출시 함 3×3 슬롯을 돌려 유닛을 소환 하고, 유닛을 합쳐 키운 군대로 몰려오는 적을 막는 오토배틀러 디펜스 게임 코드는 대부분 AI가 작성했고, 개발자는 직접 플레이, 자동 테스트, 스크린샷 검사 로 결과를 확인함. 데모부터 출시 전까지 10번, 출시…",
+       "desc_en": ""
+      },
+      {
+       "platform": "조코딩 IT뉴스 라이브 (유튜브)",
+       "title": "IT뉴스 - 암호 체계 무너진다, 오픈AI 천재 투자자의 예측, Opus 5.6 루머, 앤트로픽 타사 연구 방해, MAGI-2, 수능 폐지 등",
+       "url": "https://www.youtube.com/watch?v=huYs2GbAZmQ",
+       "source": "조코딩",
+       "note": "3.3만 · 스트리밍 시간: 15시간 전",
+       "at": "",
+       "desc": "한 주의 AI·IT 소식을 라이브로 짚어 주는 방송. 제목의 항목이 그 주 다룬 주제다.",
+       "desc_en": ""
+      },
+      {
+       "platform": "마이크로소프트 · 코파일럿",
+       "title": "윈도우11 대전환, AI에 PC 제어권 넘기며 플랫폼 격리 강화",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jVXY0WWw5NUFnbURtc2h3S2NoQmFUeW5xcE4xLXpyVlB1bE54RmpzS0pTUWQtZEUyOW9ZUHpzUnFOQnJXR0tUM3hvX3Z3VWc?oc=5",
+       "source": "바이라인네트워크",
+       "note": "",
+       "at": "2026-11-27",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "platform": "조코딩 IT뉴스 라이브 (유튜브)",
+     "title": "IT뉴스 - 암호 체계 무너진다, 오픈AI 천재 투자자의 예측, Opus 5.6 루머, 앤트로픽 타사 연구 방해, MAGI-2, 수능 폐지 등",
+     "url": "https://www.youtube.com/watch?v=huYs2GbAZmQ",
+     "source": "조코딩",
+     "note": "3.3만 · 스트리밍 시간: 15시간 전",
+     "at": "",
+     "desc": "한 주의 AI·IT 소식을 라이브로 짚어 주는 방송. 제목의 항목이 그 주 다룬 주제다.",
+     "topic": "other"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "mvanhorn/last30days-skill",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "source": "Python",
+     "note": "4,898 stars (이번 주)",
+     "at": "",
+     "desc": "Reddit, X, YouTube, HN, Polymarket 및 웹 전반에 걸쳐 모든 주제를 조사한 다음 근거 있는 요약을 생성하는 AI 에이전트 스킬",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "kajisho5/ffmpeg-skill",
+     "url": "https://github.com/kajisho5/ffmpeg-skill",
+     "source": "Python",
+     "note": "3,016 stars (이번 주)",
+     "at": "",
+     "desc": "코딩 에이전트를 위한 로컬 동영상 편집기: Claude Code, Cursor 및 Codex용 기계 판독 가능 계약 및 MCP 서버가 포함된 42개의 FFmpeg 도구. 자르기, 자막, 리프레임, 음량, 플랫폼 내보내기. 클라우드도, API 키도 필요 없습니다.",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "google-labs-code/stitch-skills",
+     "url": "https://github.com/google-labs-code/stitch-skills",
+     "source": "TypeScript",
+     "note": "2,387 stars (이번 주)",
+     "at": "",
+     "desc": "Stitch MCP 서버와 함께 작동하도록 설계된 에이전트 스킬 라이브러리입니다. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다.",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "n8n-io/nod",
+     "url": "https://github.com/n8n-io/nod",
+     "source": "TypeScript",
+     "note": "2,065 stars (이번 주)",
+     "at": "",
+     "desc": "자체 컴퓨터를 갖춘 오픈 소스 개인 에이전트. 청구서를 추적하고, 통화를 준비하고, 실제 웹사이트에서 체험을 취소하며, 조치를 취하기 전에 사용자에게 확인을 요청합니다. 선택한 모델로 사용자의 기기에서 실행됩니다. n8n 제공.",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "alibaba/open-code-review",
+     "url": "https://github.com/alibaba/open-code-review",
+     "source": "Go",
+     "note": "1,958 stars (이번 주)",
+     "at": "",
+     "desc": "알리바바의 규모에서 안전하고 빠르고 효율적이며 실전 검증을 거쳤습니다. 하이브리드 아키텍처 코드 검토 도구: 결정적 파이프라인 + LLM 에이전트, 정확한 라인 수준의 코멘트, 내장된 다국어 규칙 세트(NPE, 스레드 안전성, XSS, SQL 주입), OpenAI 및 Anthropic 호환.",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "meta/astryx",
+     "url": "https://github.com/meta/astryx",
+     "source": "TypeScript",
+     "note": "1,803 stars (이번 주)",
+     "at": "",
+     "desc": "완전히 맞춤 설정이 가능하고 상담원 사용에 적합한 오픈 소스 디자인 시스템",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "GoogleChrome/modern-web-guidance-src",
+     "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+     "source": "TypeScript",
+     "note": "1,662 stars (이번 주)",
+     "at": "",
+     "desc": "최신 웹 모범 사례를 반영하여 코딩 에이전트를 최신 상태로 유지하세요.",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "obsidianmd/obsidian-skills",
+     "url": "https://github.com/obsidianmd/obsidian-skills",
+     "source": "Shell",
+     "note": "1,465 stars (이번 주)",
+     "at": "",
+     "desc": "에이전트에게 Obsidian과 Markdown, Bases, JSON Canvas를 포함한 개방형 형식을 사용하도록 가르치세요.",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "평가는 AI 엔지니어링에서 가장 과소평가된 역량이다",
+     "url": "https://news.hada.io/topic?id=37745",
+     "source": "GeekNews",
+     "note": "25 points",
+     "at": "2026-11-24",
+     "desc": "모델이나 프롬프트를 바꿨을 때 실제로 개선됐는지 판단하려면 , 평가 지표보다 실제 실패 사례 분석부터 시작해야 함. 운영 기록 100개 이상에서 실패를 분류하고 가장 빈번한 문제부터 평가함 입력과 기대 결과, 평가 기준을 담은 기준 데이터셋을 버전 관리 해야 함. 합성 데이터도 사용자 유형, 질문 의도, 난도와 경계 조건을 조합해 만들어야 비슷한 예시만 반복되는 일을 피할 수 있음 결정론적…",
+     "topic": "other"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "오픈 소스에서 월 반복 매출 2만 달러까지: EmailEngine의 여정",
+     "url": "https://news.hada.io/topic?id=37804",
+     "source": "GeekNews",
+     "note": "21 points",
+     "at": "2026-11-25",
+     "desc": "이메일 계정을 REST API로 다루는 EmailEngine 은 무료 오픈소스와 선택적 상업용 라이선스 판매에서 사용에 유료 구독이 필요한 소스 공개형 소프트웨어 로 전환한 뒤, 월 반복 매출 2만 달러에 도달함 고객들은 AGPL 대신 MIT 라이선스를 쓰는 데에는 거의 돈을 내지 않았지만 , 이미 업무에 쓰던 소프트웨어를 계속 사용하고 업데이트받는 데에는 비용을 지불함 전환 전 1년 반…",
+     "topic": "work"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "AI 덕분에 셀프 호스팅이 다시 즐거워졌다",
+     "url": "https://news.hada.io/topic?id=37928",
+     "source": "GeekNews",
+     "note": "14 points",
+     "at": "2026-11-27",
+     "desc": "기존 서비스를 유지하는 데 그쳤던 개인 셀프 호스팅 환경에서 AI 코딩 에이전트 가 설정 변경과 실험의 수고를 줄이면서, 새로운 기술과 서비스를 시도하는 재미가 되살아남 Git 저장소 로 관리하던 Docker Compose 파일과 스크립트를 AI와 함께 수정하고, 익숙하지 않았던 NixOS와 Debian 기반 bootc 이미지까지 활용 범위를 넓힘 Renovate가 업데이트 PR을 만들고…",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+     "url": "https://news.hada.io/topic?id=38029",
+     "source": "GeekNews",
+     "note": "11 points",
+     "at": "2026-11-29",
+     "desc": "게임 개발 경험이 없던 Optima Arch 김민 대표 가 AI로 첫 게임 《슬롯바운드》를 만들어, 개발 시작 392일 만에 스팀에 직접 출시 함 3×3 슬롯을 돌려 유닛을 소환 하고, 유닛을 합쳐 키운 군대로 몰려오는 적을 막는 오토배틀러 디펜스 게임 코드는 대부분 AI가 작성했고, 개발자는 직접 플레이, 자동 테스트, 스크린샷 검사 로 결과를 확인함. 데모부터 출시 전까지 10번, 출시…",
+     "topic": "other"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "Ternary Bonsai 2.5 27B - 5.9GB 크기를 유지하며 에이전트 코딩을 강화한 로컬 AI 모델",
+     "url": "https://news.hada.io/topic?id=37796",
+     "source": "GeekNews",
+     "note": "10 points",
+     "at": "2026-11-25",
+     "desc": "PrismML이 Qwen3.8 27B 기반 Ternary Bonsai 2.5 27B 를 공개함. 이전 버전의 5.9GB 모델 크기 를 유지하면서 에이전트 코딩, 여러 턴에 걸친 도구 사용, 다단계 작업 실행을 강화함 연속된 도구 호출에서 결과 해석, 실패 시 대응, 작업 목표 유지 능력을 개선하고 과도한 추론과 반복 루프 를 줄임. PrismML에 따르면 이전 버전보다 적은 턴과 토큰으로…",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "Show GN: agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버",
+     "url": "https://news.hada.io/topic?id=38055",
+     "source": "GeekNews",
+     "note": "7 points",
+     "at": "2026-11-29",
+     "desc": "Claude Code 같은 AI 에이전트가 카카오톡 데스크톱 앱(Windows·macOS)의 방을 읽고 메시지를 보내게 해 주는 CLI이자 MCP 서버입니다. pipx 로 설치하고 방을 등록한 뒤 \"주식방 오늘 대화 요약해서 나한테 보내줘\" 처럼 말로 시키면 됩니다. 만든 이유 단톡방이 많아 밀린 대화를 따라가기 어려워서, 에이전트에게 요약·검색·답장을 맡기고 싶었습니다. 할 수 있는 일…",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "AI보다 잘하는 일이 하나는 있어야 한다",
+     "url": "https://news.hada.io/topic?id=38090",
+     "source": "GeekNews",
+     "note": "5 points",
+     "at": "2026-11-30",
+     "desc": "AI가 코드를 저렴하게 작성하는 시대에는 같은 일을 AI에 맡겼을 때보다 내가 더 잘할 수 있는 일이 무엇인지 가 엔지니어의 가치를 가름함 고난도 전문 기술만으로 우위를 유지하기는 어려우며, 현재 더 주목할 영역은 코드베이스에 대한 깊은 이해 와 기술 커뮤니케이션 임 코딩 에이전트는 시스템 맥락을 몰라 기존 기능을 재구현하거나 불필요한 방어 코드를 추가하므로, 이를 잡아내고 에이전트에 자신…",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "Google DeepCrossAttention, 같은 모델 품질에 필요한 학습 시간을 최대 3분의 1로 단축",
+     "url": "https://news.hada.io/topic?id=37987",
+     "source": "GeekNews",
+     "note": "5 points",
+     "at": "2026-11-28",
+     "desc": "DeepCrossAttention(DCA) 은 트랜스포머의 잔차 연결을 바꿔, 각 레이어가 지금 처리 중인 토큰에 필요한 정보를 이전 레이어에서 골라 가져오게 함 기존 잔차 연결은 앞선 레이어의 출력을 같은 비중으로 더함. DCA는 토큰마다 레이어별 가중치를 달리해 초기 레이어의 세밀한 정보가 희석되는 문제를 줄임 C4와 LM1B 언어 모델링 실험에서 표준 트랜스포머가 쓴 훈련 스텝의…",
+     "topic": "gemini"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217924",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-30",
+     "desc": "AI 전문 와포(대표 노두호)가 웹 검색부터 쇼핑, 예약, 문서 작성, 코딩까지 자연어 명령으로 처리하는 AI 브라우저를 선보였다.와포는 AI 에이전트를 탑재한 '스노피 브라우저(SnowPea Browser)'를 출시했다고 30일 밝혔다.스노피는 사용자가 자연어로 명령하면 여러 웹사이트를 직접 탐색하고 필요한 정보를 수집·비교·분석해 결과물을 작성한다. 기",
+     "topic": "agent"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217904",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-30",
+     "desc": "텐센트가 LLM의 추론 속도를 높이는 투기적 디코딩(Speculative Decoding) 기술 'DFly2'를 오픈소스로 공개했다. 기존 모델의 연산 정보를 재사용해 GPU 메모리 부담을 줄이는 것이 핵심으로, 긴 문맥을 처리하는 AI 에이전트의 추론 속도를 높이고 운영 비용을 줄일 수 있다.텐센트는 25일 X를 통해 희소 어텐션 구조를 적용한 AI 모델",
+     "topic": "agent"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "사카나 AI, 30B급 추론 모델 '나마즈 스몰' 공개...웹 검색서 120B 모델 압도",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217892",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-29",
+     "desc": "일본의 사카나 AI가 엔비디아의 오픈 모델을 기반으로 웹 검색과 장문서 이해 능력을 강화한 소형 추론 모델을 공개했다. 자체 평가에서 매개변수가 4배 많은 엔비디아 모델의 평균 성능을 넘어섰으며, 기업의 자체 서버에서도 운영할 수 있도록 개발했다.사카나 AI는 25일 공식 블로그를 통해 300억개 매개변수 규모의 추론 모델 '사카나 나마즈 스몰(Sakana",
+     "topic": "search"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217893",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-29",
+     "desc": "프리즘ML(PrismML)이 270억개 매개변수 규모의 AI 모델을 5.9GB로 압축한 오픈웨이트 모델을 출시했다. 기존 버전과 동일한 용량을 유지하면서도 원본 모델의 99%에 달하는 도구 호출 성능과 90% 수준의 에이전트 코딩 성능을 구현, 개인용 기기에서 AI 에이전트를 실행할 가능성을 높였다.프리즘ML은 24일(현지시간) 공식 블로그를 통해 '터너리",
+     "topic": "agent"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217894",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-29",
+     "desc": "바이트댄스가 AI 에이전트의 강화학습에 필요한 GPU 자원을 크게 줄이는 오픈소스 도구를 공개했다. 코딩 에이전트 학습 실험에서 기존 방식 대비 GPU 사용 시간을 64%, 학습 샘플을 33% 줄이면서도 모델 성능을 높였다.바이트댄스의 AI 연구 조직 시드(Seed)와 홍콩대학교 공동 연구진은 24일 대형언어모델(LLM)과 장시간 작업을 수행하는 AI 에이",
+     "topic": "agent"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "래블업, 로컬AI PC 앱 '에이아이고 2.0' 출시",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217872",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-28",
+     "desc": "AI 인프라 솔루션 전문 래블업(대표 신정규)이 개인 PC에서 AI 모델과 에이전트를 직접 실행할 수 있는 로컬 AI 데스크톱 앱 '에이아이고(AI:GO) 2.0'을 출시했다.AI:GO 2.0은 언어·비전·이미지·음성 로컬 AI 모델을 하나의 앱에서 구동한다. 올해 1월 CES 2026에서 '백엔드.AI:GO'로 공개한 제품명을 'AI:GO'로 정립한 것으",
+     "topic": "agent"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "드위치, '2026 ACDC'서 AI 개인정보 보호 솔루션 소개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217926",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-30",
+     "desc": "AI 기반 개인정보 처리 전문 드위치(대표 이태석)는 12월1~2일 그랜드 인터컨티넨탈 서울 파르나스에서 열리는 '2026 ACDC(AI Cyber Defense Contest)'에 참가한다고 밝혔다.이번 행사에서는 영상과 이미지의 개인정보를 자동으로 비식별화하는 '피아노(PIANO) v2.0'과 정형 데이터 가명처리 및 합성 데이터 생성 솔루션 '포르테(",
+     "topic": "image"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "[AI리더의 서가] AI 엔지니어를 위한 트랜스포머",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217873",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-30",
+     "desc": "AI 엔지니어를 위한 트랜스포머니콜 쾨니히슈타인 | 한빛미디어2026년 11월 30일추천이유저자는 토큰화와 어텐션 같은 핵심 원리에서 출발하여 시계열, 비전, 이미지 생성, 오디오 등 다양한 도메인에 트랜스포머를 적용하는 방법을 실제 코드와 함께 보여줍니다. 멀티 에이전트 아키텍처 설계부터 최적화와 배포까지 실무 중심으로 다루어 언어 모델을 넘어 AI 시스",
+     "topic": "agent"
+    },
+    {
+     "platform": "OpenAI · 챗GPT",
+     "title": "오픈AI, 챗GPT에 'GPT-6.2 솔' 탑재…지시 수행·이미지 이해 강화",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnWlFQaWR3emNqdkpOU2taQWQ3Vms0YzhSZEdiRkx4c2ZDV3lPb0RWTlJ1V1JFQU52RUZHcFdwX19QNkZLd0pqbnRPZHNrY1pDVC03OVFMeFQyTk9qaHJWV3BFVlM1VkkyWnc?oc=5",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-24",
+     "desc": "",
+     "topic": "image"
+    },
+    {
+     "platform": "OpenAI · 챗GPT",
+     "title": "“30만원으로 일본 여행 짜줘” 했더니 “옥상에서 환생”…챗GPT 정말 이렇게 답할까",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmTGlMNWk0UmJEcHdocFFEX2JjTVBBbE1Kem4wTE01LTdDMW9tLW9mSjZaT2FwWkl3QzJsWlBxeTlYX25iU2p6OEgtZWRjT194cjlFUnNQdmVrLUpHaWc?oc=5",
+     "source": "주간경향",
+     "note": "",
+     "at": "2026-11-23",
+     "desc": "",
+     "topic": "chatgpt"
+    },
+    {
+     "platform": "앤트로픽 · 클로드",
+     "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wV1duLUVtUkVHNFVjQ1V3RXF0Q0lZM3RYZTd0amFIczY0TUJLSHJjTTlrT3R5dTZlSnBWWUFnN1RDWTZWcGdkZXo1SEtXcWlXTE9TMVdWbXV2WV9YZV9mRmJaelhCUTlvNXc?oc=5",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-29",
+     "desc": "",
+     "topic": "claude"
+    },
+    {
+     "platform": "앤트로픽 · 클로드",
+     "title": "자동 승인 한 번에 비밀번호까지... 클로드 코드 설정 파일 1122개서 비밀 값 무더기 노출",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aSlRCcmRKbmFMd0VINUtxSHY2YXAxbzQ5RXpoMW9LVG1KQmhqa1plR1ZHeUxVOUlfT2k1UTJRRjBzU283cHRvdFM4VVgtYVRpMGdwVFUxT3VrMG84SmJ2dTJBVV85SWpwelVB?oc=5",
+     "source": "보안뉴스",
+     "note": "",
+     "at": "2026-11-24",
+     "desc": "",
+     "topic": "coding"
+    },
+    {
+     "platform": "구글 · 제미나이",
+     "title": "‘큰 형님’ 구글의 귀환 … 제미나이 네온·무료 비서 태스크 “꽤 쓸만하네”",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54M3BCc1dtN05KLWlUcEp4OUlKX3dRUlhpWkhhb2wyaVc0MWQxa3ZxTkhMV2EwTklkaVUyZWdDSUpYdGgyQUkwUjhyeE1VNnZQSVE?oc=5",
+     "source": "매일경제",
+     "note": "",
+     "at": "2026-11-26",
+     "desc": "",
+     "topic": "gemini"
+    },
+    {
+     "platform": "구글 · 제미나이",
+     "title": "명지대, 청년 대상 ‘구글 제미나이 아카데미’ 개최",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5bzBIVTA1OEZEMVhrX2NyV3RJNE1XajNCRTRZdTNQbUpZazNqUDlpV0ZRa2h1ZXVIVmtRa2hpM0phQUdxUkw1UmJHZXZTemdueWc3WU5B?oc=5",
+     "source": "중앙일보",
+     "note": "",
+     "at": "2026-11-25",
+     "desc": "",
+     "topic": "gemini"
+    },
+    {
+     "platform": "마이크로소프트 · 코파일럿",
+     "title": "코파일럿은 업무 운영체제로, 에이전트는 비용까지 관리",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rNFc1WjBNNjd3cVRxenppZGNTWFZLTDlDNmVZYmRLVGRQWjhMNWo4b2pvdHM3S2k3b1JNTElyV0FKb256NENheA?oc=5",
+     "source": "플래텀(Platum)",
+     "note": "",
+     "at": "2026-11-27",
+     "desc": "",
+     "topic": "agent"
+    },
+    {
+     "platform": "마이크로소프트 · 코파일럿",
+     "title": "윈도우11 대전환, AI에 PC 제어권 넘기며 플랫폼 격리 강화",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jVXY0WWw5NUFnbURtc2h3S2NoQmFUeW5xcE4xLXpyVlB1bE54RmpzS0pTUWQtZEUyOW9ZUHpzUnFOQnJXR0tUM3hvX3Z3VWc?oc=5",
+     "source": "바이라인네트워크",
+     "note": "",
+     "at": "2026-11-27",
+     "desc": "",
+     "topic": "other"
+    },
+    {
+     "platform": "퍼플렉시티 · AI 검색",
+     "title": "구글, AI 검색에 월렛·드라이브 연결…결제 내역·개인 문서까지 활용",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTZFNPSVFVME1aRk9jNkR3WExrSDlfQ0RYTGQ3RmpETnBGaVVYeEVmQTRlZEw2VXJGNUlKQW56aTZtbHlERmhrVmY0elBfVzdEU29uUE9OWHZxWHFGZkROV2JIZ3lhVWtUOXc?oc=5",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-24",
+     "desc": "",
+     "topic": "gemini"
+    },
+    {
+     "platform": "퍼플렉시티 · AI 검색",
+     "title": "홈페이지 제작부터 AI 검색까지…카페24, 로컬 매장 DX 지원",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aMXhnMUQ2Wi1jeElXcTRTT01QbHdCMlpSVTRsaXhhczVBelE3UUxSYTBhTjdmX1dqVWJWTVZTTzB3TC1Qd2p1aU1fMzdCQQ?oc=5",
+     "source": "전자신문",
+     "note": "",
+     "at": "2026-11-25",
+     "desc": "",
+     "topic": "search"
+    },
+    {
+     "platform": "네이버 · 국내 AI",
+     "title": "SKT·KT·LG유플·네이버, AI 에이전트가 건 고객센터 상담 막는다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51N0NwMFp2TzBtbHMtd05DWE00QTdjMG13eF9zZWRwQkJTazBHWVc1UFJtcUxCN0NoZ3hyaHJ5Y01fTkRmTTE3NWIwRDFqV1RJODhwbzNB?oc=5",
+     "source": "지디넷코리아",
+     "note": "",
+     "at": "2026-11-24",
+     "desc": "",
+     "topic": "agent"
+    },
+    {
+     "platform": "네이버 · 국내 AI",
+     "title": "네이버, AI 팩토리 구축 속도…수익성도 잡을까",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxWWtrZnA5ZjU3UjcyOHBYOFYyVnN5LVBiUG5uTUNUTEQzQlZEcHpkWklRNkV0WDRoUzdCM0lpd3Z1LTR4OHI3d3oxbklkQ0phdnFpeEV0M2h4QQ?oc=5",
+     "source": "한국경제",
+     "note": "",
+     "at": "2026-11-29",
+     "desc": "",
+     "topic": "korea"
+    },
+    {
+     "platform": "이미지·영상 생성",
+     "title": "네이버클라우드, 행정망에 이미지 생성 AI 도입",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIeGExeU4zS0FkSHRuczBCNk5VMHBFdWdsVEhHeW9JZktBMlJ6ZTdTamcyaDRZcG5FdUF6ZDE0NHM5WjZ0X2ZHWjhXS0JvbUJQRWNSX2tpSGhjZ05B?oc=5",
+     "source": "뉴스핌",
+     "note": "",
+     "at": "2026-11-26",
+     "desc": "",
+     "topic": "image"
+    },
+    {
+     "platform": "이미지·영상 생성",
+     "title": "누구나 포스터·카드뉴스 만든다…네이버클라우드, 행정망서 이미지 생성 AI 활용",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaNWoxc0owTldlSEplSmJLaUdOa00xQVJnUVZLb0xQWE1TQUdfaThjM2JmMnVZdm0tRl9XNjlDOWEzZ3NPblhSRmpwNmcydkJOSEFwQ3ZYTlJkS1JIeWM4cGlxdVR6M2tKcm1kYXllNWM3NWlTNGfSAWZBVV95cUxPOWQtN0VfYkZPT0tmcnNQR1NVU1NzTUpEdVBNNm1Rd2lhZmlyQV9aOFRHYkVTTWlGc0pXUUs2MEJoeFV3eHlCWFlvcUxGS0phdEN2VWVlZ00tQlR0RGdpeW1HVm8xSHc?oc=5",
+     "source": "동아일보",
+     "note": "",
+     "at": "2026-11-26",
+     "desc": "",
+     "topic": "image"
+    },
+    {
+     "platform": "AI 에이전트·자동화",
+     "title": "OWASP 코리아 데이, 집단지성으로 푼 AI 에이전트 보안",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtWWo0dU4xbHlOYi1sNXpaYkVjb2JwTWRZQmtxc2l6T0xqWFNHNUV1MHdWaFVjWnhGa1ZKNWVGc3NHUzNaRnIxcVZVUFlfY0ZWV3N2OWJzWEFhXzZxS3JtQTA3WDVqM1l5WEQw?oc=5",
+     "source": "보안뉴스",
+     "note": "",
+     "at": "2026-11-28",
+     "desc": "",
+     "topic": "agent"
+    },
+    {
+     "platform": "AI 에이전트·자동화",
+     "title": "앤트로픽, MCP 서버에 '스킬' 도입…에이전트에 업무 노하우 전달",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01TlBXbWhOcVNILUtwQnJoNUNpOFRPaW1RT1pXWjJxQVFFNGpRVmt2ZERaVVBITGNMT0ZQWFh4bTNvRlc3X19RTEVWNTFKR1pNQ2t4bGRyRnAzNV9zeTFzY0ZWTWxGNDVDWnc?oc=5",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-11-27",
+     "desc": "",
+     "topic": "agent"
+    }
+   ]
+  },
   {
    "date": "2026-11-23",
    "label": "2026년 11월 4주",
