@@ -20,7 +20,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Person","@id":"https://socialnbiz.com/#person","name":"윤성임","alternateName":"Yun Sung Im","honorificSuffix":"기술창업학박사","jobTitle":"AI융합교육전문가","worksFor":{"@id":"https://socialnbiz.com/#org"},"url":"https://socialnbiz.com/","image":"https://socialnbiz.com/profile-yun-sung-im.jpg","email":"aceyun88@gmail.com","telephone":"+82-10-2777-5004","alumniOf":[{"@type":"CollegeOrUniversity","name":"동국대학교"},{"@type":"CollegeOrUniversity","name":"한성대학교"},{"@type":"CollegeOrUniversity","name":"서울시립대학교"}],"knowsAbout":["생성형 AI","AI 리터러시","AX/DX","AI 에이전트","업무자동화","바이브코딩","디지털마케팅","창업","소상공인","농업","시니어 교육"],"sameAs":["https://bridge.socialnbiz.com/about","https://prompt.socialnbiz.com/"]},
-    {"@type":"Organization","@id":"https://socialnbiz.com/#org","name":"소셜앤비즈","alternateName":"Social & Biz","url":"https://socialnbiz.com/","logo":"https://socialnbiz.com/profile-yun-sung-im.jpg","founder":{"@id":"https://socialnbiz.com/#person"},"address":{"@type":"PostalAddress","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR","streetAddress":"황새울로 200번길 36 동부루트빌딩 1015호"},"contactPoint":{"@type":"ContactPoint","telephone":"+82-10-2777-5004","email":"aceyun88@gmail.com","contactType":"강의 문의","availableLanguage":"ko"}},
+    {"@type":"Organization","@id":"https://socialnbiz.com/#org","name":"소셜앤비즈","alternateName":"Social & Biz","url":"https://socialnbiz.com/","logo":"https://socialnbiz.com/profile-yun-sung-im.jpg","founder":{"@id":"https://socialnbiz.com/#person"},"address":{"@type":"PostalAddress","addressLocality":"구로구","addressRegion":"서울특별시","addressCountry":"KR","streetAddress":"디지털로 288, 2층 209-A236호"},"contactPoint":{"@type":"ContactPoint","telephone":"+82-10-2777-5004","email":"aceyun88@gmail.com","contactType":"강의 문의","availableLanguage":"ko"}},
     {"@type":"WebSite","@id":"https://socialnbiz.com/#site","url":"https://socialnbiz.com/","name":"소셜앤비즈 · AI융합교육전문가 윤성임","publisher":{"@id":"https://socialnbiz.com/#org"},"inLanguage":"ko"},
     {"@type":"Service","@id":"https://socialnbiz.com/#institution-training","name":"기관·기업·소상공인 맞춤 AI 교육·컨설팅 의뢰","serviceType":"AI 리터러시·AI 에이전트·AX 교육 및 컨설팅","provider":{"@id":"https://socialnbiz.com/#org"},"areaServed":{"@type":"Country","name":"대한민국"},"url":"https://socialnbiz.com/#institutions","audience":[{"@type":"Audience","audienceType":"공공기관·대학·도서관"},{"@type":"Audience","audienceType":"소상공인·6차산업·농업인"},{"@type":"Audience","audienceType":"기업·임직원"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"대상별 교육 트랙","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Course","name":"공공기관·대학·도서관 — AI 리터러시·AI 에이전트·시니어 AI 인문학"}},{"@type":"Offer","itemOffered":{"@type":"Course","name":"소상공인·6차산업·농업 — 매출·홍보·실무 AI"}},{"@type":"Offer","itemOffered":{"@type":"Course","name":"기업·임직원 AX — AI 리더십·업무 자동화"}}]}}
   ]}
@@ -54,16 +54,11 @@
     .logo span{color:var(--gold)}
     .nav-links{display:flex;flex:1;justify-content:center;align-items:center;gap:2px;min-width:0;font-size:17px;color:var(--navy);font-weight:800;letter-spacing:-.015em}
     .nav-links a{white-space:nowrap}
-    .nav-links a:not(.nav-bridge){padding:10px 12px;border-radius:999px;transition:background .15s,color .15s}
-    .nav-links a:not(.nav-bridge):hover{color:var(--blue)}
-    .nav-bridge{flex:none}
-    .nav .btn-gold{padding:11px 18px;font-size:15.5px;white-space:nowrap;flex:none}
+        .nav .btn-gold{padding:11px 18px;font-size:15.5px;white-space:nowrap;flex:none}
     .topbar .container{width:min(1260px,94%)}
     .logo{flex:none}
     .logo{white-space:nowrap}
-    .nav-links a:not(.nav-bridge):hover{background:#EEF3F8}
-    /* 메뉴 항목이 11개라 1700px 아래에서는 글자·여백을 한 단계 줄여 겹치지 않게 한다(2026-09-06 제정, 2026-11-30 1400→1700으로 넓힘 — 1440·1500·1600에서 로고와 브릿지 메뉴가 겹쳤다) */
-    @media(max-width:1700px){.nav-links{font-size:15px;gap:0}.nav-links a:not(.nav-bridge){padding:8px 8px}.nav .btn-gold{padding:10px 14px;font-size:14.5px}}
+        /* 2026-11-30 개편 — 메뉴가 6개로 줄어 1700px 아래에서 글자를 줄이던 규칙을 없앴다(폭 예산은 scripts/check-nav-budget.py 로 검사) */
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:14px 22px;font-weight:900;border:0;cursor:pointer;transition:.2s}
     .btn-primary{background:linear-gradient(135deg,var(--navy),var(--blue));color:white;box-shadow:0 10px 22px rgba(6,27,58,.22)}
     .btn-primary:hover{transform:translateY(-2px)}
@@ -146,8 +141,9 @@
     .floating{position:fixed;right:18px;bottom:88px;z-index:20;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
     .ask-open .floating{display:none}
     .floating a{box-shadow:0 12px 28px rgba(0,0,0,.2)}
+    /* 2026-11-30 개편 — 920px 아래에서 메뉴를 지우던 규칙을 없앴다. 지금은 1023px 아래에서 ☰ 드로어·하단 탭바로 옮긴다(scripts/nav-chrome.py) */
     @media(max-width:920px){
-      .nav-links{display:none}.hero-grid,.proof-grid{grid-template-columns:1fr}h1{font-size:42px}.features,.course-grid,.process,.trust{grid-template-columns:1fr 1fr}form{grid-template-columns:1fr}
+      .hero-grid,.proof-grid{grid-template-columns:1fr}h1{font-size:42px}.features,.course-grid,.process,.trust{grid-template-columns:1fr 1fr}form{grid-template-columns:1fr}
     }
     @media(max-width:560px){
       h1{font-size:34px}.section-title h2,.cta h2{font-size:30px}.features,.course-grid,.process,.trust{grid-template-columns:1fr}.hero{padding-top:48px}.profile-caption{grid-template-columns:1fr}
@@ -188,22 +184,17 @@
     .pp-tag{color:var(--gold-ink)}
   
 /* 누를 수 있는 것의 공통 신호 — 손 모양, 마우스를 올리면 살짝 떠오르고, 누르면 물결이 퍼진다 */
-.btn,.nav-bridge{cursor:pointer;position:relative;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
-.btn:hover,.nav-bridge:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(6,27,58,.16)}
-.btn:active,.nav-bridge:active{transform:translateY(0);box-shadow:0 2px 6px rgba(6,27,58,.14)}
-.btn::after,.nav-bridge::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:rgba(255,255,255,.65);transform:scale(40);opacity:0;pointer-events:none;transition:transform .55s ease-out,opacity .75s ease-out}
-.btn:active::after,.nav-bridge:active::after{transform:scale(0);opacity:1;transition:0s}
-.btn:focus-visible,.nav-bridge:focus-visible{outline:3px solid #F4C542;outline-offset:2px}
-@media(prefers-reduced-motion:reduce){.btn::after,.nav-bridge::after{transition:none}.btn,.nav-bridge{transition:none}}
+.btn,.btn-outline{cursor:pointer;position:relative;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+.btn:hover, .btn-outline:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(6,27,58,.16)}
+.btn:active, .btn-outline:active{transform:translateY(0);box-shadow:0 2px 6px rgba(6,27,58,.14)}
+.btn::after, .btn-outline::after{content:'';position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:rgba(255,255,255,.65);transform:scale(40);opacity:0;pointer-events:none;transition:transform .55s ease-out,opacity .75s ease-out}
+.btn:active::after, .btn-outline:active::after{transform:scale(0);opacity:1;transition:0s}
+.btn:focus-visible, .btn-outline:focus-visible{outline:3px solid #F4C542;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.btn::after, .btn-outline::after{transition:none}.btn, .btn-outline{transition:none}}
 
-/* 서비스 브릿지 메뉴 — 다른 메뉴와 달리 색·빛·점으로 눈에 띈다. 좁은 화면에서도 이 메뉴만은 보인다 */
-.nav-bridge{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;margin-left:6px;font-size:15.5px;border-radius:999px;background:linear-gradient(135deg,#017A84,#0AA2AE);color:#fff!important;font-weight:900;box-shadow:0 6px 16px rgba(1,122,132,.35);animation:bridgeGlow 2.4s ease-in-out infinite}
-.nav-bridge::before{content:'';width:8px;height:8px;border-radius:50%;background:#F4C542;box-shadow:0 0 0 0 rgba(244,197,66,.75);animation:bridgeDot 2.4s ease-out infinite}
-.nav-bridge:hover{background:linear-gradient(135deg,#01656E,#017A84)}
+/* 떠 있는 질문 단추의 빛 — 메뉴 알약은 2026-11-30 개편으로 없앴고, 이 빛은 질문 단추(.ask-fab)가 쓴다 */
 @keyframes bridgeGlow{0%,100%{box-shadow:0 6px 16px rgba(1,122,132,.35)}50%{box-shadow:0 8px 24px rgba(1,122,132,.62)}}
-@keyframes bridgeDot{0%{box-shadow:0 0 0 0 rgba(244,197,66,.75)}100%{box-shadow:0 0 0 11px rgba(244,197,66,0)}}
-@media(prefers-reduced-motion:reduce){.nav-bridge,.nav-bridge::before{animation:none}}
-@media(max-width:1250px){.nav-links{display:flex!important;gap:0}.nav-links a:not(.nav-bridge):not(.nav-cta){display:none}.nav-bridge{font-size:13px;padding:6px 11px;white-space:nowrap}.logo~.btn-gold{white-space:nowrap;padding:10px 14px;font-size:14px}.logo{font-size:17px}} /* 2026-11-30: 11개 메뉴와 브릿지·단추가 921~1200폭에서 제 폭을 넘어 겹쳤다. 아이패드 가로폭까지는 접어 두고 「기관 의뢰」만 남긴다 */
+/* 2026-11-30 메뉴 개편 — 메뉴가 6개가 되어 921~1250px 에서 「기관 의뢰」만 남기던 규칙과 PK-PDCA 알약 규칙을 없앴다. 6개 메뉴가 1024px 에서도 한 줄에 들어간다 */
 
     /* 칼럼·뉴스 게시판 — news.json(수집 스크립트 결과)을 읽어 최신순으로 보여준다 */
     .news{padding:72px 0;background:#fff}
@@ -446,10 +437,7 @@
     .nav-links a.nav-cta{display:inline-flex;align-items:center;gap:7px;margin:0 4px;padding:8px 13px!important;border-radius:999px;background:linear-gradient(135deg,#fdf5e4,#fbe9c6);border:1.5px solid #e0b976;color:var(--gold-ink)!important;font-weight:900;box-shadow:0 3px 10px rgba(201,146,46,.18)}
     .nav-links a.nav-cta::after{content:'';width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(201,146,46,.2)}
     .nav-links a.nav-cta:hover{background:linear-gradient(135deg,#fbecd0,#f6ddad);border-color:var(--gold);color:#6b4c0c!important;box-shadow:0 5px 14px rgba(201,146,46,.26)}
-    /* 휴대폰에서는 메뉴 글씨가 숨어도 「기관 의뢰」 한 칸은 배지로 남긴다 */
-    @media(max-width:1250px){
-      .nav-links a.nav-cta{display:inline-flex!important;margin:0 6px 0 0;padding:6px 11px!important;gap:6px;font-size:13px}
-    }
+    /* 「기관 의뢰」 배지는 1024px 위에서만 쓴다 — 그 아래는 드로어·탭바가 맡는다(2026-11-30) */
     @media(max-width:560px){
       .logo .logo-role{display:none}
       .nav{gap:10px}
@@ -504,8 +492,101 @@
     @media(max-width:560px){
       .nav .btn-gold{display:none}
       .logo{font-size:16px}
-      .nav-bridge{font-size:12px;padding:5px 10px;gap:5px}
     }
+/* ── NAV:CSS:BEGIN  상단 메뉴(표준 6개) · 모바일 드로어 · 하단 탭바
+   scripts/nav-chrome.py 가 만든다. 이 블록은 직접 고치지 말고 그 파일을 고친 뒤
+   scripts/apply-nav.py 를 돌린다(2026-11-30 메뉴·모바일 UX 개편 1단계). ── */
+:root{--sitebar-h:64px;--tabbar-h:56px}
+html{scroll-padding-top:calc(var(--sitebar-h) + 6px)}
+.skip{position:absolute;left:-9999px;top:0;z-index:120;background:#fff;color:var(--navy);padding:12px 18px;border-radius:0 0 12px 0;font-weight:900}
+.skip:focus{left:0}
+.topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);zoom:var(--fzinv,1)}
+.topbar > .container{width:min(1260px,94%)}
+.topbar .nav{height:var(--sitebar-h);display:flex;align-items:center;gap:14px}
+.topbar .logo{display:inline-flex;align-items:baseline;gap:7px;font-weight:900;color:var(--navy);font-size:19px;letter-spacing:-.04em;white-space:nowrap;flex:none}
+.topbar .logo .logo-role{font-size:13px;font-weight:800;color:var(--gray);letter-spacing:0}
+.topbar .logo .logo-name{color:var(--gold)}
+.topbar .nav-links{display:flex;flex:1;justify-content:center;align-items:center;gap:2px;min-width:0;font-size:17px;color:var(--navy);font-weight:800;letter-spacing:-.015em}
+.topbar .nav-links > a,.topbar .nav-links > details > summary{display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border-radius:999px;white-space:nowrap;cursor:pointer;line-height:1.2;min-height:42px}
+.topbar .nav-links > details > summary{list-style:none}
+.topbar .nav-links > details > summary::-webkit-details-marker{display:none}
+.topbar .nav-links > a:hover,.topbar .nav-links > details > summary:hover,.topbar .nav-links > details[open] > summary{background:#EEF3F8;color:var(--blue)}
+.topbar .nav-links .caret{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .18s ease}
+.topbar .nav-links details[open] .caret{transform:translateY(1px) rotate(-135deg)}
+.topbar .ndd{position:relative}
+.topbar .ndd-panel{position:absolute;top:calc(100% + 8px);left:0;min-width:250px;display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 44px rgba(6,27,58,.18);padding:8px;z-index:61}
+.topbar .ndd-panel a{display:flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:12px;font-size:15.5px;font-weight:800;color:var(--navy);white-space:nowrap}
+.topbar .ndd-panel a:hover{background:var(--light);color:var(--blue)}
+.topbar .ndd-panel a[aria-current="page"]{background:#EEF3F8;color:var(--blue)}
+.topbar .nav-apply{padding:11px 18px;font-size:15.5px;white-space:nowrap;flex:none}
+.topbar .nav-search{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;border-radius:999px;border:1.5px solid var(--line);color:var(--navy);background:#fff}
+.topbar .nav-search:hover{background:var(--light);border-color:var(--gold);color:var(--gold-ink)}
+.nav-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;flex:none;border:1.5px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;padding:0}
+.nav-toggle-bar,.nav-toggle-bar::before,.nav-toggle-bar::after{display:block;width:20px;height:2.4px;border-radius:2px;background:var(--navy)}
+.nav-toggle-bar{position:relative}
+.nav-toggle-bar::before,.nav-toggle-bar::after{content:'';position:absolute;left:0}
+.nav-toggle-bar::before{top:-6.5px}
+.nav-toggle-bar::after{top:6.5px}
+body[data-drawer="open"] .nav-toggle-bar{background:transparent}
+body[data-drawer="open"] .nav-toggle-bar::before{transform:translateY(6.5px) rotate(45deg)}
+body[data-drawer="open"] .nav-toggle-bar::after{transform:translateY(-6.5px) rotate(-45deg)}
+/* 드로어 */
+.scrim{display:none;position:fixed;inset:0;background:rgba(6,27,58,.45);z-index:90;zoom:var(--fzinv,1)}
+body[data-drawer="open"] .scrim{display:block}
+.drawer{position:fixed;top:0;left:0;bottom:0;width:min(340px,88vw);z-index:95;display:flex;flex-direction:column;background:#fff;box-shadow:0 0 44px rgba(6,27,58,.34);transform:translateX(-102%);transition:transform .22s ease;zoom:var(--fzinv,1)}
+body[data-drawer="open"] .drawer{transform:none}
+body[data-drawer="open"]{overflow:hidden}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.drawer-title{font-weight:900;color:var(--navy);font-size:17px}
+.drawer-close{width:44px;height:44px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--navy);font-size:17px;font-weight:900;cursor:pointer;line-height:1}
+.drawer-body{flex:1;overflow-y:auto;padding:10px 12px 16px;display:flex;flex-direction:column;gap:2px}
+.drawer-body > a,.drawer-body > details > summary{display:flex;align-items:center;gap:8px;min-height:48px;padding:10px 12px;border-radius:12px;font-size:16.5px;font-weight:800;color:var(--navy);cursor:pointer;list-style:none}
+.drawer-body > details > summary::-webkit-details-marker{display:none}
+.drawer-body > details > summary::after{content:'▾';margin-left:auto;color:var(--gray);font-size:14px}
+.drawer-body > details[open] > summary::after{content:'▴'}
+.drawer-body > a:hover,.drawer-body > details > summary:hover{background:var(--light)}
+.drawer-body > a[aria-current="page"]{background:#EEF3F8;color:var(--blue)}
+.drawer-sub{display:flex;flex-direction:column;padding:2px 0 6px 10px;border-left:2px solid var(--line);margin:0 0 6px 14px}
+.drawer-sub a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:10px;font-size:15.5px;font-weight:700;color:#344054}
+.drawer-sub a:hover{background:var(--light);color:var(--blue)}
+.drawer-sub a[aria-current="page"]{color:var(--blue);font-weight:900}
+.drawer-search{margin:2px 0 8px;background:var(--light);border:1px solid var(--line);color:var(--navy)!important}
+.drawer-cta{background:linear-gradient(135deg,#fdf5e4,#fbe9c6);border:1.5px solid #e0b976;color:var(--gold-ink)!important}
+.drawer-foot{padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.drawer-foot .btn{width:100%;justify-content:center}
+/* 하단 탭바 */
+.tabbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(255,255,255,.98);border-top:1px solid var(--line);height:calc(var(--tabbar-h) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);zoom:var(--fzinv,1)}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;color:var(--gray);font-size:12px;font-weight:800;letter-spacing:-.02em}
+.tabbar a svg{width:22px;height:22px}
+.tabbar a[aria-current="page"],.tabbar a:hover{color:var(--navy)}
+.tabbar a[aria-current="page"] svg{stroke-width:2.4}
+/* 1024~1179px — 메뉴 6개와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(폭 예산은 scripts/check-nav-budget.py) */
+@media(min-width:1024px) and (max-width:1179px){
+  .topbar .logo .logo-role{display:none}
+  .topbar .nav-links{font-size:15.5px}
+  .topbar .nav-links > a,.topbar .nav-links > details > summary{padding:8px 10px}
+  .topbar .nav-apply{padding:10px 14px;font-size:14.5px}
+  .topbar .nav{gap:12px}
+}
+@media(max-width:1023px){
+  :root{--sitebar-h:56px}
+  .topbar .nav{gap:10px}
+  .topbar .logo{font-size:17px}
+  .topbar .logo .logo-role{display:none}
+  .topbar .nav-links{display:none}
+  .topbar .nav-apply{display:none}
+  .nav-toggle{display:inline-flex}
+  .tabbar{display:flex}
+  body{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom))}
+  /* 떠 있는 단추·질문창이 탭바에 가리지 않게 */
+  .ask-fab{bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 12px)!important}
+  .floating{bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 76px)!important}
+  .ask-panel{bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 70px)!important}
+}
+@media(min-width:1024px){ .nav-toggle{display:none} .drawer,.scrim{display:none} }
+@media(prefers-reduced-motion:reduce){.drawer{transition:none}.topbar .nav-links .caret{transition:none}}
+@media print{.topbar,.drawer,.scrim,.tabbar,.nav-toggle{display:none!important}}
+/* ── NAV:CSS:END ── */
 </style>
   <script>
   /* 글자 크기 — 보통·크게·최대 3단계, 기본은 크게(PK-PDCA 브릿지와 같은 규칙). 기기에 기억한다. 화면 전체를 zoom으로 키워 px 크기 설계를 그대로 쓴다 */
@@ -514,26 +595,124 @@
 <meta name="naver-site-verification" content="a4c17320095ee4c29cf780cdb32ed52c19df0954" /></head>
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>
-  <header class="topbar">
-    <div class="container nav">
-      <a class="logo" href="#top"><span class="logo-role">AI융합교육전문가</span> <span>윤성임</span></a>
-      <nav class="nav-links">
-        <a href="#expertise">전문분야</a>
-        <a href="#courses">강의주제</a>
-        <a class="nav-cta" href="#institutions">기관 의뢰</a>
-        <a href="#process">교육방식</a>
-        <a href="#events" id="navEvents" hidden>강의·행사</a>
-        <a href="#schedule" hidden>교육일정</a>
-        <a href="#team" id="navTeam" hidden>강사진</a>
-        <a href="#clients">출강 기관 및 갤러리</a>
-        <a href="#books">저서</a>
-        <a href="#news">칼럼·뉴스</a>
-        <a href="#ainews">AI 소식</a>
-        <a class="nav-bridge" href="https://bridge.socialnbiz.com/" target="_blank" rel="noopener" title="PK-PDCA 브릿지 학습 플랫폼 — 새 창에서 열립니다">PK-PDCA 브릿지</a>
-      </nav>
-      <a class="btn btn-gold" href="#apply">강의요청</a>
-    </div>
-  </header>
+<!-- NAV:BEGIN — scripts/nav-chrome.py 가 만든다. 이 블록은 직접 고치지 않는다 -->
+<header class="topbar no-print">
+  <div class="container nav">
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="메뉴 열기"><span class="nav-toggle-bar" aria-hidden="true"></span></button>
+    <a class="logo" href="/"><span class="logo-role">AI융합교육전문가</span><span class="logo-name">윤성임</span></a>
+    <nav class="nav-links" aria-label="주요 메뉴">
+      <details class="ndd"><summary>소개<span class="caret" aria-hidden="true"></span></summary>
+        <div class="ndd-panel">
+          <a href="/#expertise">전문분야</a>
+          <a href="/#courses">강의주제</a>
+          <a href="/#process">교육방식</a>
+          <a href="/clients/">출강 기관·갤러리</a>
+          <a href="/#events" id="navEvents" hidden>강의·행사</a>
+          <a href="/#schedule">교육일정</a>
+          <a href="/#team" id="navTeam" hidden>강사진</a>
+        </div>
+      </details>
+      <a href="/institutions/" class="nav-cta">기관 의뢰</a>
+      <a href="https://bridge.socialnbiz.com/" title="PK-PDCA 브릿지 — 학습 플랫폼">PK-PDCA</a>
+      <a href="https://prompt.socialnbiz.com/" title="AI 업무 지시서 173선 — 프롬프트 팩">AI 업무지시서</a>
+      <details class="ndd"><summary>칼럼·저서<span class="caret" aria-hidden="true"></span></summary>
+        <div class="ndd-panel">
+          <a href="/books/">저서</a>
+          <a href="/columns/">칼럼·뉴스</a>
+          <a href="/#ainews">AI 소식</a>
+          <a href="/articles/">아티클</a>
+        </div>
+      </details>
+    </nav>
+    <a class="nav-apply btn btn-gold" href="/#apply">강의요청</a>
+    <a class="nav-search" href="/?ask=1#ask" data-open-ask aria-label="검색 — 무엇이 궁금하세요?"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg></a>
+  </div>
+</header>
+<div class="scrim no-print" id="drawerScrim" aria-hidden="true"></div>
+<aside class="drawer no-print" id="drawer" aria-label="전체 메뉴" aria-hidden="true">
+  <div class="drawer-head"><span class="drawer-title">전체 메뉴</span><button type="button" class="drawer-close" id="drawerClose" aria-label="메뉴 닫기">✕</button></div>
+  <div class="drawer-body">
+    <a class="drawer-search" href="/?ask=1#ask" data-open-ask><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg> 무엇이 궁금하세요?</a>
+    <a href="/" aria-current="page">홈</a>
+    <details open><summary>소개</summary>
+        <div class="drawer-sub">
+          <a href="/#expertise">전문분야</a>
+          <a href="/#courses">강의주제</a>
+          <a href="/#process">교육방식</a>
+          <a href="/clients/">출강 기관·갤러리</a>
+          <a href="/#events">강의·행사</a>
+          <a href="/#schedule">교육일정</a>
+          <a href="/#team">강사진</a>
+        </div>
+    </details>
+    <a href="/institutions/" class="drawer-cta">기관 의뢰 — 1분 요청서</a>
+    <a href="https://bridge.socialnbiz.com/">PK-PDCA 브릿지</a>
+    <a href="https://prompt.socialnbiz.com/">AI 업무지시서 173선</a>
+    <details open><summary>칼럼·저서</summary>
+        <div class="drawer-sub">
+          <a href="/books/">저서</a>
+          <a href="/columns/">칼럼·뉴스</a>
+          <a href="/#ainews">AI 소식</a>
+          <a href="/articles/">아티클</a>
+        </div>
+    </details>
+  </div>
+  <div class="drawer-foot"><a class="btn btn-gold" href="/#apply">강의요청</a></div>
+</aside>
+<nav class="tabbar no-print" aria-label="빠른 메뉴">
+  <a href="/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 3.6l8.5 6.9V20a1 1 0 0 1-1 1h-5v-6h-5v6h-5a1 1 0 0 1-1-1z"/></svg><span>홈</span></a>
+  <a href="https://prompt.socialnbiz.com/" title="AI 업무지시서 173선"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8l4 4V20a.5.5 0 0 1-.5.5h-11A.5.5 0 0 1 6 20z"/><path d="M14 3.5V8h4"/><path d="M8.5 12.5h7M8.5 16h5"/></svg><span>지시서</span></a>
+  <a href="/?ask=1#ask" data-open-ask><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg><span>검색</span></a>
+  <a href="/institutions/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5h17"/><path d="M5.5 20.5V9l6.5-4 6.5 4v11.5"/><path d="M9.5 20.5v-5h5v5"/></svg><span>기관 의뢰</span></a>
+</nav>
+<script>
+/* 메뉴 드로어 — 2차 목록은 <details> 라 스크립트가 죽어도 펼쳐진다. 여기서는 열기·닫기·포커스만 맡는다 */
+(function(){
+  var body = document.body, tgl = document.getElementById('navToggle'), dr = document.getElementById('drawer');
+  if(!tgl || !dr) return;
+  var sc = document.getElementById('drawerScrim'), cl = document.getElementById('drawerClose'), last = null;
+  function set(on){
+    body.dataset.drawer = on ? 'open' : 'closed';
+    tgl.setAttribute('aria-expanded', on ? 'true' : 'false');
+    tgl.setAttribute('aria-label', on ? '메뉴 닫기' : '메뉴 열기');
+    dr.setAttribute('aria-hidden', on ? 'false' : 'true');
+    if(on){ last = document.activeElement; var f = dr.querySelector('a, button'); if(f) f.focus(); }
+    else if(last && last.focus && last !== body){ last.focus(); }
+  }
+  tgl.onclick = function(){ set(body.dataset.drawer !== 'open'); };
+  if(cl) cl.onclick = function(){ set(false); };
+  if(sc) sc.onclick = function(){ set(false); };
+  dr.onclick = function(e){ if(e.target.closest('a')) set(false); };
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      if(body.dataset.drawer === 'open'){ set(false); return; }
+      var o = document.querySelectorAll('.topbar details[open]');
+      for(var i = 0; i < o.length; i++) o[i].removeAttribute('open');
+      return;
+    }
+    /* 포커스가 드로어 밖으로 새지 않게 */
+    if(e.key === 'Tab' && body.dataset.drawer === 'open'){
+      var f = dr.querySelectorAll('a, button, summary, [tabindex]:not([tabindex="-1"])');
+      if(!f.length) return;
+      var first = f[0], lastEl = f[f.length - 1];
+      if(e.shiftKey && document.activeElement === first){ e.preventDefault(); lastEl.focus(); }
+      else if(!e.shiftKey && document.activeElement === lastEl){ e.preventDefault(); first.focus(); }
+    }
+  });
+  /* 바깥을 누르면 위 메뉴(2차 목록)를 접는다 */
+  document.addEventListener('click', function(e){
+    if(!e.target.closest) return;
+    if(e.target.closest('.topbar .ndd')) return;
+    var o = document.querySelectorAll('.topbar .ndd[open]');
+    for(var i = 0; i < o.length; i++) o[i].removeAttribute('open');
+  });
+  /* 드로어를 연 채 화면을 넓히면(태블릿 가로·창 최대화) 스크림이 남지 않게 닫는다 */
+  window.addEventListener('resize', function(){
+    if(window.innerWidth >= 1024 && body.dataset.drawer === 'open') set(false);
+  });
+})();
+</script>
+<!-- NAV:END -->
 
   <main id="top">
     <section class="hero" id="main">
@@ -738,7 +917,7 @@
             <li><b>여성기업확인서</b> — 소셜앤비즈는 중소벤처기업부 여성기업확인서 발급을 준비하고 있습니다. 발급이 끝나면 확인서 사본을 함께 보내드리고, 공공기관 여성기업 제품 구매 실적에 잡히도록 안내드립니다.</li>
             <li><b>조달 등록</b> — 나라장터(G2B)·학교장터(S2B) 등록을 순서대로 준비하고 있습니다. 그 전이라도 기관과 직접 견적·계약은 가능합니다.</li>
             <li><b>교육 뒤 서류</b> — 결과보고, 수료 명단, 만족도 정리가 필요하시면 함께 준비합니다.</li>
-            <li><b>사업장</b> — 소셜앤비즈(개인사업자) · 경기 성남시 분당구 황새울로 200번길 36 동부루트빌딩 1015호</li>
+            <li><b>사업장</b> — 소셜앤비즈(개인사업자) · 서울 구로구 디지털로 288, 2층 209-A236호(구로동, 대륭 포스트타워 1차)</li>
           </ul>
           <p class="b2g-note">제도와 기준은 시점에 따라 달라질 수 있습니다. 계약 전에 기관 담당자와 다시 확인하며, 확인되지 않은 내용은 안내하지 않습니다.</p>
         </div>
@@ -1032,6 +1211,7 @@
     </section>
   </main>
 
+  <span id="ask" aria-hidden="true"></span>
   <button class="ask-fab" id="askFab" type="button" aria-expanded="false" aria-controls="askPanel"><svg class="ask-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 8V5"/><circle cx="12" cy="4" r="1" fill="currentColor"/><circle cx="9" cy="13.5" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="13.5" r="1.2" fill="currentColor" stroke="none"/><path d="M9.5 17h5"/><path d="M2 12v3M22 12v3"/></svg> 무엇이 궁금하세요?</button>
   <div class="ask-panel" id="askPanel" role="dialog" aria-label="질문창">
     <div class="ask-head"><span>물어보기 — 홈페이지 안 정보로 답합니다</span><button type="button" id="askClose" aria-label="닫기">✕</button></div>
@@ -1049,7 +1229,7 @@
   <footer class="footer">
     <div class="container footer-grid">
       <div><strong style="color:#fff">AI융합교육전문가 윤성임 강사</strong><br/>AI를 이해에서 실행으로, 개인과 조직의 성장으로 연결합니다.</div>
-      <div>📞 <a href="tel:01027775004">010-2777-5004</a><br/>✉️ <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a><br/>📍 경기 성남시 분당구 황새울로 200번길 36 동부루트빌딩 1015호</div>
+      <div>📞 <a href="tel:01027775004">010-2777-5004</a><br/>✉️ <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a><br/>📍 서울 구로구 디지털로 288, 2층 209-A236호(구로동, 대륭 포스트타워 1차)</div>
       <div class="fnav"><strong style="color:#fff">바로가기</strong><br/><a href="/institutions/">기관 의뢰</a><a href="/books/">저서 목록</a><a href="/columns/">칼럼·기사</a><a href="/clients/">출강 기관</a><a href="/articles/">아티클</a></div>
     </div>
     <div class="container footer-legal">
@@ -1355,6 +1535,10 @@
     hint.querySelectorAll('button').forEach(b => b.onclick = () => { input.value = b.textContent; answer(b.textContent); });
     const toggle = on => { panel.classList.toggle('on', on); document.body.classList.toggle('ask-open', on); fab.setAttribute('aria-expanded', on ? 'true' : 'false'); if(on) input.focus(); };
     fab.onclick = () => toggle(!panel.classList.contains('on'));
+    /* 2026-11-30 개편 — 상단 검색 아이콘·하단 탭바·드로어의 「검색」이 이 질문창을 연다.
+       다른 페이지의 검색은 /?ask=1#ask 로 들어와 여기서 바로 열린다. */
+    document.querySelectorAll('[data-open-ask]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); toggle(true); }));
+    try { if (new URLSearchParams(location.search).get('ask') === '1') toggle(true); } catch(e) {}
     close.onclick = () => toggle(false);
     form.onsubmit = e => { e.preventDefault(); answer(input.value.trim()); };
     // 페이지 구역을 지식으로 — 제목과 본문을 한 덩어리씩

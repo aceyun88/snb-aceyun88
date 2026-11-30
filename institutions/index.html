@@ -101,19 +101,124 @@
 </head>
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>
-  <header class="sitebar">
-    <div class="container row">
-      <a class="logo" href="/"><span class="role">AI융합교육전문가</span> <span class="name">윤성임</span></a>
-      <nav aria-label="주요 메뉴">
-        <a href="/#courses">강의 주제</a>
-        <a href="/institutions/" class="cta" aria-current="page">기관 의뢰</a>
-        <a href="/books/">저서</a>
-        <a href="/columns/">칼럼·기사</a>
-        <a href="/clients/">출강 기관</a>
-      </nav>
-      <a class="btn btn-gold" href="/#apply">강의요청</a>
-    </div>
-  </header>
+<!-- NAV:BEGIN — scripts/nav-chrome.py 가 만든다. 이 블록은 직접 고치지 않는다 -->
+<header class="topbar no-print">
+  <div class="container nav">
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="메뉴 열기"><span class="nav-toggle-bar" aria-hidden="true"></span></button>
+    <a class="logo" href="/"><span class="logo-role">AI융합교육전문가</span><span class="logo-name">윤성임</span></a>
+    <nav class="nav-links" aria-label="주요 메뉴">
+      <details class="ndd"><summary>소개<span class="caret" aria-hidden="true"></span></summary>
+        <div class="ndd-panel">
+          <a href="/#expertise">전문분야</a>
+          <a href="/#courses">강의주제</a>
+          <a href="/#process">교육방식</a>
+          <a href="/clients/">출강 기관·갤러리</a>
+          <a href="/#events" id="navEvents" hidden>강의·행사</a>
+          <a href="/#schedule">교육일정</a>
+          <a href="/#team" id="navTeam" hidden>강사진</a>
+        </div>
+      </details>
+      <a href="/institutions/" class="nav-cta" aria-current="page">기관 의뢰</a>
+      <a href="https://bridge.socialnbiz.com/" title="PK-PDCA 브릿지 — 학습 플랫폼">PK-PDCA</a>
+      <a href="https://prompt.socialnbiz.com/" title="AI 업무 지시서 173선 — 프롬프트 팩">AI 업무지시서</a>
+      <details class="ndd"><summary>칼럼·저서<span class="caret" aria-hidden="true"></span></summary>
+        <div class="ndd-panel">
+          <a href="/books/">저서</a>
+          <a href="/columns/">칼럼·뉴스</a>
+          <a href="/#ainews">AI 소식</a>
+          <a href="/articles/">아티클</a>
+        </div>
+      </details>
+    </nav>
+    <a class="nav-apply btn btn-gold" href="/#apply">강의요청</a>
+    <a class="nav-search" href="/?ask=1#ask" data-open-ask aria-label="검색 — 무엇이 궁금하세요?"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg></a>
+  </div>
+</header>
+<div class="scrim no-print" id="drawerScrim" aria-hidden="true"></div>
+<aside class="drawer no-print" id="drawer" aria-label="전체 메뉴" aria-hidden="true">
+  <div class="drawer-head"><span class="drawer-title">전체 메뉴</span><button type="button" class="drawer-close" id="drawerClose" aria-label="메뉴 닫기">✕</button></div>
+  <div class="drawer-body">
+    <a class="drawer-search" href="/?ask=1#ask" data-open-ask><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg> 무엇이 궁금하세요?</a>
+    <a href="/">홈</a>
+    <details open><summary>소개</summary>
+        <div class="drawer-sub">
+          <a href="/#expertise">전문분야</a>
+          <a href="/#courses">강의주제</a>
+          <a href="/#process">교육방식</a>
+          <a href="/clients/">출강 기관·갤러리</a>
+          <a href="/#events">강의·행사</a>
+          <a href="/#schedule">교육일정</a>
+          <a href="/#team">강사진</a>
+        </div>
+    </details>
+    <a href="/institutions/" class="drawer-cta" aria-current="page">기관 의뢰 — 1분 요청서</a>
+    <a href="https://bridge.socialnbiz.com/">PK-PDCA 브릿지</a>
+    <a href="https://prompt.socialnbiz.com/">AI 업무지시서 173선</a>
+    <details open><summary>칼럼·저서</summary>
+        <div class="drawer-sub">
+          <a href="/books/">저서</a>
+          <a href="/columns/">칼럼·뉴스</a>
+          <a href="/#ainews">AI 소식</a>
+          <a href="/articles/">아티클</a>
+        </div>
+    </details>
+  </div>
+  <div class="drawer-foot"><a class="btn btn-gold" href="/#apply">강의요청</a></div>
+</aside>
+<nav class="tabbar no-print" aria-label="빠른 메뉴">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 3.6l8.5 6.9V20a1 1 0 0 1-1 1h-5v-6h-5v6h-5a1 1 0 0 1-1-1z"/></svg><span>홈</span></a>
+  <a href="https://prompt.socialnbiz.com/" title="AI 업무지시서 173선"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8l4 4V20a.5.5 0 0 1-.5.5h-11A.5.5 0 0 1 6 20z"/><path d="M14 3.5V8h4"/><path d="M8.5 12.5h7M8.5 16h5"/></svg><span>지시서</span></a>
+  <a href="/?ask=1#ask" data-open-ask><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg><span>검색</span></a>
+  <a href="/institutions/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5h17"/><path d="M5.5 20.5V9l6.5-4 6.5 4v11.5"/><path d="M9.5 20.5v-5h5v5"/></svg><span>기관 의뢰</span></a>
+</nav>
+<script>
+/* 메뉴 드로어 — 2차 목록은 <details> 라 스크립트가 죽어도 펼쳐진다. 여기서는 열기·닫기·포커스만 맡는다 */
+(function(){
+  var body = document.body, tgl = document.getElementById('navToggle'), dr = document.getElementById('drawer');
+  if(!tgl || !dr) return;
+  var sc = document.getElementById('drawerScrim'), cl = document.getElementById('drawerClose'), last = null;
+  function set(on){
+    body.dataset.drawer = on ? 'open' : 'closed';
+    tgl.setAttribute('aria-expanded', on ? 'true' : 'false');
+    tgl.setAttribute('aria-label', on ? '메뉴 닫기' : '메뉴 열기');
+    dr.setAttribute('aria-hidden', on ? 'false' : 'true');
+    if(on){ last = document.activeElement; var f = dr.querySelector('a, button'); if(f) f.focus(); }
+    else if(last && last.focus && last !== body){ last.focus(); }
+  }
+  tgl.onclick = function(){ set(body.dataset.drawer !== 'open'); };
+  if(cl) cl.onclick = function(){ set(false); };
+  if(sc) sc.onclick = function(){ set(false); };
+  dr.onclick = function(e){ if(e.target.closest('a')) set(false); };
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      if(body.dataset.drawer === 'open'){ set(false); return; }
+      var o = document.querySelectorAll('.topbar details[open]');
+      for(var i = 0; i < o.length; i++) o[i].removeAttribute('open');
+      return;
+    }
+    /* 포커스가 드로어 밖으로 새지 않게 */
+    if(e.key === 'Tab' && body.dataset.drawer === 'open'){
+      var f = dr.querySelectorAll('a, button, summary, [tabindex]:not([tabindex="-1"])');
+      if(!f.length) return;
+      var first = f[0], lastEl = f[f.length - 1];
+      if(e.shiftKey && document.activeElement === first){ e.preventDefault(); lastEl.focus(); }
+      else if(!e.shiftKey && document.activeElement === lastEl){ e.preventDefault(); first.focus(); }
+    }
+  });
+  /* 바깥을 누르면 위 메뉴(2차 목록)를 접는다 */
+  document.addEventListener('click', function(e){
+    if(!e.target.closest) return;
+    if(e.target.closest('.topbar .ndd')) return;
+    var o = document.querySelectorAll('.topbar .ndd[open]');
+    for(var i = 0; i < o.length; i++) o[i].removeAttribute('open');
+  });
+  /* 드로어를 연 채 화면을 넓히면(태블릿 가로·창 최대화) 스크림이 남지 않게 닫는다 */
+  window.addEventListener('resize', function(){
+    if(window.innerWidth >= 1024 && body.dataset.drawer === 'open') set(false);
+  });
+})();
+</script>
+<!-- NAV:END -->
   <main id="main">
     <div class="phead">
       <div class="container">
@@ -211,7 +316,7 @@
             <li><b>여성기업확인서</b> — 소셜앤비즈는 중소벤처기업부 여성기업확인서 발급을 준비하고 있습니다. 발급이 끝나면 확인서 사본을 함께 보내드리고, 공공기관 여성기업 제품 구매 실적에 잡히도록 안내드립니다.</li>
             <li><b>조달 등록</b> — 나라장터(G2B)·학교장터(S2B) 등록을 순서대로 준비하고 있습니다. 그 전이라도 기관과 직접 견적·계약은 가능합니다.</li>
             <li><b>교육 뒤 서류</b> — 결과보고, 수료 명단, 만족도 정리가 필요하시면 함께 준비합니다.</li>
-            <li><b>사업장</b> — 소셜앤비즈(개인사업자) · 경기 성남시 분당구 황새울로 200번길 36 동부루트빌딩 1015호</li>
+            <li><b>사업장</b> — 소셜앤비즈(개인사업자) · 서울 구로구 디지털로 288, 2층 209-A236호(구로동, 대륭 포스트타워 1차)</li>
           </ul>
           <p class="b2g-note">제도와 기준은 시점에 따라 달라질 수 있습니다. 계약 전에 기관 담당자와 다시 확인하며, 확인되지 않은 내용은 안내하지 않습니다.</p>
         </div>
@@ -227,7 +332,7 @@
         </div>
         <div>
           <strong>문의</strong>
-          <p>📞 <a href="tel:01027775004">010-2777-5004</a><br />✉️ <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a><br />📍 경기 성남시 분당구 황새울로 200번길 36 동부루트빌딩 1015호</p>
+          <p>📞 <a href="tel:01027775004">010-2777-5004</a><br />✉️ <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a><br />📍 서울 구로구 디지털로 288, 2층 209-A236호(구로동, 대륭 포스트타워 1차)</p>
         </div>
         <div class="flinks">
           <strong>바로가기</strong>

@@ -1,25 +1,16 @@
 #!/usr/bin/env python3
 """아티클 페이지에 본문 사이트와 같은 상단 메뉴·아래 푸터·브랜드 색을 입힌다.
 한 번만 돌리면 되는 보정 스크립트(생성된 articles/*.html을 직접 고친 뒤에는 다시 돌리지 않는다)."""
-import os, re, sys
+import importlib, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 
-HEADER = '''  <header class="sitebar">
-    <div class="container row">
-      <a class="logo" href="/"><span class="role">AI융합교육전문가</span> <span class="name">윤성임</span></a>
-      <nav aria-label="주요 메뉴">
-        <a href="/#courses">강의 주제</a>
-        <a class="cta" href="/institutions/">기관 의뢰</a>
-        <a href="/books/">저서</a>
-        <a href="/columns/" aria-current="page">칼럼·기사</a>
-        <a href="/articles/">아티클</a>
-        <a href="/clients/">출강 기관</a>
-      </nav>
-      <a class="btn btn-gold" href="/#apply">강의요청</a>
-    </div>
-  </header>
-'''
+# 상단 메뉴는 scripts/nav-chrome.py 한 곳에서 나온다(2026-11-30 메뉴·모바일 UX 개편 1단계)
+nav_chrome = importlib.import_module('nav-chrome')
+
+HEADER = nav_chrome.header_html('articles')
+
 
 FOOTER = '''
   <footer class="sitefoot">
@@ -31,7 +22,7 @@ FOOTER = '''
         </div>
         <div>
           <strong>문의</strong>
-          <p>📞 <a href="tel:01027775004">010-2777-5004</a><br />✉️ <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a><br />📍 경기 성남시 분당구 황새울로 200번길 36 동부루트빌딩 1015호</p>
+          <p>📞 <a href="tel:01027775004">010-2777-5004</a><br />✉️ <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a><br />📍 서울 구로구 디지털로 288, 2층 209-A236호(구로동, 대륭 포스트타워 1차)</p>
         </div>
         <div class="flinks">
           <strong>바로가기</strong>

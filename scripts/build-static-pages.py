@@ -12,10 +12,16 @@
 데이터는 주 1회 자동 수집으로 갱신되므로, 수집 뒤 이 스크립트를 다시 돌려 정적 페이지도 맞춘다.
 페이지 골격(상단 메뉴·푸터·canonical·구조화 데이터)은 이 파일 한 곳에서 나온다.
 """
+import importlib
 import json
 import os
 import re
+import sys
 from datetime import date
+
+# 상단 메뉴·드로어·탭바는 scripts/nav-chrome.py 한 곳에서 나온다(2026-11-30 메뉴·모바일 UX 개편 1단계)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+nav_chrome = importlib.import_module('nav-chrome')
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://socialnbiz.com'
@@ -35,13 +41,10 @@ def load(name):
         return json.load(f)
 
 
-NAV = [
-    ('/#courses', '강의 주제', 'courses'),
-    ('/institutions/', '기관 의뢰', 'institutions'),
-    ('/books/', '저서', 'books'),
-    ('/columns/', '칼럼·기사', 'columns'),
-    ('/clients/', '출강 기관', 'clients'),
-]
+def nav_of(path):
+    """페이지 주소로 지금 위치 키를 정한다(index.html 과 같은 표준 6개 메뉴)."""
+    key = path.strip('/').split('/')[0]
+    return nav_chrome.header_html(key if key in nav_chrome.CURRENT_KEYS else '')
 
 
 def head(title, desc, path, ld, keywords=''):
@@ -74,26 +77,9 @@ def head(title, desc, path, ld, keywords=''):
 </head>
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>
-  <header class="sitebar">
-    <div class="container row">
-      <a class="logo" href="/"><span class="role">AI융합교육전문가</span> <span class="name">윤성임</span></a>
-      <nav aria-label="주요 메뉴">
-{nav_links(path)}
-      </nav>
-      <a class="btn btn-gold" href="/#apply">강의요청</a>
-    </div>
-  </header>
+{nav_of(path)}
   <main id="main">
 '''
-
-
-def nav_links(path):
-    out = []
-    for href, label, key in NAV:
-        cur = ' aria-current="page"' if path.rstrip('/').endswith('/' + key) else ''
-        cls = ' class="cta"' if key == 'institutions' else ''
-        out.append(f'        <a href="{href}"{cls}{cur}>{label}</a>')
-    return '\n'.join(out)
 
 
 def phead(eyebrow, h1, dek, crumbs, extra=''):
@@ -122,7 +108,7 @@ FOOT = f'''  </main>
         </div>
         <div>
           <strong>문의</strong>
-          <p>📞 <a href="tel:01027775004">{PHONE}</a><br />✉️ <a href="mailto:{MAIL}">{MAIL}</a><br />📍 경기 성남시 분당구 황새울로 200번길 36 동부루트빌딩 1015호</p>
+          <p>📞 <a href="tel:01027775004">{PHONE}</a><br />✉️ <a href="mailto:{MAIL}">{MAIL}</a><br />📍 서울 구로구 디지털로 288, 2층 209-A236호(구로동, 대륭 포스트타워 1차)</p>
         </div>
         <div class="flinks">
           <strong>바로가기</strong>
@@ -576,7 +562,7 @@ def build_institutions():
             <li><b>여성기업확인서</b> — 소셜앤비즈는 중소벤처기업부 여성기업확인서 발급을 준비하고 있습니다. 발급이 끝나면 확인서 사본을 함께 보내드리고, 공공기관 여성기업 제품 구매 실적에 잡히도록 안내드립니다.</li>
             <li><b>조달 등록</b> — 나라장터(G2B)·학교장터(S2B) 등록을 순서대로 준비하고 있습니다. 그 전이라도 기관과 직접 견적·계약은 가능합니다.</li>
             <li><b>교육 뒤 서류</b> — 결과보고, 수료 명단, 만족도 정리가 필요하시면 함께 준비합니다.</li>
-            <li><b>사업장</b> — 소셜앤비즈(개인사업자) · 경기 성남시 분당구 황새울로 200번길 36 동부루트빌딩 1015호</li>
+            <li><b>사업장</b> — 소셜앤비즈(개인사업자) · 서울 구로구 디지털로 288, 2층 209-A236호(구로동, 대륭 포스트타워 1차)</li>
           </ul>
           <p class="b2g-note">제도와 기준은 시점에 따라 달라질 수 있습니다. 계약 전에 기관 담당자와 다시 확인하며, 확인되지 않은 내용은 안내하지 않습니다.</p>
         </div>
