@@ -6,8 +6,8 @@
     articles 2종이 모두 같은 메뉴를 쓴다. 마크업과 CSS 를 여기서만 고치고
     scripts/apply-nav.py 로 모든 페이지에 반영한다(2026-11-30 메뉴·모바일 UX 개편 1단계).
 
-표준 6개(2026-11-30 확정)
-    소개 · 기관 의뢰(강조) · PK-PDCA · AI 업무지시서 · 칼럼·저서 · 강의요청
+표준 6개(2026-11-30 확정, 같은 날 2단계에서 PK-PDCA를 묶음 메뉴로)
+    소개 · 기관 의뢰(강조) · PK-PDCA(실습·자료실) · AI 업무지시서 · 칼럼·저서 · 강의요청
 
 원칙
     · 스크립트가 죽어도 메뉴가 열린다 — 2차 목록은 <details> 다.
@@ -16,6 +16,8 @@
 """
 
 BRIDGE = 'https://bridge.socialnbiz.com/'
+BRIDGE_START = 'https://bridge.socialnbiz.com/start'       # 수강생 실습 모드(3분)
+BRIDGE_RES = 'https://bridge.socialnbiz.com/resources'     # 가이드·워크북·피클 사례
 PACK = 'https://prompt.socialnbiz.com/'   # 2단계에서 bridge /prompts 로 옮긴다
 FORM = 'https://forms.gle/zseFvFP8LaFWBUG29'
 
@@ -81,8 +83,14 @@ def header_html(current=''):
     out.append('      </details>')
     # ② 기관 의뢰 — 금색 강조
     out.append('      ' + _link('/institutions/', '기관 의뢰', current == 'institutions', 'nav-cta'))
-    # ③ PK-PDCA 브릿지
-    out.append('      ' + _link(BRIDGE, 'PK-PDCA', extra='title="PK-PDCA 브릿지 — 학습 플랫폼"'))
+    # ③ PK-PDCA — 브릿지 홈·실습 모드·자료실을 한 묶음으로 (왕초보가 「어디부터」를 묻지 않게)
+    out.append('      <details class="ndd"><summary>PK-PDCA<span class="caret" aria-hidden="true"></span></summary>')
+    out.append('        <div class="ndd-panel">')
+    out.append('          ' + _link(BRIDGE_START, '수강생 실습 모드 — 3분', extra='title="지시서 하나를 골라 빈칸을 채우고 AI에 붙여넣는 3단계"'))
+    out.append('          ' + _link(BRIDGE_RES, '자료실 — 가이드·워크북·피클 사례'))
+    out.append('          ' + _link(BRIDGE, 'PK-PDCA 브릿지 홈'))
+    out.append('        </div>')
+    out.append('      </details>')
     # ④ AI 업무지시서
     out.append('      ' + _link(PACK, 'AI 업무지시서', extra='title="AI 업무 지시서 173선 — 프롬프트 팩"'))
     # ⑤ 칼럼·저서
@@ -133,7 +141,13 @@ def drawer_html(current=''):
     out += _sub(INTRO, current)
     out.append('    </details>')
     out.append('    ' + _link('/institutions/', '기관 의뢰 — 1분 요청서', current == 'institutions', 'drawer-cta'))
-    out.append('    ' + _link(BRIDGE, 'PK-PDCA 브릿지'))
+    out.append('    <details open><summary>PK-PDCA</summary>')
+    out.append('        <div class="drawer-sub">')
+    out.append('          ' + _link(BRIDGE_START, '수강생 실습 모드 — 3분'))
+    out.append('          ' + _link(BRIDGE_RES, '자료실 — 가이드·워크북·피클 사례'))
+    out.append('          ' + _link(BRIDGE, 'PK-PDCA 브릿지 홈'))
+    out.append('        </div>')
+    out.append('    </details>')
     out.append('    ' + _link(PACK, 'AI 업무지시서 173선'))
     out.append('    <details open><summary>칼럼·저서</summary>')
     out += _sub(WORKS, current)
@@ -149,6 +163,7 @@ ICO = {
     'doc': '<path d="M6 3.5h8l4 4V20a.5.5 0 0 1-.5.5h-11A.5.5 0 0 1 6 20z"/><path d="M14 3.5V8h4"/><path d="M8.5 12.5h7M8.5 16h5"/>',
     'search': '<circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/>',
     'org': '<path d="M3.5 20.5h17"/><path d="M5.5 20.5V9l6.5-4 6.5 4v11.5"/><path d="M9.5 20.5v-5h5v5"/>',
+    'play': '<path d="M4 4.5h10l5 5v10a.5.5 0 0 1-.5.5h-14a.5.5 0 0 1-.5-.5z"/><path d="M7.5 11.5h7M7.5 15h4.5"/><path d="M8 20.5v-3h5v3"/>',
 }
 
 
@@ -160,6 +175,7 @@ def tabbar_html(current=''):
 
     out = ['<nav class="tabbar no-print" aria-label="빠른 메뉴">']
     out.append(tab('home', '/', '홈', not current))
+    out.append(tab('play', BRIDGE_START, '실습', False, ' title="수강생 실습 모드 — 3분"'))
     out.append(tab('doc', PACK, '지시서', False, ' title="AI 업무지시서 173선"'))
     out.append(tab('search', '/?ask=1#ask', '검색', False, ' data-open-ask'))
     out.append(tab('org', '/institutions/', '기관 의뢰', current == 'institutions'))
