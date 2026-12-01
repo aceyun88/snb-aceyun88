@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-01",
+ "updated": "2026-12-01",
  "items": [
   {
    "title": "엄마라는 우주",
@@ -352,22 +352,22 @@
    "editions": 1
   },
   {
-   "title": "디지털 마케팅의 판도를 바꾸는 생성형 AI 고급 전략",
-   "author": "유형재, 윤성임, 하예랑 ( )",
-   "publisher": "디엔젤",
-   "date": "2025-03-31",
-   "cover": "https://contents.kyobobook.co.kr/sih/fit-in/240x0/pdt/1400000831687.jpg",
-   "url": "https://product.kyobobook.co.kr/detail/S000216401788",
-   "store": "교보문고",
-   "editions": 1
-  },
-  {
    "title": "업무생산성 높이는 생성형 AI 기초 전략",
    "author": "유형재, 윤성임, 하예랑 ( )",
    "publisher": "디엔젤",
    "date": "2025-03-31",
    "cover": "https://contents.kyobobook.co.kr/sih/fit-in/240x0/pdt/1400000831748.jpg",
    "url": "https://product.kyobobook.co.kr/detail/S000216401782",
+   "store": "교보문고",
+   "editions": 1
+  },
+  {
+   "title": "디지털 마케팅의 판도를 바꾸는 생성형 AI 고급 전략",
+   "author": "유형재, 윤성임, 하예랑 ( )",
+   "publisher": "디엔젤",
+   "date": "2025-03-31",
+   "cover": "https://contents.kyobobook.co.kr/sih/fit-in/240x0/pdt/1400000831687.jpg",
+   "url": "https://product.kyobobook.co.kr/detail/S000216401788",
    "store": "교보문고",
    "editions": 1
   },
@@ -383,11 +383,11 @@
   },
   {
    "title": "업무 혁신과 성과 창출 비밀, 생성형 AI 활용 바이블",
-   "author": "윤성임 ( ) | 강정석 ( ) | 남원우 ( ) | 박정흠 ( ) | 송진석 ( ) | 이지선 ( ) | 홍광표 ( ) 외",
+   "author": "윤성임, 강정석, 남원우, 박정흠, 송진석, 이지선, 홍광표 ( )",
    "publisher": "두온교육",
    "date": "2025-03-28",
-   "cover": "https://contents.kyobobook.co.kr/sih/fit-in/240x0/pdt/480N250312170.jpg",
-   "url": "https://product.kyobobook.co.kr/detail/E000011243490",
+   "cover": "https://contents.kyobobook.co.kr/sih/fit-in/240x0/pdt/1400000816165.jpg",
+   "url": "https://product.kyobobook.co.kr/detail/S000216186374",
    "store": "교보문고",
    "editions": 2
   },
@@ -453,7 +453,7 @@
   },
   {
    "title": "실전으로 배우는 생성형AI활용, ESG보고서 작성법",
-   "author": "이신우 그림/만화 | 최재용, 김도윤, 윤성임, 박휘언, 김종술, 최병훈, 전지훈, 이도혜, 서순례, 신진주, 이태연, 이민규 ( ) | 김진선",
+   "author": "최재용, 김도윤, 윤성임, 박휘언, 김종술, 최병훈, 전지훈, 이도혜, 서순례, 신진주, 이태연, 이민규 ( ) | 이신우 그림/만화 | 김진선",
    "publisher": "두온교육",
    "date": "2024-02-24",
    "cover": "https://contents.kyobobook.co.kr/sih/fit-in/240x0/pdt/480D240305280.jpg",
