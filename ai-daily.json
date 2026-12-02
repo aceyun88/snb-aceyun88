@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "days": [
+  {
+   "date": "2026-12-03",
+   "count": 10,
+   "items": [
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "더 많은 사람들에게 ChatGPT의 도츠를 제공합니다",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+     "at": "2026-12-02 09:00",
+     "desc": "이제 전 세계에서 ChatGPT Plus로 Dots를 이용하실 수 있습니다. 일상적인 작업을 처리하고, 여러 앱에서 작동하며, 집과 직장에서 도움을 주는 선제적 지원 기능을 갖춘 어시스턴트를 만나보세요.",
+     "title_en": "Bringing dots to more people in ChatGPT",
+     "desc_en": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+    },
+    {
+     "tier": 1,
+     "source": "구글 딥마인드 블로그",
+     "title": "CellGemma: 암 연구 가속화를 돕기 위한 세포 반응 예측",
+     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+     "at": "2026-12-02 02:01",
+     "desc": "",
+     "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research"
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "OpenAI와 AWS, re:Invent에서 파트너십 확대",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026",
+     "at": "2026-12-02 01:30",
+     "desc": "OpenAI와 AWS는 기업이 사이버 방어를 강화하고 AI를 생산에 도입할 수 있도록 파트너십을 확대하고 있습니다.",
+     "title_en": "OpenAI and AWS expand partnership at re:Invent",
+     "desc_en": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "엔비디아, 차세대 오픈 모델 '네모트론 4' 발표...내년 초 출시",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218018",
+     "at": "2026-12-02 22:59",
+     "desc": "엔비디아가 코딩과 기업 지식 업무, AI 에이전트 작업에 특화한 차세대 오픈 모델 제품군 '네모트론 4(Nemotron 4)'를 발표했다. 최첨단 모델 수준의 정확도를 유지하면서 처리량을 최대 5배 높였다는 게 엔비디아의 설명으로, 내년 초 첫 모델을 출시할 예정이다.엔비디아는 1일(현지시간) 미국 워싱턴DC에서 열린 개발자 행사 'GTC'에서 네모트론…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "엠보, 350억 매개변수 휴머노이드 AI 공개…이동·조작 단일 모델로 통합",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218034",
+     "at": "2026-12-03 02:02",
+     "desc": "휴머노이드의 이동과 물체 조작을 하나의 모델로 제어하는 350억 매개변수 규모의 AI 모델이 등장했다. 특히 대형언어모델(LLM)의 발전을 이끌어온 '스케일링 법칙(Scaling Law)'이 로봇의 실제 작업 능력에도 적용될 가능성을 보여줬다는 점에서 주목된다.로봇 AI 스타트업 엠보(Embo)는 30일(현지시간) 휴머노이드 제어 AI 모델…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "메타, 299달러 AI 기기 '뮤즈 참' 출시…AI 에이전트로 주문",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218037",
+     "at": "2026-12-03 01:25",
+     "desc": "메타가 스마트폰 없이 AI 에이전트를 이용할 수 있는 소형 웨어러블 기기 '뮤즈 참(Muse Charm)'을 출시했다. 기존 AI 전용 기기와 달리 사용자를 대신해 다양한 업무를 처리하는 에이전트를 탑재했다는 점에서 새로운 AI 하드웨어 시장을 열 수 있을지 주목된다.메타는 1일(현지시간) 공식 제품 페이지를 통해 뮤즈 참의 가격을 299달러(약…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218025",
+     "at": "2026-12-03 03:15",
+     "desc": "구글 딥마인드가 약물이나 유전자 변화에 따른 인간 세포의 반응을 예측하는 AI 모델을 공개했다. 100만회 이상의 가상 실험을 통해 기존 면역치료에 반응하지 않던 암세포를 치료에 민감하게 만드는 약물 후보를 찾아냈으며, 실제 세포 실험에서도 효과를 확인했다.구글 딥마인드는 1일(현지시간) 생물학 특화 오픈 모델 '셀젬마(CellGemma)'를…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Claude 5분 프롬프트 캐시 vs GPT 30분 캐시: 잠시 멈추는 데 드는 비용",
+     "url": "https://news.hada.io/topic?id=38206",
+     "at": "2026-12-02 05:44",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Amazon Ergo: 빠르고 비용 효율적인 오픈 웨이트 모델",
+     "url": "https://news.hada.io/topic?id=38205",
+     "at": "2026-12-02 05:41",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "암호화의 종말? ‘AI가 RSA를 깼다’는 소문은 어떻게 퍼졌나",
+     "url": "https://news.hada.io/topic?id=38200",
+     "at": "2026-12-02 03:36",
+     "desc": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "count": 10,
@@ -1075,200 +1166,6 @@
      "url": "https://www.aitimes.com/news/articleView.html?idxno=217543",
      "at": "2026-11-19 02:28",
      "desc": "퍼플렉시티가 복잡한 업무를 여러 AI 에이전트가 나눠 수행하고 서로의 결과를 검증하는 기능을 선보였다. 오픈AI와 앤트로픽, 구글의 AI 모델을 동시에 투입해 분석 결과와 가정을 교차 확인하는 방식으로, 금융 분석과 기업 실사, 연구 등 복잡하고 정확성이 중요한 작업의 신뢰도를 높이겠다는 목표다.퍼플렉시티는 17일(현지시간) AI 에이전트 플랫폼…"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "GPT-6.2 Astra 및 Sol 소개",
-     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-     "at": "2026-11-18 02:45",
-     "desc": "ChatGPT Work, Codex, API 전반에 걸쳐 더 낮은 비용으로 더 나은 전문적인 결과물, 코딩, 컴퓨터 사용, 효율성을 제공하는 GPT‑6.2 Astra 및 Sol을 소개합니다.",
-     "title_en": "Introducing GPT-6.2 Astra and Sol",
-     "desc_en": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "칠레를 위한 OpenAI 소개",
-     "url": "https://openai.com/index/introducing-openai-for-chile",
-     "at": "2026-11-17 09:00",
-     "desc": "OpenAI와 칠레 정부는 책임감 있는 AI 도입을 지원하고, 공공 부문의 역량을 강화하며, 현지 스타트업이 AI 애플리케이션을 개발할 수 있도록 지원하기 위해 파트너십을 맺었습니다.",
-     "title_en": "Introducing OpenAI for Chile",
-     "desc_en": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "영업팀을 위한 ChatGPT 소개",
-     "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-     "at": "2026-11-17 17:00",
-     "desc": "ChatGPT에서 새로운 영업 플러그인과 30개 이상의 새롭고 확장된 파트너 플러그인을 살펴보고 잠재 고객을 조사하고, 피치를 준비하고, CRM을 업데이트하고, 거래를 진행하세요.",
-     "title_en": "Introducing ChatGPT for Sales",
-     "desc_en": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward."
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "5명의 빌더가 Gemini 4 Carbon으로 무엇을 만들고 있는지 확인해 보세요.",
-     "url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders/",
-     "at": "2026-11-18 06:00",
-     "desc": "Gemini 4 Carbon으로 제작한 다양한 프로젝트의 콜라주",
-     "title_en": "See what 5 builders are making with Gemini 4 Carbon",
-     "desc_en": "Collage of different projects made with Gemini 4 Carbon"
-    },
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "Gemini를 활용해 보세요",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-     "at": "2026-11-18 02:00",
-     "desc": "'무엇을 도와드릴까요?'라는 메시지가 표시되고 그 아래에 '작업 설명'이라는 자리 표시자 텍스트가 포함된 입력란이 있는 사용자 인터페이스입니다.",
-     "title_en": "Put Gemini to work for you",
-     "desc_en": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\"."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "법률 인텔리전스 분야를 선도하는 Astra for Law",
-     "url": "https://openai.com/index/astra-law-6-2",
-     "at": "2026-11-17 09:00",
-     "desc": "Astra for Law는 24개 법률 분야에 걸친 출시 평가에서 1위를 차지했습니다. 이제 모든 ChatGPT Enterprise 고객이 액세스를 요청할 수 있습니다.",
-     "title_en": "Astra for Law leads in legal intelligence",
-     "desc_en": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access."
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "MS, 'MAI 코드 2' 출시…앤트로픽급 코딩 성능에 비용은 5%",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217511",
-     "at": "2026-11-18 14:01",
-     "desc": "마이크로소프트(MS)가 오픈AI와 앤트로픽의 첨단 모델에 근접한 코딩 성능을 훨씬 낮은 비용으로 구현한 자체 AI 모델 'MAI 코드 2(MAI Code 2)'를 공개했다. 사이버 보안과 AI 에이전트의 판단 작업에 특화한 모델도 함께 선보이며, 외부 AI 모델에 대한 의존도를 줄이고 자체 모델 경쟁력을 강화하고 나섰다.MS는 17일(현지시간) 미국…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "텐센트 'Hy4 플래시' 출시...일상 업무 특화·작업 비용 95% 절감",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217484",
-     "at": "2026-11-18 03:18",
-     "desc": "텐센트가 문서 작성과 프레젠테이션 제작, 자료 조사 등 일상적인 업무에 특화한 저비용 AI 모델을 선보였다. 자체 평가에서 기존 모델보다 작업당 비용을 최대 95% 줄이면서도 사용자 만족도는 앤트로픽의 '클로드 하이쿠 5.5'에 근접한 수준을 기록했다.텐센트는 16일(현지시간) 'Hy4 플래시(Hy4 flash)'를 출시했다. 지난 4일 공개한 대형 모델…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "오픈AI, 세계 2위 성능 'GPT-6.2 아스트라' 출시...API 20% 인하",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217513",
-     "at": "2026-11-18 15:48",
-     "desc": "오픈AI가 차세대 플래그십 모델 'GPT-6.2 아스트라(Astra)'와 'GPT-6.2 솔(Sol)'을 출시했다. 안전성 문제로 이전 버전의 출시를 취소한 지 약 50일 만으로, 종합 성능 평가에서 세계 2위에 오르고 API 가격도 20% 인하하는 등 성능과 비용 경쟁력을 동시에 강화했다.오픈AI는 17일(현지시간) 공식 블로그를 통해 최고 성능 모델인…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "오픈AI, 아동 성착취물 탐지 AI 공개...챗GPT 경고·24시간 이용 정지 기능도 도입",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217501",
-     "at": "2026-11-18 01:15",
-     "desc": "오픈AI가 AI로 생성한 이미지까지 식별할 수 있는 아동 성착취물(CSAM) 탐지 도구를 공개하고, '챗GPT'에 유해 콘텐츠 생성을 억제하는 경고 및 이용 제한 기능을 도입한다. 개발자를 위한 안전 지침과 수사기관의 아동 보호 활동을 지원하는 AI 도구도 함께 제공한다.오픈AI는 16일(현지시간) 새로운 이미지 분류기 도입, 챗GPT 내 경고 및 계정…"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "킹스 트러스트(The King’s Trust)와 OpenAI, 1백만 파운드 규모의 파트너십 체결",
-     "url": "https://openai.com/index/the-kings-trust-and-openai",
-     "at": "2026-11-16 09:00",
-     "desc": "킹스 트러스트(The King’s Trust)와 OpenAI가 영국 전역의 청소년 최대 2만 5,000명이 직업을 위한 실용적인 AI 기술을 습득할 수 있도록 지원하는 1백만 파운드 규모의 파트너십을 시작합니다.",
-     "title_en": "The King’s Trust and OpenAI launch £1m partnership",
-     "desc_en": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "새로운 도구와 지원을 통해 온라인 아동 성적 학대 방지 노력 강화",
-     "url": "https://openai.com/index/strengthening-online-child-safety",
-     "at": "2026-11-17 02:00",
-     "desc": "새로운 도구, 실용적인 지침, 파트너십은 온라인 아동 성적 착취 및 학대를 예방하고, 적발하고, 대응하는 데 도움이 될 것입니다.",
-     "title_en": "Strengthening the fight against online child sexual abuse with new tools and support",
-     "desc_en": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "LVMH의 미디어 부문, OpenAI와의 전략적 파트너십 체결 발표",
-     "url": "https://openai.com/index/lvmh-media-division-partnership",
-     "at": "2026-11-16 18:00",
-     "desc": "LVMH의 미디어 부문과 OpenAI가 AI를 통해 저널리즘을 지원하고 ChatGPT를 통해 LVMH의 출판물을 더욱 쉽게 접할 수 있도록 하는 파트너십을 발표했습니다.",
-     "title_en": "LVMH’s Media Division announces strategic partnership with OpenAI",
-     "desc_en": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "과학자들이 AI를 더 폭넓게 활용할 수 있도록 지원",
-     "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-     "at": "2026-11-17 02:00",
-     "desc": "당사는 학술 연구자를 위한 ChatGPT 프로그램을 확대하여 전 세계 20만 명의 연구자에게 최첨단 모델에 대한 무료 액세스 권한을 제공하고 있습니다.",
-     "title_en": "Broadening access to AI for scientists",
-     "desc_en": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models."
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "Gemini 앱에 지역별 음성이 도입되고 있습니다.",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/",
-     "at": "2026-11-17 03:45",
-     "desc": "이제 Gemini에서 Android 및 iOS용 지역 음성 66개를 제공합니다. 앱과의 상호작용에 자연스러운 현지 방언을 선택하세요. 지금 바로 마음에 드는 음성을 선택하세요.",
-     "title_en": "Regional voices are rolling out in the Gemini app.",
-     "desc_en": "Gemini now offers 66 regional voices on Android and iOS. Choose a natural, local dialect for your app interactions. Pick your favorite voice today."
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "\"챗GPT에 SNS 데이터 연동\"...뉴엔AI, 소셜 분석 MCP 출시",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217458",
-     "at": "2026-11-17 00:56",
-     "desc": "뉴엔AI(대표 배성환)는 자사의 소셜미디어 데이터 검색·분석 기능과 연동되는 '퀘타아이 MCP'를 출시했다고 16일 밝혔다.퀘타아이 MCP는 별도 API 개발 없이 챗GPT·클로드 등 생성형 AI에 뉴엔AI의 소셜미디어 분석 기능을 연동하고 자연어로 질문하면 AI가 적합한 분석 도구를 선택, 데이터를 조회·분석할 수 있다.SNS와 온라인 커뮤니티 등 실제…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "알리바바 '큐원4 맥스' 정식 출시…성능 높이고 작업 비용 67% 절감",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217466",
-     "at": "2026-11-17 03:31",
-     "desc": "알리바바가 차세대 AI 모델 '큐원4 맥스(Qwen4-Max)'의 기술 사양과 성능 평가 결과를 공개하고 정식 출시했다. 전작과 같은 2조4000억개 규모의 매개변수를 유지하면서 실제 연산에 사용하는 매개변수를 25% 줄였으며, 외부 평가에서는 성능이 향상되고 작업당 비용은 약 67% 감소한 것으로 나타났다.알리바바 큐원팀은 16일(현지시간) 공식…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "앤트그룹, 로봇에 '촉각' 더하는 AI 공개…물체 잡는 힘까지 판단",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217455",
-     "at": "2026-11-17 02:57",
-     "desc": "앤트그룹이 로봇이 손끝의 촉각 정보를 이해하고 물체를 잡는 힘까지 판단할 수 있도록 하는 AI 모델을 공개했다. 시각과 언어, 동작 생성에 이어 촉각까지 로봇 AI에 결합한 것으로, 열쇠로 자물쇠를 열거나 치약을 적절한 힘으로 짜는 등 섬세한 손동작을 구현할 수 있도록 했다.앤트그룹 산하 로비앤트(Robbyant)는 10일 촉각 기반 로봇 파운데이션 모델…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "네이버 카페에 AI 에이전트 도입...3개 카페서 베타 테스트 진행",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217453",
-     "at": "2026-11-17 00:55",
-     "desc": "네이버(대표 최수연)는 네이버 카페 회원을 위한 ‘AI 카페 에이전트'의 비공개 베타 테스트(CBT)를 진행 중이라고 16일 밝혔다.AI 카페 에이전트는 카페에 축적된 정보를 바탕으로 사용자 질문에 답변하고 관련 원문으로 연결하는 서비스이다. 일반 검색이나 범용 AI로는 찾기 어려운 게시글과 댓글 속 경험·노하우를 답변에 반영, 회원들의 다양한 의견까지…"
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Modern Web Guidance 1.0 - 코딩 에이전트에 최신 웹 개발 지침을 제공하는 스킬 모음",
-     "url": "https://news.hada.io/topic?id=37324",
-     "at": "2026-11-17 10:10",
-     "desc": ""
     }
    ]
   }
