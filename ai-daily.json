@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "days": [
+  {
+   "date": "2026-12-04",
+   "count": 10,
+   "items": [
+    {
+     "tier": 1,
+     "source": "구글 제미나이 블로그",
+     "title": "Gemini 4 Live 및 Gemini 4 Live Translate 소개",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "at": "2026-12-03 02:00",
+     "desc": "텍스트 읽기: Gemini 4 Live 및 Gemini 4 Live Translate 소개",
+     "title_en": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+     "desc_en": "Text reading: Introducing Gemini 4 Live & Gemini 4 Live Translate"
+    },
+    {
+     "tier": 1,
+     "source": "구글 AI 블로그",
+     "title": "Gemini API에 대화 중간 지침 도입",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "at": "2026-12-04 03:00",
+     "desc": "대화 중간 지침 및 도구 변경 사항 미리 보기",
+     "title_en": "Introducing mid-conversation instructions in the Gemini API",
+     "desc_en": "Mid-conversation instruction and tool changes preview"
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "프론티어 인텔리전스에 대한 수요",
+     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+     "at": "2026-12-03 05:00",
+     "desc": "OpenAI 경제 연구팀은 비즈니스에서 최첨단 추론 모델의 사용이 어떻게 증가하고 있는지, 그리고 사용이 역할과 기능에 따라 어떻게 달라지는지 살펴봅니다.",
+     "title_en": "The demand for frontier intelligence",
+     "desc_en": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "Intuit와 OpenAI가 복잡한 워크플로를 보호하기 위해 NightFalcon을 구축합니다.",
+     "url": "https://openai.com/business/customer-stories/intuit",
+     "at": "2026-12-03 23:00",
+     "desc": "NightFalcon은 Intuit의 비즈니스 맥락과 OpenAI의 사이버 역량을 결합하여 조사를 자동화하고 문제 해결을 지원합니다.",
+     "title_en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+     "desc_en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+    },
+    {
+     "tier": 1,
+     "source": "구글 AI 블로그",
+     "title": "쌍둥이자리 연말연시 트렌드 3가지 — 그리고 시도해 볼 만한 프롬프트",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+     "at": "2026-12-03 23:00",
+     "desc": "세 개의 카드가 나란히 비스듬히 놓여 있습니다. 왼쪽에는 트리 아래에 놓인 포장된 크리스마스 선물이 있고, 가운데에는 스마트폰으로 요리 재료를 촬영하는 사람이 있으며, 오른쪽에는...",
+     "title_en": "3 Gemini holiday trends — and prompts to try",
+     "desc_en": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from…"
+    },
+    {
+     "tier": 1,
+     "source": "구글 제미나이 블로그",
+     "title": "14명의 빌더가 Gemini 4 모델로 무엇을 만들고 있는지 확인해 보세요.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+     "at": "2026-12-03 02:00",
+     "desc": "네온사인으로 빛나는 스카이라인, 픽셀 아트 스타일의 스위치, 빨간색 나비, 농구 슛 차트, 범선, 스테인드글라스 블록 타워가 담긴 콜라주입니다.",
+     "title_en": "See what 14 builders are making with Gemini 4 models",
+     "desc_en": "Collage of a neon skyline, pixel-art switch, red butterfly, basketball shot chart, sailboat, and stained-glass block tower."
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "조율 상태를 측정하는 방법",
+     "url": "https://openai.com/index/how-we-measure-alignment",
+     "at": "2026-12-03 21:00",
+     "desc": "당사는 정적 평가, 훈련 및 배포 중 모니터링, 적대적 감사를 통해 정렬을 측정합니다. 각 접근 방식이 무엇을 밝힐 수 있고 어디에서 한계를 보이는지 설명합니다.",
+     "title_en": "How we measure alignment",
+     "desc_en": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "Pillsbury, 자사의 집단적 법률 지식에 대한 접근 방식을 재고하다",
+     "url": "https://openai.com/business/customer-stories/pillsbury",
+     "at": "2026-12-03 17:00",
+     "desc": "Oz Benamram 최고 AI 책임자가 AI가 어떻게 변호사들이 법적 판단을 스스로 내리면서도 회사의 이전 업무를 활용할 수 있도록 도울 수 있는지 설명합니다.",
+     "title_en": "Pillsbury is rethinking access to its collective legal knowledge",
+     "desc_en": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "구글, '제미나이 4 라이브' 공개...오픈AI 음성 모델 가격의 5분의 1",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218059",
+     "at": "2026-12-03 21:48",
+     "desc": "구글이 실시간 음성 대화와 통역에 특화한 AI 모델 '제미나이 4 라이브(Gemini 4 Live)'와 '제미나이 4 라이브 트랜슬레이트(Gemini 4 Live Translate)'를 공개했다. 기존 모델 대비 응답 속도를 3배 이상 높이고 오픈AI의 고성능 실시간 음성 모델보다 저렴한 가격을 앞세워 기업용 AI 에이전트와 스마트 안경 시장 공략에…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "알리바바, 대화 중에도 업무 수행하는 전이중 음성 AI 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218079",
+     "at": "2026-12-04 02:25",
+     "desc": "알리바바가 사용자와 실시간으로 대화하면서 복잡한 업무까지 동시에 처리하는 음성 AI를 공개했다. 사용자가 작업이 끝날 때까지 기다리지 않고 대화를 이어가며 추가 지시를 내릴 수 있는 것이 특징이다.알리바바는 지난달 30일 실시간 음성 AI 모델 '큐원 오디오 3.1 라이브(Qwen-Audio-3.1-Live)'를 공개했다.사용자의 음성을 듣는 동시에…"
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "count": 10,
@@ -1066,106 +1168,6 @@
      "url": "https://www.aitimes.com/news/articleView.html?idxno=217578",
      "at": "2026-11-20 00:14",
      "desc": "북한이 과학기술 분야의 질문에 답하고 번역 등을 수행하는 AI 챗봇 '지혜의 샘'을 공개했다. 챗GPT와 비슷한 대화형 인터페이스를 갖췄지만 정치·사회 관련 질문을 금지하고 있으며, 자체 개발한 파운데이션 모델이 아닌 해외 오픈웨이트 모델을 활용했을 가능성이 제기됐다.미국의 북한 전문매체 38노스는 18일(현지시간) 북한 교육방송 룡남산TV가 지난 17일…"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "이제 메모리 용량이 적은 Android 기기에서도 Gemini 앱을 사용할 수 있습니다.",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-     "at": "2026-11-19 02:00",
-     "desc": "이제 Google Gemini 앱이 메모리가 적은 Android 기기도 지원합니다. 휴대폰에서 Gemini Live 및 맞춤형 이미지 생성 기능을 이용해 보세요. 지금 앱을 다운로드하세요.",
-     "title_en": "The Gemini app is now available on lower-memory Android devices.",
-     "desc_en": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today."
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "Gemini 4 Neon 소개",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-     "at": "2026-11-19 06:00",
-     "desc": "Gemini 4 Neon용 히어로 이미지",
-     "title_en": "Introducing Gemini 4 Neon",
-     "desc_en": "hero image for Gemini 4 Neon"
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "Genie 4를 이제 이용하실 수 있습니다.",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-     "at": "2026-11-19 03:00",
-     "desc": "Genie 4 소개",
-     "title_en": "Genie 4 is now available",
-     "desc_en": "Introduction to Genie 4"
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "코덱스 샌드박스 내부",
-     "url": "https://openai.com/index/inside-the-codex-sandbox",
-     "at": "2026-11-18 17:00",
-     "desc": "Codex가 macOS, Linux 및 Windows에서 사용자가 제어하는 파일 시스템 및 네트워크 제한을 적용하면서 머신에서 명령을 실행하는 방법을 확인하세요.",
-     "title_en": "Inside the Codex sandbox",
-     "desc_en": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "OpenAI 모델을 활용한 칩 설계 발전",
-     "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-     "at": "2026-11-18 09:00",
-     "desc": "OpenAI 모델은 Jalapeño 실리콘에 사용되는 회로를 최적화하고 RISC‑V 코어 설계를 개선하여 GPT‑6 Astra를 통한 AI 지원 칩 설계의 진전을 보여주었습니다.",
-     "title_en": "Advancing chip design with OpenAI models",
-     "desc_en": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "연구 가속화: 불규칙한 경계",
-     "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-     "at": "2026-11-18 17:00",
-     "desc": "OpenAI는 코딩 에이전트가 AI 연구를 가속화하는 방식, 코딩 에이전트의 성능이 여전히 고르지 않은 부분, 그리고 이러한 현상이 재귀적 자기 개선에 대해 무엇을 시사하는지 측정합니다.",
-     "title_en": "Research acceleration: The jagged frontier",
-     "desc_en": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "첨단 AI 위험 관리: 학습에서 배포까지",
-     "url": "https://openai.com/index/managing-frontier-ai-risk",
-     "at": "2026-11-18 15:00",
-     "desc": "OpenAI는 모델 정렬, 샌드박싱, 차단 보호 조치 및 모니터링을 통해 훈련에서 배포에 이르기까지 최첨단 AI 위험을 관리하는 방법을 설명합니다.",
-     "title_en": "Managing frontier AI risk: From training to deployment",
-     "desc_en": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "리퀴드 AI, 의사결정 모델 'd1.2' 출시…AA 평가 1위",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217536",
-     "at": "2026-11-19 02:39",
-     "desc": "리퀴드 AI가 텍스트와 이미지, 오디오를 처리하는 옴니모달 의사결정 모델 'd1.2'와 'd1.2-울트라'를 출시했다. 상위 모델인 d1.2-울트라는 아티피셜 애널리시스(AA)의 의사결정 모델 평가에서 1위를 차지했다.리퀴드 AI는 16일(현지시간) 의사결정 모델 신제품 'd1.2'와 'd1.2-울트라'를 출시했다고 공식 발표했다. 두 모델은 기존…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "노타, AI 에이전트 성능 높이는 풀스택 최적화 기술 공개...\"시간 47%·토큰 60% 절감\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217515",
-     "at": "2026-11-18 23:48",
-     "desc": "노타(대표 채명수)는 19일 AI 모델 경량화와 GPU 커널 최적화에 AI 에이전트의 작업 흐름까지 제어하는 ‘풀스택 최적화’ 기술을 공개했다.회사 측은 동일한 AI 모델과 GPU 환경에서 코딩 에이전트 클라인 기본 구성 대비 작업 시간을 최대 47%, 출력 토큰을 최대 60% 줄여 별도의 장비 증설이나 모델 교체 없이 기존 AI 인프의 활용 효율을…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "퍼플렉시티, AI 에이전트 16개가 협업·상호 검증하는 기능 출시",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217543",
-     "at": "2026-11-19 02:28",
-     "desc": "퍼플렉시티가 복잡한 업무를 여러 AI 에이전트가 나눠 수행하고 서로의 결과를 검증하는 기능을 선보였다. 오픈AI와 앤트로픽, 구글의 AI 모델을 동시에 투입해 분석 결과와 가정을 교차 확인하는 방식으로, 금융 분석과 기업 실사, 연구 등 복잡하고 정확성이 중요한 작업의 신뢰도를 높이겠다는 목표다.퍼플렉시티는 17일(현지시간) AI 에이전트 플랫폼…"
     }
    ]
   }
