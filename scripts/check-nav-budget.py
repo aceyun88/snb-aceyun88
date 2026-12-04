@@ -39,11 +39,12 @@ def w(text, px):
 
 
 def top_items(font, pad):
-    """상단 메뉴 6개의 필요 폭 — nav-chrome 의 정의를 그대로 쓴다."""
+    """상단 메뉴 7개(강의요청 단추 제외)의 필요 폭 — nav-chrome 의 정의를 그대로 쓴다."""
     items = []
     items.append(('소개', w('소개', font) + 13 + pad * 2 + 6))          # + 캐럿
     items.append(('기관 의뢰', w('기관 의뢰', font) + 7 + pad * 2 + 7))   # + 금색 점
     items.append(('PK-PDCA', w('PK-PDCA', font) + 13 + pad * 2 + 6))   # + 캐럿(묶음 메뉴)
+    items.append(('실습 자료', w('실습 자료', font) + 15 + 6 + pad * 2))   # + 자물쇠 아이콘(2026-12-04)
     items.append(('AI 업무지시서', w('AI 업무지시서', font) + pad * 2))
     items.append(('칼럼·저서', w('칼럼·저서', font) + 13 + pad * 2 + 6))
     return items
@@ -65,7 +66,7 @@ def need(vw):
         return 44 + 10 + w('윤성임', 17) + 10 + 44
     font, pad, role, apply_px = b
     logo = (w('AI융합교육전문가', 13) + 7 if role else 0) + w('윤성임', 19)
-    nav = sum(x[1] for x in top_items(font, pad)) + 4 * 2
+    nav = sum(x[1] for x in top_items(font, pad)) + 5 * 2
     apply_btn = w('강의요청', apply_px) + (36 if vw > 1179 else 28)
     search = 44
     gaps = 3 * (14 if vw > 1179 else 12)

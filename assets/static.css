@@ -160,7 +160,7 @@ img{max-width:100%}
 }
 @media print{.sitefoot,.req .btns{display:none}}
 
-/* ── NAV:CSS:BEGIN  상단 메뉴(표준 6개) · 모바일 드로어 · 하단 탭바
+/* ── NAV:CSS:BEGIN  상단 메뉴(표준 7개) · 모바일 드로어 · 하단 탭바
    scripts/nav-chrome.py 가 만든다. 이 블록은 직접 고치지 말고 그 파일을 고친 뒤
    scripts/apply-nav.py 를 돌린다(2026-11-30 메뉴·모바일 UX 개편 1단계). ── */
 :root{--sitebar-h:64px;--tabbar-h:56px}
@@ -227,7 +227,7 @@ body[data-drawer="open"]{overflow:hidden}
 .tabbar a svg{width:22px;height:22px}
 .tabbar a[aria-current="page"],.tabbar a:hover{color:var(--navy)}
 .tabbar a[aria-current="page"] svg{stroke-width:2.4}
-/* 1024~1179px — 메뉴 6개와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(폭 예산은 scripts/check-nav-budget.py) */
+/* 1024~1179px — 메뉴 7개와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(폭 예산은 scripts/check-nav-budget.py) */
 @media(min-width:1024px) and (max-width:1179px){
   .topbar .logo .logo-role{display:none}
   .topbar .nav-links{font-size:15.5px}

@@ -6,8 +6,9 @@
     articles 2종이 모두 같은 메뉴를 쓴다. 마크업과 CSS 를 여기서만 고치고
     scripts/apply-nav.py 로 모든 페이지에 반영한다(2026-11-30 메뉴·모바일 UX 개편 1단계).
 
-표준 6개(2026-11-30 확정, 같은 날 2단계에서 PK-PDCA를 묶음 메뉴로)
+표준 7개(6개는 2026-11-30 확정, 같은 날 2단계에서 PK-PDCA를 묶음 메뉴로)
     소개 · 기관 의뢰(강조) · PK-PDCA(실습·자료실) · AI 업무지시서 · 칼럼·저서 · 강의요청
+    2026-12-04 7번째 「실습 자료」(/practice/, 비밀번호로 여는 수강생 전용 — 박사님 결정)
 
 원칙
     · 스크립트가 죽어도 메뉴가 열린다 — 2차 목록은 <details> 다.
@@ -20,6 +21,10 @@ BRIDGE_START = 'https://bridge.socialnbiz.com/start'       # 수강생 실습 �
 BRIDGE_RES = 'https://bridge.socialnbiz.com/resources'     # 가이드·워크북·피클 사례
 PACK = 'https://prompt.socialnbiz.com/'   # 2단계에서 bridge /prompts 로 옮긴다
 FORM = 'https://forms.gle/zseFvFP8LaFWBUG29'
+PRACTICE = '/practice/'   # 수강생 전용 실습 자료 — 비밀번호로 여는 암호화 페이지(2026-12-04)
+LOCK = ('<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" '
+        'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/>'
+        '<path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>')
 
 # 2차 목록 — 소개 안에 들어가는 것들(현행 홈의 앵커를 하나도 잃지 않는다)
 # (주소, 이름, 위치 키) — 위치 키는 aria-current 표시와, 데이터가 있을 때만 보이는 항목의 id 에 쓴다
@@ -39,7 +44,7 @@ WORKS = [
     ('/articles/', '아티클', 'articles'),
 ]
 
-CURRENT_KEYS = {'institutions', 'books', 'columns', 'clients', 'articles'}
+CURRENT_KEYS = {'institutions', 'books', 'columns', 'clients', 'articles', 'practice'}
 
 
 def _path(path):
@@ -62,7 +67,7 @@ def _link(href, label, cur=False, cls='', ident='', extra=''):
 
 
 def header_html(current=''):
-    """상단 띠 — 표준 6개. current 는 institutions·books·columns·clients·articles 중 하나."""
+    """상단 띠 — 표준 7개. current 는 institutions·books·columns·clients·articles·practice 중 하나."""
     out = []
     out.append('<!-- NAV:BEGIN — scripts/nav-chrome.py 가 만든다. 이 블록은 직접 고치지 않는다 -->')
     out.append('<header class="topbar no-print">')
@@ -91,6 +96,9 @@ def header_html(current=''):
     out.append('          ' + _link(BRIDGE, 'PK-PDCA 브릿지 홈'))
     out.append('        </div>')
     out.append('      </details>')
+    # ③-2 실습 자료 — 강의에서 받은 비밀번호로 여는 수강생 전용(2026-12-04)
+    out.append('      ' + _link(PRACTICE, '실습 자료' + LOCK, current == 'practice',
+                              extra='title="강의 시간에 안내한 비밀번호로 여는 수강생 전용 자료"'))
     # ④ AI 업무지시서
     out.append('      ' + _link(PACK, 'AI 업무지시서', extra='title="AI 업무 지시서 173선 — 프롬프트 팩"'))
     # ⑤ 칼럼·저서
@@ -148,6 +156,7 @@ def drawer_html(current=''):
     out.append('          ' + _link(BRIDGE, 'PK-PDCA 브릿지 홈'))
     out.append('        </div>')
     out.append('    </details>')
+    out.append('    ' + _link(PRACTICE, '실습 자료 — 수강생 전용' + LOCK, current == 'practice'))
     out.append('    ' + _link(PACK, 'AI 업무지시서 173선'))
     out.append('    <details open><summary>칼럼·저서</summary>')
     out += _sub(WORKS, current)
@@ -232,7 +241,7 @@ SCRIPT = """<script>
 </script>"""
 
 
-CSS = """/* ── NAV:CSS:BEGIN  상단 메뉴(표준 6개) · 모바일 드로어 · 하단 탭바
+CSS = """/* ── NAV:CSS:BEGIN  상단 메뉴(표준 7개) · 모바일 드로어 · 하단 탭바
    scripts/nav-chrome.py 가 만든다. 이 블록은 직접 고치지 말고 그 파일을 고친 뒤
    scripts/apply-nav.py 를 돌린다(2026-11-30 메뉴·모바일 UX 개편 1단계). ── */
 :root{--sitebar-h:64px;--tabbar-h:56px}
@@ -299,7 +308,7 @@ body[data-drawer="open"]{overflow:hidden}
 .tabbar a svg{width:22px;height:22px}
 .tabbar a[aria-current="page"],.tabbar a:hover{color:var(--navy)}
 .tabbar a[aria-current="page"] svg{stroke-width:2.4}
-/* 1024~1179px — 메뉴 6개와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(폭 예산은 scripts/check-nav-budget.py) */
+/* 1024~1179px — 메뉴 7개와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(폭 예산은 scripts/check-nav-budget.py) */
 @media(min-width:1024px) and (max-width:1179px){
   .topbar .logo .logo-role{display:none}
   .topbar .nav-links{font-size:15.5px}

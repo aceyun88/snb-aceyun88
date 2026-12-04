@@ -5,7 +5,7 @@
 
 하는 일
     1) index.html · books · columns · clients · institutions · articles 두 쪽의 머리 부분을
-       scripts/nav-chrome.py 의 표준 6개 메뉴로 바꾼다(<!-- NAV:BEGIN --> … <!-- NAV:END -->).
+       scripts/nav-chrome.py 의 표준 7개 메뉴로 바꾼다(<!-- NAV:BEGIN --> … <!-- NAV:END -->).
     2) index.html 의 <style> 끝에 NAV:CSS 블록을 넣는다.
     3) assets/static.css 끝에 같은 NAV:CSS 블록을 넣는다(두 곳 내용이 같아야 한다).
 
@@ -31,6 +31,7 @@ PAGES = [
     ('institutions/index.html', 'institutions'),
     ('articles/index.html', 'articles'),
     ('articles/ai-question-method/index.html', 'articles'),
+    ('practice/index.html', 'practice'),
 ]
 
 BEGIN, END = '<!-- NAV:BEGIN', '<!-- NAV:END -->'
