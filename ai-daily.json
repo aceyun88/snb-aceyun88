@@ -7,16 +7,6 @@
    "items": [
     {
      "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "Gemini 4 Live 및 Gemini 4 Live Translate 소개",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-     "at": "2026-12-03 02:00",
-     "desc": "텍스트 읽기: Gemini 4 Live 및 Gemini 4 Live Translate 소개",
-     "title_en": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-     "desc_en": "Text reading: Introducing Gemini 4 Live & Gemini 4 Live Translate"
-    },
-    {
-     "tier": 1,
      "source": "구글 AI 블로그",
      "title": "Gemini API에 대화 중간 지침 도입",
      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -27,13 +17,13 @@
     },
     {
      "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "프론티어 인텔리전스에 대한 수요",
-     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-     "at": "2026-12-03 05:00",
-     "desc": "OpenAI 경제 연구팀은 비즈니스에서 최첨단 추론 모델의 사용이 어떻게 증가하고 있는지, 그리고 사용이 역할과 기능에 따라 어떻게 달라지는지 살펴봅니다.",
-     "title_en": "The demand for frontier intelligence",
-     "desc_en": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+     "source": "구글 AI 블로그",
+     "title": "2026년 11월에 발표한 최신 AI 뉴스",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+     "at": "2026-12-04 02:00",
+     "desc": "다양한 AI 뉴스 업데이트를 묘사한 이미지 카드를 통해 이동하는 히어로 자산을 보여주는 iframe",
+     "title_en": "The latest AI news we announced in November 2026",
+     "desc_en": "iframe showing a hero asset moving through image cards depicting different AI news updates"
     },
     {
      "tier": 1,
@@ -48,22 +38,12 @@
     {
      "tier": 1,
      "source": "구글 AI 블로그",
-     "title": "쌍둥이자리 연말연시 트렌드 3가지 — 그리고 시도해 볼 만한 프롬프트",
+     "title": "쌍둥이자리 연말연시 트렌드 3가지 — 시도해 볼 만한 프롬프트",
      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
      "at": "2026-12-03 23:00",
-     "desc": "세 개의 카드가 나란히 비스듬히 놓여 있습니다. 왼쪽에는 트리 아래에 놓인 포장된 크리스마스 선물이 있고, 가운데에는 스마트폰으로 요리 재료를 촬영하는 사람이 있으며, 오른쪽에는...",
+     "desc": "세 장의 카드가 나란히 비스듬히 놓여 있습니다. 왼쪽에는 트리 아래에 놓인 포장된 크리스마스 선물이 있고, 가운데에는 스마트폰으로 요리 재료를 촬영하는 사람이 있으며, 오른쪽에는...에서 바라본 도시 풍경이 있습니다.",
      "title_en": "3 Gemini holiday trends — and prompts to try",
      "desc_en": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from…"
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "14명의 빌더가 Gemini 4 모델로 무엇을 만들고 있는지 확인해 보세요.",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
-     "at": "2026-12-03 02:00",
-     "desc": "네온사인으로 빛나는 스카이라인, 픽셀 아트 스타일의 스위치, 빨간색 나비, 농구 슛 차트, 범선, 스테인드글라스 블록 타워가 담긴 콜라주입니다.",
-     "title_en": "See what 14 builders are making with Gemini 4 models",
-     "desc_en": "Collage of a neon skyline, pixel-art switch, red butterfly, basketball shot chart, sailboat, and stained-glass block tower."
     },
     {
      "tier": 1,
@@ -78,7 +58,7 @@
     {
      "tier": 1,
      "source": "OpenAI 공식",
-     "title": "Pillsbury, 자사의 집단적 법률 지식에 대한 접근 방식을 재고하다",
+     "title": "Pillsbury, 자사의 집단적 법률 지식에 대한 접근 방식 재고",
      "url": "https://openai.com/business/customer-stories/pillsbury",
      "at": "2026-12-03 17:00",
      "desc": "Oz Benamram 최고 AI 책임자가 AI가 어떻게 변호사들이 법적 판단을 스스로 내리면서도 회사의 이전 업무를 활용할 수 있도록 도울 수 있는지 설명합니다.",
@@ -88,18 +68,34 @@
     {
      "tier": 2,
      "source": "AI타임스",
-     "title": "구글, '제미나이 4 라이브' 공개...오픈AI 음성 모델 가격의 5분의 1",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218059",
-     "at": "2026-12-03 21:48",
-     "desc": "구글이 실시간 음성 대화와 통역에 특화한 AI 모델 '제미나이 4 라이브(Gemini 4 Live)'와 '제미나이 4 라이브 트랜슬레이트(Gemini 4 Live Translate)'를 공개했다. 기존 모델 대비 응답 속도를 3배 이상 높이고 오픈AI의 고성능 실시간 음성 모델보다 저렴한 가격을 앞세워 기업용 AI 에이전트와 스마트 안경 시장 공략에…"
+     "title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218110",
+     "at": "2026-12-05 01:52",
+     "desc": "구글이 환자 기록 분석과 임상 지침 검색 등 의료진의 진료 업무를 지원하는 에이전트 기능을 강화한 의료 업무 지원 AI 모델을 공개했다. 특히 소형 모델은 인터넷 연결 없이 스마트폰에서도 구동할 수 있도록 설계했다.구글은 3일(현지시간) 공식 블로그를 통해 오픈 모델 '메드젬마 2(MedGemma 2)'를 공개했다.'젬마 4(Gemma 4)'를 기반으로…"
     },
     {
      "tier": 2,
      "source": "AI타임스",
-     "title": "알리바바, 대화 중에도 업무 수행하는 전이중 음성 AI 공개",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218079",
-     "at": "2026-12-04 02:25",
-     "desc": "알리바바가 사용자와 실시간으로 대화하면서 복잡한 업무까지 동시에 처리하는 음성 AI를 공개했다. 사용자가 작업이 끝날 때까지 기다리지 않고 대화를 이어가며 추가 지시를 내릴 수 있는 것이 특징이다.알리바바는 지난달 30일 실시간 음성 AI 모델 '큐원 오디오 3.1 라이브(Qwen-Audio-3.1-Live)'를 공개했다.사용자의 음성을 듣는 동시에…"
+     "title": "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218121",
+     "at": "2026-12-05 02:08",
+     "desc": "마이크로소프트(MS)가 1시간 분량의 음성을 6초 이내에 텍스트로 변환하는 자체 AI 모델을 공개했다. 처리 속도는 경쟁 모델의 최대 8.7배에 달하며, 다국어 음성 인식 정확도 평가에서도 구글과 오픈AI 등의 모델을 앞섰다.MS는 3일(현지시간) 차세대 음성 인식 모델 'MAI 트랜스크라이브 2.5(MAI Transcribe 2.5)'를 출시했다고…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218098",
+     "at": "2026-12-04 20:58",
+     "desc": "딥시크가 사이버 공격과 화학·생물학적 위협 등 안전 문제를 이유로 고위험 AI 모델의 가중치 공개를 제한할 수 있는 기준을 마련했다. 기존의 오픈웨이트 정책을 유지하되, 고위험 모델에는 강화된 안전 기준을 적용하기로 했다.딥시크는 3일 공식 웹사이트에 공개한 AI 위험 관리 정책을 통해 모델의 위험 수준을 세 단계로 구분하고, 일정 수준 이상의 위험이…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "\"트랜스포머 대체 목표\"...400만 토큰 추론 모델 '서브Q 서번트' 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218109",
+     "at": "2026-12-05 01:45",
+     "desc": "AI 스타트업 서브쿼드래틱(Subquadratic)이 400만 토큰의 컨텍스트를 지원하는 저비용 추론 모델을 출시했다. 기존 트랜스포머의 구조적 한계로 꼽히는 장문 처리 연산량 문제에 대응한 것으로, 대규모 코드 저장소와 기업 문서를 처리하는 AI 에이전트의 비용 절감에 초점을 맞췄다.서브쿼드래틱은 2일(현지시간) 공식 블로그를 통해 독자적인 희소 어텐션…"
     }
    ]
   },
