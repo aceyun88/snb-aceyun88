@@ -244,14 +244,18 @@ def dedupe_news(items):
         t = re.sub(r'^\[[^\]]+\]\s*', '', str(t))
         return re.sub(r'[^0-9A-Za-z가-힣]', '', t).lower()
 
-    keep = [x for x in items if x.get('source') != '소상공인뉴스']
-    ft = [norm(x['title']) for x in keep if x.get('source') == '파이낸스투데이']
-
     def same(a, b):
         return a == b or (len(a) >= 12 and len(b) >= 12 and (a.startswith(b[:14]) or b.startswith(a[:14])))
 
-    rest = [x for x in items if x.get('source') == '소상공인뉴스' and not any(same(t, norm(x['title'])) for t in ft)]
-    out = keep + rest
+    # 같은 보도자료·칼럼이 여러 매체에 함께 실리면 위 매체 한 곳만 남긴다
+    order = {'파이낸스투데이': 0, '한국IT산업뉴스': 1, '소상공인뉴스': 2, '한국강사신문': 3, '네이버 블로그': 4, '티스토리': 5}
+    kept, out = [], []
+    for x in sorted(items, key=lambda i: (order.get(i.get('source'), 9), '' if i.get('date') else '0')):
+        n = norm(x['title'])
+        if any(same(k, n) for k in kept):
+            continue
+        kept.append(n)
+        out.append(x)
     out.sort(key=lambda x: x.get('date') or '', reverse=True)
     return out
 
@@ -327,7 +331,7 @@ def build_columns():
 ''' + '        <div class="newsfilter" id="newsFilter" role="group" aria-label="글 종류로 거르기">' + ''.join(
         '<button type="button" class="' + ('on' if k == 'all' else '') + f'" data-f="{k}">{esc(label)} <em>{counts[k]}</em></button>'
         for k, label in FILTERS) + '</div>\n' + f'''        <p class="note" id="newsCount">{len(items)}건 보기</p>
-        <p class="note">같은 칼럼이 두 매체에 함께 실린 경우 파이낸스투데이 기사만 남겼습니다.</p>
+        <p class="note">같은 칼럼·보도가 여러 매체에 함께 실린 경우 파이낸스투데이 → 한국IT산업뉴스 → 소상공인뉴스 순으로 한 건만 남겼습니다.</p>
 ''' + '\n'.join(rows) + '''
         <p class="note">목록은 매체 공개 정보와 블로그 RSS를 매일 자동으로 확인해 갱신합니다. 취재·기고 문의는 <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a>으로 주십시오.</p>
       </div>

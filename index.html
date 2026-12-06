@@ -1474,14 +1474,18 @@ body[data-drawer="open"]{overflow:hidden}
     const PAGE = 15; let items = [], filter = '전체', q = '', shown = PAGE;
     const tagClass = s => s.includes('소셜비즈테크') ? '' : s.includes('리터러시') ? 't2' : s.includes('인터뷰') ? 't3' : 't4';
     const esc = t => t.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-    // 같은 칼럼이 파이낸스투데이와 소상공인뉴스에 함께 실리면 파이낸스투데이만 남긴다(제목의 글자만 비교). 다른 매체의 기사는 그대로 둔다
+    // 같은 보도자료·칼럼이 여러 매체에 함께 실리면 파이낸스투데이 → 한국IT산업뉴스 → 소상공인뉴스 순으로 한 건만 남긴다(제목의 글자만 비교)
     const norm = t => String(t).replace(/^\[[^\]]+\]\s*/, '').replace(/[^\p{L}\p{N}]/gu, '').toLowerCase();
     function dedupe(all){
-      const keep = all.filter(it => it.source !== '소상공인뉴스');
-      const ft = keep.filter(it => it.source === '파이낸스투데이').map(it => norm(it.title));
       const same = (a, b) => a === b || (a.length >= 12 && b.length >= 12 && (a.startsWith(b.slice(0, 14)) || b.startsWith(a.slice(0, 14))));
-      const rest = all.filter(it => it.source === '소상공인뉴스' && !ft.some(t => same(t, norm(it.title))));
-      return [...keep, ...rest].sort((a, b) => a.date < b.date ? 1 : -1);
+      const order = {'파이낸스투데이': 0, '한국IT산업뉴스': 1, '소상공인뉴스': 2, '한국강사신문': 3, '네이버 블로그': 4, '티스토리': 5};
+      const kept = [], out = [];
+      [...all].sort((a, b) => ((order[a.source] ?? 9) - (order[b.source] ?? 9)) || (a.date < b.date ? 1 : -1)).forEach(it => {
+        const n = norm(it.title);
+        if(kept.some(k => same(k, n))) return;
+        kept.push(n); out.push(it);
+      });
+      return out.sort((a, b) => a.date < b.date ? 1 : -1);
     }
     function filtered(){
       const rows = items.filter(it => (filter === '전체' || it.series === filter || it.source === filter) && (!q || it.title.toLowerCase().includes(q)));

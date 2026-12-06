@@ -132,35 +132,40 @@ def rss_items(xml, source):
         out.append((link, title, date, desc, cats))
     return out
 
-# ── 1) 파이낸스투데이 — 검색어별 목록 (page 1~5)
+# ── 1) 파이낸스투데이 — 기사검색은 POST로만 동작한다(GET 검색어는 무시되어 최신 목록이 돌아온다). page 1~5
 FN = 'https://www.fntoday.co.kr'
-KEYWORDS = ['윤성임', '소셜비즈테크', '소셜앤비즈', '한국AI융합비즈연구원']
-for word in KEYWORDS:
+
+def post(url, data):
+    body = urllib.parse.urlencode(data).encode()
+    hdr = dict(UA)
+    hdr.update({'Content-Type': 'application/x-www-form-urlencoded', 'Referer': 'https://www.fntoday.co.kr/'})
+    req = urllib.request.Request(url, data=body, headers=hdr)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode('utf-8', 'ignore')
+
+FN_WORDS = ['윤성임', '소셜앤비즈', '한국AI융합비즈연구원', '소셜비즈테크']
+for word in FN_WORDS:
     for page in range(1, 6):
-        url = f'{FN}/news/articleList.html?sc_area=A&view_type=sm&sc_word={urllib.parse.quote(word)}&page={page}'
         try:
-            h = get(url)
+            h = post(FN + '/news/articleList.html', {'sc_area': 'A', 'view_type': 'sm', 'sc_word': word, 'page': page})
         except Exception as e:
-            print('skip', url, e, file=sys.stderr); break
+            print('skip fntoday', word, page, e, file=sys.stderr); break
         rows = re.findall(r'class="list-titles"[^>]*>\s*<a href="([^"]+)"[^>]*>\s*<strong>([^<]+)</strong>.*?class="list-dated">([^<]+)</div>', h, re.S)
         if not rows:
             break
         for href, title, dated in rows:
             title = unesc(title)
-            if not any(k in title for k in ['윤성임', '소셜앤비즈', '소셜비즈테크', '한국AI융합비즈연구원']):
-                continue
             m = re.search(r'(\d{4}-\d{2}-\d{2})', dated)
             add(FN + href, title, m.group(1) if m else '', '파이낸스투데이', series_of(title))
 
-# ── 2) 한국강사신문 — 같은 구조(검색어 반영에는 브라우저형 헤더가 필요)
+# ── 2) 한국강사신문 — 같은 CMS라 기사검색도 POST로 보낸다
 LN = 'https://www.lecturernews.com'
 for word in ['윤성임']:
-    for page in range(1, 4):
-        url = f'{LN}/news/articleList.html?sc_area=A&view_type=sm&sc_word={urllib.parse.quote(word)}&page={page}'
+    for page in range(1, 6):
         try:
-            h = get(url)
+            h = post(LN + '/news/articleList.html', {'sc_area': 'A', 'view_type': 'sm', 'sc_word': word, 'page': page})
         except Exception as e:
-            print('skip', url, e, file=sys.stderr); break
+            print('skip lecturernews', word, page, e, file=sys.stderr); break
         rows = []
         for m in re.finditer(r'<h4 class="titles"><a href="([^"]+)"[^>]*>([^<]+)</a>', h):
             tail = h[m.end():m.end() + 1500]
@@ -170,14 +175,10 @@ for word in ['윤성임']:
             break
         for href, title, dated in rows:
             title = unesc(title)
-            if '윤성임' not in title:
-                continue
+            if not any(k in title for k in ['윤성임', '소셜앤비즈', '한국AI융합비즈연구원', '소셜비즈테크']):
+                continue            # 다른 분·기관 기사가 섞여 오므로 제목으로 한 번 더 가린다
             m = re.search(r'(\d{4})[.\-](\d{2})[.\-](\d{2})', dated)
-            if m:
-                date = f'{m.group(1)}-{m.group(2)}-{m.group(3)}'
-            else:
-                m2 = re.search(r'(\d{2})\.(\d{2})', dated)
-                date = f'{__import__("datetime").date.today().year}-{m2.group(1)}-{m2.group(2)}' if m2 else ''
+            date = f'{m.group(1)}-{m.group(2)}-{m.group(3)}' if m else ''
             add(LN + href, title, date, '한국강사신문', series_of(title))
 
 # ── 3) 소상공인뉴스(sbma.kr) — 칼럼&인터뷰 목록 + 일반 기사 목록
