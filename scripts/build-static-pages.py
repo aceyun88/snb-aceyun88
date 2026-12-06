@@ -256,10 +256,25 @@ def dedupe_news(items):
     return out
 
 
+PRESS_SOURCES = ('파이낸스투데이', '소상공인뉴스', '한국IT산업뉴스', '한국강사신문')
+FILTERS = [('all', '전체'), ('press', '언론 보도·칼럼'), ('naver', '네이버 블로그'), ('tistory', '티스토리')]
+
+
+def news_group(x):
+    """목록에서 거르는 갈래 — 누르면 언론 / 네이버 블로그 / 티스토리로 나눠 본다."""
+    if x.get('source') == '네이버 블로그': return 'naver'
+    if x.get('source') == '티스토리': return 'tistory'
+    return 'press'
+
+
 def build_columns():
     data = load('news.json')
     items = [x for x in data['items'] if x.get('title') and x.get('url')]
     items = dedupe_news(items)
+    counts = {k: 0 for k, _ in FILTERS}
+    for x in items:
+        counts[news_group(x)] += 1
+    counts['all'] = len(items)
 
     years = {}
     for x in items:
@@ -270,7 +285,7 @@ def build_columns():
         rows.append(f'        <div class="yeargroup"><h3>{esc(y)}년</h3><ul class="newslist">')
         for x in years[y]:
             t = re.sub(r'^\[[^\]]+\]\s*', '', x['title'])
-            rows.append(f'''          <li><a href="{esc(x['url'])}" target="_blank" rel="noopener">
+            rows.append(f'''          <li data-s="{news_group(x)}"><a href="{esc(x['url'])}" target="_blank" rel="noopener">
             <span class="d">{esc(x.get('date'))}</span>
             <span class="s">{esc(x.get('series') or '기사')}</span>
             <span class="t">{esc(t)}<em>{esc(x.get('source'))} ↗</em></span></a></li>''')
@@ -293,7 +308,7 @@ def build_columns():
 
     body = phead('COLUMNS & PRESS', '윤성임 칼럼·기사 아카이브',
                  '파이낸스투데이 「윤성임 소셜비즈테크」·「AI 리터러시」, 소상공인뉴스 「AI융합비즈마케팅」, '
-                 '한국강사신문 「AI비즈마케팅」에 쓴 칼럼과 인터뷰·기사를 한곳에 모았습니다.',
+                 '한국IT산업뉴스·한국강사신문에 쓴 칼럼과 기사, 네이버 블로그·티스토리에 공개한 강의 후기를 한곳에 모았습니다.',
                  [('칼럼·기사', '/columns/')])
     body += f'''    <section class="block">
       <div class="container">
@@ -307,19 +322,44 @@ def build_columns():
     </section>
     <section class="block tint">
       <div class="container">
-        <h2>언론 칼럼·기사 전체 목록</h2>
-        <p class="lead">{len(items)}건을 최신순으로 정리했습니다. 제목을 누르면 해당 매체 기사가 새 창에서 열립니다.</p>
+        <h2>칼럼·보도·블로그 전체 목록</h2>
+        <p class="lead">{len(items)}건을 최신순으로 정리했습니다. 제목을 누르면 원문이 새 창에서 열립니다. 블로그·티스토리는 강의 후기와 칼럼만 싣고, 사용법·정보성 글은 올리지 않습니다.</p>
+''' + '        <div class="newsfilter" id="newsFilter" role="group" aria-label="글 종류로 거르기">' + ''.join(
+        '<button type="button" class="' + ('on' if k == 'all' else '') + f'" data-f="{k}">{esc(label)} <em>{counts[k]}</em></button>'
+        for k, label in FILTERS) + '</div>\n' + f'''        <p class="note" id="newsCount">{len(items)}건 보기</p>
         <p class="note">같은 칼럼이 두 매체에 함께 실린 경우 파이낸스투데이 기사만 남겼습니다.</p>
 ''' + '\n'.join(rows) + '''
-        <p class="note">목록은 매체 공개 정보를 자동 수집해 갱신합니다. 취재·기고 문의는 <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a>으로 주십시오.</p>
+        <p class="note">목록은 매체 공개 정보와 블로그 RSS를 매일 자동으로 확인해 갱신합니다. 취재·기고 문의는 <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a>으로 주십시오.</p>
       </div>
     </section>
+    <script>
+    /* 칼럼·보도·블로그 목록 — 버튼으로 갈래를 골라 본다(스크립트가 없어도 전체 목록은 그대로 읽힌다) */
+    (function(){
+      var bar = document.getElementById('newsFilter');
+      if(!bar) return;
+      var rows = [].slice.call(document.querySelectorAll('.newslist li'));
+      var groups = [].slice.call(document.querySelectorAll('.yeargroup'));
+      var count = document.getElementById('newsCount');
+      function apply(f){
+        var n = 0;
+        rows.forEach(function(li){ var on = (f === 'all') || (li.getAttribute('data-s') === f); li.hidden = !on; if(on) n++; });
+        groups.forEach(function(g){ g.hidden = !g.querySelector('.newslist li:not([hidden])'); });
+        if(count) count.textContent = n + '건 보기';
+      }
+      bar.addEventListener('click', function(e){
+        var b = e.target.closest('button[data-f]');
+        if(!b) return;
+        [].forEach.call(bar.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); });
+        apply(b.getAttribute('data-f'));
+      });
+    })();
+    </script>
 '''
     title = '윤성임 칼럼·기사 아카이브 — AI 리터러시·AI 인문학·소상공인 마케팅 | 소셜앤비즈'
-    desc = ('파이낸스투데이·소상공인뉴스·한국강사신문에 쓴 윤성임의 칼럼과 인터뷰·기사를 최신순으로 모았습니다. '
-            'AI 리터러시, AI 인문학, 소상공인·농업 마케팅, AI 에이전트 업무 활용 글 목록.')
+    desc = ('파이낸스투데이·소상공인뉴스·한국IT산업뉴스·한국강사신문에 쓴 윤성임의 칼럼과 기사, '
+            '네이버 블로그·티스토리에 공개한 강의 후기를 최신순으로 모았습니다. AI 리터러시, AI 인문학, 소상공인·농업 마케팅 글 목록.')
     html = head(title, desc, '/columns/', ld,
-                keywords='윤성임 칼럼, AI 리터러시 칼럼, AI 인문학, 소상공인 마케팅 칼럼, 파이낸스투데이, 소상공인뉴스')
+                keywords='윤성임 칼럼, AI 리터러시 칼럼, AI 인문학, 소상공인 마케팅 칼럼, 파이낸스투데이, 소상공인뉴스, 강의 후기')
     html += body + FOOT
     return write('/columns/', html)
 

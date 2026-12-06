@@ -1,7 +1,35 @@
 {
- "updated": "2026-09-04",
- "_안내": "교육 현장 사진 한 장 = 항목 하나. src가 [ 로 시작하면 견본. 새 사진은 원본을 D:/Projects/snb-photos-original 에 두고, 웹용(가로 1600px 이하, JPG)으로 줄여 gallery/에 영문 이름으로 넣는다. 참여자 얼굴은 행사 공식 사진만.",
+ "updated": "2026-12-06",
+ "_안내": "교육 현장 사진 한 장 = 항목 하나. src가 [ 로 시작하면 견본. 새 사진은 원본을 D:/Projects/snb-photos-original 에 두고, 웹용(가로 1600px 이하, JPG)으로 줄여 gallery/에 영문 이름으로 넣는다. 참여자 얼굴은 행사 공식 사진만. url에는 그 현장의 공개된 네이버 블로그 강의 후기 주소를 넣는다(없으면 비운다).",
  "items": [
+  {
+   "src": "gallery/p18.jpg",
+   "org": "공주시 평생학습관 · 공주시민대학",
+   "date": "2026-12-02",
+   "caption": "2026 공주시민대학 「생성형AI활용 — AI에이전트 피클 중심」 수업",
+   "url": "https://blog.naver.com/aceyun88/224502197866"
+  },
+  {
+   "src": "gallery/p19.jpg",
+   "org": "공주시 평생학습관 · 공주시민대학",
+   "date": "2026-12-01",
+   "caption": "주민자치위원 역량 UP 기본 과정 — 프롬프트 1줄에서 홍보물까지",
+   "url": "https://blog.naver.com/aceyun88/224500377280"
+  },
+  {
+   "src": "gallery/p20.jpg",
+   "org": "울산도서관",
+   "date": "2026-11-27",
+   "caption": "2026 작은도서관 역량UP 콘서트 — 도서관 AI SNS 홍보 5단계",
+   "url": "https://blog.naver.com/aceyun88/224498798002"
+  },
+  {
+   "src": "gallery/p21.jpg",
+   "org": "동북아공동체ICT포럼",
+   "date": "2026-11-18",
+   "caption": "제7기 생성형 AI 실전 마스터 과정 8강 — 피클·어사이드 AI 에이전트",
+   "url": "https://blog.naver.com/aceyun88/224504530580"
+  },
   {
    "src": "gallery/p15.jpg",
    "org": "KAICON K-AI 콘텐츠 영화제",
@@ -99,16 +127,11 @@
    "caption": "인스타그램 마케팅 강의"
   },
   {
-   "src": "gallery/p02.jpg", "show": false,
+   "src": "gallery/p02.jpg",
+   "show": false,
    "org": "농업인·지역 교육",
    "date": "2019-07",
    "caption": "SNS 마케팅 강의"
-  },
-  {
-   "src": "[gallery/파일이름.jpg]",
-   "org": "[기관명]",
-   "date": "[2026-10-15]",
-   "caption": "[한 줄 설명]"
   }
  ]
 }

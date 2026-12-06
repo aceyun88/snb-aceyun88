@@ -58,6 +58,15 @@ img{max-width:100%}
 .yeargroup h3{font-size:20px;color:var(--navy);margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--gold)}
 .newslist{list-style:none;margin:0;padding:0}
 .newslist li{border-bottom:1px solid var(--line)}
+.newslist li[hidden],.yeargroup[hidden]{display:none}
+/* 칼럼·보도·블로그 — 전체 / 언론 / 네이버 블로그 / 티스토리로 거르는 버튼 */
+.newsfilter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.newsfilter button{font:inherit;font-size:14px;font-weight:800;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;cursor:pointer;min-height:40px;display:inline-flex;align-items:center;gap:6px}
+.newsfilter button em{font-style:normal;font-size:12.5px;font-weight:800;color:var(--gray);background:var(--light);border-radius:999px;padding:1px 7px}
+.newsfilter button:hover{border-color:var(--gold)}
+.newsfilter button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.newsfilter button.on em{background:rgba(255,255,255,.18);color:#fff}
+.newsfilter button:focus-visible{outline:3px solid #8a6414;outline-offset:2px}
 .newslist a{display:grid;grid-template-columns:110px 92px 1fr;gap:12px;align-items:baseline;padding:13px 4px}
 .newslist a:hover{background:#fbfcff}
 .newslist .d{font-size:13.5px;color:var(--gray);font-weight:700;font-variant-numeric:tabular-nums}
