@@ -301,6 +301,16 @@
     .tcard .t-fields{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
     .tcard .t-fields span{font-size:12px;font-weight:800;color:var(--teal-ink,#015E66);background:#E7F2F3;border-radius:999px;padding:3px 9px}
     .tcard a.t-more{font-size:12px;font-weight:800;color:var(--navy);text-decoration:none;margin-top:6px}
+    /* 강사 등급·연락처·채널 — 모든 카드가 같은 자리에 같은 모양으로(값이 없는 칸은 나오지 않는다) */
+    .tcard .t-role{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--navy);background:#E8EEF6;border-radius:999px;padding:3px 10px}
+    .tcard .t-role.lead{color:#9A3412;background:#FFEDD5}
+    .tcard .t-contact{display:grid;gap:2px;margin-top:8px;padding-top:8px;border-top:1px solid var(--line);font-size:13px;line-height:1.5;word-break:break-all}
+    .tcard .t-contact a{color:var(--text);text-decoration:none}
+    .tcard .t-contact a:hover{color:var(--navy);text-decoration:underline}
+    .tcard .t-contact b{display:inline-block;min-width:30px;font-size:12px;color:var(--gray)}
+    .tcard .t-ch{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+    .tcard .t-ch a{font-size:12px;font-weight:800;color:var(--navy);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:3px 9px;background:#fff}
+    .tcard .t-ch a:hover{border-color:var(--navy)}
     .team-recruit{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px 28px;margin-top:28px;padding:24px 26px;background:var(--light);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:16px;word-break:keep-all}
     .team-recruit h3{margin:0 0 10px;font-size:22px;color:var(--navy);letter-spacing:-.02em}
     .team-recruit ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:16px;line-height:1.6;color:var(--text)}
@@ -1327,8 +1337,9 @@ body[data-drawer="open"]{overflow:hidden}
   })();
   </script>
   <script>
-  /* 데이터는 GitHub 저장소(main)에서 먼저 읽는다 — 자동 수집(칼럼·기사·AI 소식 매주 월요일, 저서 매달 1일)이 저장소만 갱신하므로 배포 없이도 최신이다. 실패하면 배포된 파일로 */
-  const RAW = 'https://raw.githubusercontent.com/aceyun88/snb-aceyun88/main/';
+  /* 데이터는 GitHub 저장소(main)에서 먼저 읽는다 — 자동 수집(칼럼·기사·AI 소식 매주 월요일, 저서 매달 1일)이 저장소만 갱신하므로 배포 없이도 최신이다. 실패하면 배포된 파일로.
+     미리보기(netlify.app)·로컬 주소는 그 배포에 든 파일을 읽는다 — 브랜치에서 고친 데이터를 미리보기에서 확인하려고(2026-12-07) */
+  const RAW = /(^|\.)socialnbiz\.com$/.test(location.hostname) ? 'https://raw.githubusercontent.com/aceyun88/snb-aceyun88/main/' : '';
   function loadData(name){
     return fetch(RAW + name + '?t=' + Math.floor(Date.now() / 300000)).then(r => { if(!r.ok) throw 0; return r.json(); })
       .catch(() => fetch(name + '?v=' + Date.now()).then(r => r.json()));
@@ -1468,11 +1479,19 @@ body[data-drawer="open"]{overflow:hidden}
         const img = photo
           ? `<img class="t-photo" src="${esc(photo)}" alt="${esc(p.name)} 강사 사진" loading="lazy" width="600" height="800"${local ? ` onerror="this.onerror=null;this.src='${esc(local)}'"` : ''}>`
           : `<div class="t-initial" aria-hidden="true">${esc(String(p.name).slice(0,1))}</div>`;
+        const ch = p.channels || {};
+        const chLinks = [['blog','블로그'],['youtube','유튜브'],['instagram','인스타'],['home','홈페이지']]
+          .filter(([k]) => ch[k]).map(([k, label]) => `<a href="${esc(ch[k])}" target="_blank" rel="noopener" aria-label="${esc(p.name)} ${label}">${label}</a>`).join('');
+        const contact = (p.phone ? `<a href="tel:${esc(String(p.phone).replace(/[^0-9]/g, ''))}"><b>전화</b>${esc(p.phone)}</a>` : '')
+          + (p.email ? `<a href="mailto:${esc(p.email)}"><b>메일</b>${esc(p.email)}</a>` : '');
         return `<article class="tcard">${img}<div class="t-body">
+          ${p.role ? `<span class="t-role${p.role === '대표강사' ? ' lead' : ''}">${esc(p.role)}</span>` : ''}
           <div class="t-name">${esc(p.name)}${p.title ? `<small>${esc(p.title)}</small>` : ''}</div>
           <ul class="t-aff">${(p.affiliations || []).slice(0,3).map(a => `<li>${esc(a)}</li>`).join('')}</ul>
           <div class="t-fields">${(p.fields || []).slice(0,5).map(f => `<span>${esc(f)}</span>`).join('')}</div>
           ${p.note ? `<div class="t-note">${esc(p.note)}</div>` : ''}
+          ${contact ? `<div class="t-contact">${contact}</div>` : ''}
+          ${chLinks ? `<div class="t-ch">${chLinks}</div>` : ''}
           ${p.link ? `<a class="t-more" href="${esc(p.link)}" target="_blank" rel="noopener">소개 더 보기 ›</a>` : ''}
         </div></article>`;
       }).join('') || '<p class="news-empty">강사진을 준비 중입니다.</p>';
