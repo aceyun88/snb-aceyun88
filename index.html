@@ -301,6 +301,12 @@
     .tcard .t-fields{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
     .tcard .t-fields span{font-size:12px;font-weight:800;color:var(--teal-ink,#015E66);background:#E7F2F3;border-radius:999px;padding:3px 9px}
     .tcard a.t-more{font-size:12px;font-weight:800;color:var(--navy);text-decoration:none;margin-top:6px}
+    .team-recruit{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px 28px;margin-top:28px;padding:24px 26px;background:var(--light);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:16px;word-break:keep-all}
+    .team-recruit h3{margin:0 0 10px;font-size:22px;color:var(--navy);letter-spacing:-.02em}
+    .team-recruit ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:16px;line-height:1.6;color:var(--text)}
+    .team-recruit li b{color:var(--navy);margin-right:8px}
+    .team-recruit .btn{flex:none}
+    @media(max-width:640px){.team-recruit{padding:20px 18px}.team-recruit .btn{width:100%}}
     @media(max-width:640px){.team{padding:52px 0}.team-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}.tcard .t-name{font-size:16px}.tcard .t-body{padding:10px 12px 12px}}
     /* 대표 커리큘럼 — 두 트랙 */
     .curri-head{margin-top:44px;max-width:860px}
@@ -628,7 +634,7 @@ body[data-drawer="open"]{overflow:hidden}
           <a href="/clients/">출강 기관·갤러리</a>
           <a href="/#events" id="navEvents" hidden>강의·행사</a>
           <a href="/#schedule">교육일정</a>
-          <a href="/#team" id="navTeam" hidden>강사진</a>
+          <a href="/#team" id="navTeam">강사진</a>
         </div>
       </details>
       <a href="/institutions/" class="nav-cta">기관 의뢰</a>
@@ -1125,7 +1131,7 @@ body[data-drawer="open"]{overflow:hidden}
       </div>
     </section>
 
-    <section id="team" class="team" hidden>
+    <section id="team" class="team">
       <div class="container">
         <div class="section-title">
           <div class="eyebrow">INSTRUCTORS</div>
@@ -1133,6 +1139,17 @@ body[data-drawer="open"]{overflow:hidden}
           <p>소셜앤비즈와 함께 강의하는 전문가들입니다. 기관의 목표와 교육 대상에 맞춰 강사진을 구성합니다.</p>
         </div>
         <div class="team-grid" id="teamGrid"></div>
+        <div class="team-recruit" id="recruit">
+          <div>
+            <h3>함께할 강사를 모십니다</h3>
+            <ul>
+              <li><b>모집 분야</b>생성형 AI 활용 교육 — AI 기본·프롬프트·마케팅·홍보·문서·행정·도구 활용·판별·안전</li>
+              <li><b>진행</b>지원서 검토 → 개별 연락 → 강사진 등록 → 홈페이지 강사진 소개 게시</li>
+              <li><b>지원서</b>약 5분, 구글 로그인 없이 작성 · 연락처는 공개하지 않습니다</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="RECRUIT_FORM_URL" target="_blank" rel="noopener">지원서 쓰기<span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
 
@@ -1437,13 +1454,10 @@ body[data-drawer="open"]{overflow:hidden}
   (function(){
     const grid = document.getElementById('teamGrid');
     if(!grid) return;
-    // 아직 외부 강사진이 없어 운영자 기기에서만 본다. 주소 뒤에 ?admin=1 을 한 번 붙여 열면 그 기기에 기억되고, ?admin=0 이면 지운다
+    // 강사진은 2026-12-07부터 누구에게나 보인다(강사 모집과 함께). 운영자 기기 표시는 강의·행사의 link 항목용으로 남긴다 — ?admin=1 기억, ?admin=0 지움
     const adm = new URLSearchParams(location.search).get('admin');
     if(adm === '1') localStorage.setItem('snb_admin', '1');
     if(adm === '0') localStorage.removeItem('snb_admin');
-    if(localStorage.getItem('snb_admin') !== '1') return;
-    document.getElementById('team').hidden = false;
-    document.getElementById('navTeam').hidden = false;
     const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
     loadData('instructors.json').then(d => {
       const items = (d.items || []).filter(p => p.name && !String(p.name).startsWith('['));   // [이름] 같은 견본 항목은 화면에 안 나온다
