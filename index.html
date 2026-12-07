@@ -298,13 +298,15 @@
     .tcard .t-aff{margin:0;padding:0;list-style:none;font-size:13px;color:var(--gray);line-height:1.55}
     .tcard .t-aff li{padding-left:10px;text-indent:-10px}
     .tcard .t-aff li::before{content:'· '}
-    .tcard .t-fields{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+    .tcard .t-fields{display:flex;flex-wrap:wrap;gap:6px;padding-top:4px}
     .tcard .t-fields span{font-size:12px;font-weight:800;color:var(--teal-ink,#015E66);background:#E7F2F3;border-radius:999px;padding:3px 9px}
-    .tcard a.t-more{font-size:12px;font-weight:800;color:var(--navy);text-decoration:none;margin-top:6px}
     /* 강사 등급·연락처·채널 — 모든 카드가 같은 자리에 같은 모양으로(값이 없는 칸은 나오지 않는다) */
     .tcard .t-role{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--navy);background:#E8EEF6;border-radius:999px;padding:3px 10px}
-    .tcard .t-role.lead{color:#9A3412;background:#FFEDD5}
-    .tcard .t-contact{display:grid;gap:2px;margin-top:8px;padding-top:8px;border-top:1px solid var(--line);font-size:13px;line-height:1.5;word-break:break-all}
+    .tcard .t-role.is-lead{color:#9A3412;background:#FFEDD5}
+    /* 경력·분야는 위에서부터 붙여 쓰고, 연락처·채널 묶음만 카드 바닥에 맞춘다(같은 줄 카드끼리 단추 높이 일치) */
+    .tcard .t-foot{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;flex-direction:column}
+    .tcard .t-foot > :first-child{margin-top:0}
+    .tcard .t-contact{display:grid;gap:2px;font-size:13px;line-height:1.5;word-break:break-all}
     .tcard .t-contact a{color:var(--text);text-decoration:none}
     .tcard .t-contact a:hover{color:var(--navy);text-decoration:underline}
     .tcard .t-contact b{display:inline-block;min-width:30px;font-size:12px;color:var(--gray)}
@@ -1481,18 +1483,20 @@ body[data-drawer="open"]{overflow:hidden}
           : `<div class="t-initial" aria-hidden="true">${esc(String(p.name).slice(0,1))}</div>`;
         const ch = p.channels || {};
         const chLinks = [['blog','블로그'],['youtube','유튜브'],['instagram','인스타'],['home','홈페이지']]
-          .filter(([k]) => ch[k]).map(([k, label]) => `<a href="${esc(ch[k])}" target="_blank" rel="noopener" aria-label="${esc(p.name)} ${label}">${label}</a>`).join('');
+          .filter(([k]) => ch[k]).map(([k, label]) => `<a href="${esc(ch[k])}" target="_blank" rel="noopener" aria-label="${esc(p.name)} ${label}">${label}</a>`).join('')
+          + (p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener" aria-label="${esc(p.name)} 소개 더 보기">소개 ›</a>` : '');
         const contact = (p.phone ? `<a href="tel:${esc(String(p.phone).replace(/[^0-9]/g, ''))}"><b>전화</b>${esc(p.phone)}</a>` : '')
           + (p.email ? `<a href="mailto:${esc(p.email)}"><b>메일</b>${esc(p.email)}</a>` : '');
         return `<article class="tcard">${img}<div class="t-body">
-          ${p.role ? `<span class="t-role${p.role === '대표강사' ? ' lead' : ''}">${esc(p.role)}</span>` : ''}
+          ${p.role ? `<span class="t-role${p.role === '대표강사' ? ' is-lead' : ''}">${esc(p.role)}</span>` : ''}
           <div class="t-name">${esc(p.name)}${p.title ? `<small>${esc(p.title)}</small>` : ''}</div>
           <ul class="t-aff">${(p.affiliations || []).slice(0,3).map(a => `<li>${esc(a)}</li>`).join('')}</ul>
           <div class="t-fields">${(p.fields || []).slice(0,5).map(f => `<span>${esc(f)}</span>`).join('')}</div>
           ${p.note ? `<div class="t-note">${esc(p.note)}</div>` : ''}
+          ${(contact || chLinks) ? `<div class="t-foot">
           ${contact ? `<div class="t-contact">${contact}</div>` : ''}
           ${chLinks ? `<div class="t-ch">${chLinks}</div>` : ''}
-          ${p.link ? `<a class="t-more" href="${esc(p.link)}" target="_blank" rel="noopener">소개 더 보기 ›</a>` : ''}
+          </div>` : ''}
         </div></article>`;
       }).join('') || '<p class="news-empty">강사진을 준비 중입니다.</p>';
     }).catch(() => { grid.innerHTML = '<p class="news-empty">강사진을 불러오지 못했습니다.</p>'; });
