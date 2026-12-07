@@ -81,7 +81,7 @@ def header_html(current=''):
     out.append('        <div class="ndd-panel">')
     for href, label, key in INTRO:
         ident = key if key in ('navEvents', 'navTeam') else ''
-        hidden = ' hidden' if ident else ''
+        hidden = ' hidden' if ident == 'navEvents' else ''   # 강사진은 2026-12-07부터 늘 보인다(강사 모집)
         cur = ' aria-current="page"' if key and key == current else ''
         out.append('          <a href="%s"%s%s%s>%s</a>' % (href, (' id="%s"' % ident) if ident else '', hidden, cur, label))
     out.append('        </div>')
