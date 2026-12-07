@@ -84,11 +84,24 @@ python scripts/prep-photo.py 받은사진.jpg hong-gildong
   ],
   "fields": ["데이터 분석·시각화", "AI 업무 자동화", "소상공인 마케팅"],
   "photo": "instructors/hong-gildong.jpg",
-  "link": "https://example.com/profile"
+  "link": "https://example.com/profile",
+  "role": "수석강사",
+  "note": "주요 출강 — ○○시청 · △△대학교 등",
+  "channels": {
+    "blog": "https://blog.naver.com/아이디",
+    "youtube": "https://www.youtube.com/@채널",
+    "instagram": "https://www.instagram.com/아이디",
+    "home": "https://example.com"
+  },
+  "source": "프로필 파일(2026-12) + 웹 확인 — 화면에 나오지 않는 기록용"
 }
 ```
 
 - `name` 필수. `[` 로 시작하는 항목은 견본으로 취급해 화면에 나오지 않는다.
+- `role`은 이름 위 배지(대표강사는 주황, 그 밖은 남색). `note`는 분야 아래 한 줄.
+- `phone`·`email`은 **대표강사(윤성임)만** 쓴다. 다른 강사의 개인 연락처(전화·메일)는 넣지 않는다(개인정보, 2026-12-07 박사님). 강사 연결은 `channels`의 공개 채널로 한다.
+- `channels`는 블로그·유튜브·인스타·홈페이지 단추가 된다. 없는 칸은 지우거나 비운다.
+- `source`는 출처·확인 상태 기록이며 화면에 나오지 않는다.
 - `affiliations`는 3개까지, `fields`는 5개까지만 표시된다.
 - `photo`가 비어 있으면 이름 첫 글자를 넣은 색 상자가 대신 나온다.
 - 카드 순서는 파일에 적힌 순서 그대로다.
