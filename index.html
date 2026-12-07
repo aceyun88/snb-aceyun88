@@ -1490,7 +1490,7 @@ body[data-drawer="open"]{overflow:hidden}
         return `<article class="tcard">${img}<div class="t-body">
           ${p.role ? `<span class="t-role${p.role === '대표강사' ? ' is-lead' : ''}">${esc(p.role)}</span>` : ''}
           <div class="t-name">${esc(p.name)}${p.title ? `<small>${esc(p.title)}</small>` : ''}</div>
-          <ul class="t-aff">${(p.affiliations || []).slice(0,3).map(a => `<li>${esc(a)}</li>`).join('')}</ul>
+          <ul class="t-aff">${(p.affiliations || []).slice(0,5).map(a => `<li>${esc(a)}</li>`).join('')}</ul>
           <div class="t-fields">${(p.fields || []).slice(0,5).map(f => `<span>${esc(f)}</span>`).join('')}</div>
           ${p.note ? `<div class="t-note">${esc(p.note)}</div>` : ''}
           ${(contact || chLinks) ? `<div class="t-foot">
