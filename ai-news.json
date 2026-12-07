@@ -1,6 +1,886 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "posts": [
+  {
+   "date": "2026-12-07",
+   "label": "2026년 12월 1주",
+   "title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
+   "count": 41,
+   "topics": [
+    {
+     "key": "agent",
+     "name": "AI 에이전트·자동화",
+     "count": 13,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218110",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-05",
+       "desc": "구글이 환자 기록 분석과 임상 지침 검색 등 의료진의 진료 업무를 지원하는 에이전트 기능을 강화한 의료 업무 지원 AI 모델을 공개했다. 특히 소형 모델은 인터넷 연결 없이 스마트폰에서도 구동할 수 있도록 설계했다.구글은 3일(현지시간) 공식 블로그를 통해 오픈 모델 '메드젬마 2(MedGemma 2)'를 공개했다.'젬마 4(Gemma 4)'를 기반으로 의",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "\"트랜스포머 대체 목표\"...400만 토큰 추론 모델 '서브Q 서번트' 공개",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218109",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-05",
+       "desc": "AI 스타트업 서브쿼드래틱(Subquadratic)이 400만 토큰의 컨텍스트를 지원하는 저비용 추론 모델을 출시했다. 기존 트랜스포머의 구조적 한계로 꼽히는 장문 처리 연산량 문제에 대응한 것으로, 대규모 코드 저장소와 기업 문서를 처리하는 AI 에이전트의 비용 절감에 초점을 맞췄다.서브쿼드래틱은 2일(현지시간) 공식 블로그를 통해 독자적인 희소 어텐션 ",
+       "desc_en": ""
+      },
+      {
+       "platform": "OpenAI · 챗GPT",
+       "title": "세일즈포스-오픈AI, '챗GPT포스' 공개…닷츠로 기업 업무 자동화",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ma1NvLUFGOVB0WlhubUJNN3pUMDl1cDh5YzZKQ2VqaHdaMUgyRVBRYzlRUkhXQ29EekVPdkVCWFJzSXl6SGhuckNyWExxcDNnU1E5U1RB?oc=5",
+       "source": "지디넷코리아",
+       "note": "",
+       "at": "2026-12-04",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "VoltAgent/awesome-design-md",
+       "url": "https://github.com/VoltAgent/awesome-design-md",
+       "source": "GitHub",
+       "note": "5,939 stars (이번 주)",
+       "at": "",
+       "desc": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
+       "desc_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "obra/superpowers",
+       "url": "https://github.com/obra/superpowers",
+       "source": "Shell",
+       "note": "5,642 stars (이번 주)",
+       "at": "",
+       "desc": "효과적인 에이전트형 스킬 프레임워크 및 소프트웨어 개발 방법론.",
+       "desc_en": "An agentic skills framework & software development methodology that works."
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "mvanhorn/last30days-skill",
+       "url": "https://github.com/mvanhorn/last30days-skill",
+       "source": "Python",
+       "note": "4,233 stars (이번 주)",
+       "at": "",
+       "desc": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
+       "desc_en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "zhouxiaoka/autoclip",
+       "url": "https://github.com/zhouxiaoka/autoclip",
+       "source": "Python",
+       "note": "4,162 stars (이번 주)",
+       "at": "",
+       "desc": "AutoClip｜오픈 소스 OpusClip 대안 — 로컬 우선 AI 클리핑 및 MCP 서버, 구독료 없음. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+       "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "에이전트 하네스 비쥬얼 가이드",
+       "url": "https://news.hada.io/topic?id=38162",
+       "source": "GeekNews",
+       "note": "36 points",
+       "at": "2026-12-01",
+       "desc": "에이전트 하네스 는 모델이 요청한 도구를 실행하고, 그 결과를 모델에 돌려주며, 작업 기록을 저장하는 실행 환경임. 같은 모델도 하네스에 따라 쓸 수 있는 도구와 작업을 이어가는 방식이 달라짐 TinyAgent와 Pi 는 공통 기반인 추론/행동/관찰 반복 구조를 보여주며, Pi는 여기에 대화 압축, 세션 분기, 정밀 편집, 실행 중 지시 변경을 더함 OpenCode 는 에이전트 실행을…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+       "url": "https://news.hada.io/topic?id=38258",
+       "source": "GeekNews",
+       "note": "21 points",
+       "at": "2026-12-03",
+       "desc": "더 크고 똑똑한 모델이 등장하면 모델 위에 덧붙인 워크플로와 하네스 가 효용을 잃지만, 많은 사용자는 수개월 동안 낡은 방식을 고수함 복잡한 지시가 항상 성능을 높이지는 않음. Zstd 구현 에이전트 실험 에서는 추가 지시가 없는 조건이 평균을 크게 웃돌았고, 인기 있는 테스트 스킬은 부진했음 모델 발전에 따라 프롬프트 기법, 계획 모드, 명세 기반 개발, 검토자 워크플로가 차례로…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "AI 시대에 대비해 지금 할 수 있는 일",
+       "url": "https://news.hada.io/topic?id=38357",
+       "source": "GeekNews",
+       "note": "15 points",
+       "at": "2026-12-04",
+       "desc": "AI가 일상 서비스에 더 깊이 들어오기 전에, 내 이메일과 계정 복구를 누가 관리하는지 점검하고 어떤 정보를 읽을지 직접 고르는 습관 부터 들일 수 있음 이메일은 여러 온라인 계정의 복구 수단이므로, 해킹뿐 아니라 제공업체의 계정 정지 도 심각한 통제권 상실로 이어질 수 있음 개인 데이터를 외부 에이전트에 모두 맡기기보다 사용자가 통제하는 에이전트 를 지향하고, AI를 자체 호스팅의 기술…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "AI로 제품을 만들기 위해 빅테크를 그만두다",
+       "url": "https://news.hada.io/topic?id=38349",
+       "source": "GeekNews",
+       "note": "11 points",
+       "at": "2026-12-04",
+       "desc": "소프트웨어를 깊이 다뤄본 적 없던 경력 23년의 제품 설계 엔지니어가 빅테크를 떠나, 손그림이나 화이트보드 사진으로 공학 문제를 푸는 DrawSolve 를 AI 코딩 도구로 5개월 만에 출시함 AI는 웹사이트, 로그인, 결제 같은 반복적인 구현 작업 에는 강했지만, 새로운 핵심 로직에서는 불필요한 복잡성을 더하거나 필요한 정보의 존재 여부를 놓침 에이전트가 반복 구현을 맡자 사람은 핵심…",
+       "desc_en": ""
+      },
+      {
+       "platform": "네이버 · 국내 AI",
+       "title": "[단독] 네이버, AI 에이전트 '피클' 로그인 서비스 연동 제한",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GLUZTZFA5c3I3aVBEOUFYSkIwTmtzdjJsTUxPVUtKQmN4LThuRTh4bGJmcE11ZjRIRHF1ZjJuLXN0a0E5SmhwUmxXeFFCaGRBdnZMTUw1emZ0Zw?oc=5",
+       "source": "한국경제",
+       "note": "",
+       "at": "2026-12-03",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI 에이전트·자동화",
+       "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBod1RvamZieTdydnZBbFdiQmYyZDJ3Z2N4YTFaZGt3NHZ5YmEzbGJkbVVBY1pZNVNkUDNPYkhwaG8tUFhZMng5Q0c1LXVxakpaR1hLblBMSHRrV2JPUkJPSG96ZGREU0lpUkE?oc=5",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-04",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "coding",
+     "name": "바이브 코딩·개발 도구",
+     "count": 7,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "구글, AI 협업 게임 제작 도구 '필로우포트' 공개",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218120",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-05",
+       "desc": "구글이 AI를 활용해 2D·3D 게임을 제작하고 다른 이용자와 함께 발전시킬 수 있는 도구를 선보였다. 코딩 지식 없이 게임을 제작하는 것은 물론, 게임 화면에 직접 그림을 그려 수정 사항을 전달할 수 있는 것이 특징이다.구글은 3일(현지시간) 공식 블로그를 통해 실험용 AI 게임 제작 도구 '필로우포트(Pillowfort)'를 공개했다. '제미나이 4' ",
+       "desc_en": ""
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "stablyai/orca",
+       "url": "https://github.com/stablyai/orca",
+       "source": "TypeScript",
+       "note": "15,240 stars (이번 주)",
+       "at": "",
+       "desc": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+       "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "elementalsouls/Claude-BugHunter",
+       "url": "https://github.com/elementalsouls/Claude-BugHunter",
+       "source": "Python",
+       "note": "7,983 stars (이번 주)",
+       "at": "",
+       "desc": "버그 헌팅 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개의 핵심 취약점 클래스에 걸쳐 선별된 85개의 스킬, 16개의 슬래시 명령, 681개의 공개 보고서 패턴, 그리고 엔터프라이즈 ID + 인프라 공격 매트릭스.",
+       "desc_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "cathrynlavery/diagram-design",
+       "url": "https://github.com/cathrynlavery/diagram-design",
+       "source": "HTML",
+       "note": "4,658 stars (이번 주)",
+       "at": "",
+       "desc": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 편집 다이어그램 디자인. 54가지 다이어그램 유형. 독립 실행형 HTML + SVG. 그림자가 없습니다. Mermaid slop이 없습니다.",
+       "desc_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
+       "url": "https://news.hada.io/topic?id=38169",
+       "source": "GeekNews",
+       "note": "50 points",
+       "at": "2026-12-01",
+       "desc": "응용 AI 엔지니어 채용에서는 실제 사용자 문제를 풀고, 서비스 규모에 맞게 시스템을 설계하는 능력 을 중요하게 봄. 기존 소프트웨어 개발 경험도 여기에 활용할 수 있음 포트폴리오는 실제 사용자가 있는 문제 하나를 깊게 파고들어 만들 것. 작은 프로젝트라도 직접 써 본 사람의 피드백을 받아 개선한 과정이 있으면 설계 판단을 보여줄 수 있음 이력서에는 내가 맡은 일과 그 결과 를 구체적으로…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "코딩과 바이브 코딩 사이의 스펙트럼",
+       "url": "https://news.hada.io/topic?id=38410",
+       "source": "GeekNews",
+       "note": "11 points",
+       "at": "2026-12-05",
+       "desc": "LLM 활용은 사용 여부의 이분법이 아니라 사람이 설계와 코드를 얼마나 이해하고 책임지는지 에 따른 연속적인 스펙트럼이며, 프로젝트 안에서도 작업별로 적절한 수준을 선택해야 함 기본 작업 방식으로는 LLM이 코드를 작성하고 사람이 전부 검토하며 설계와 구현을 책임지는 vibetyping 을 권장함 LLM은 코드 생성에는 능숙하지만 잘못된 추상화와 과잉 설계 를 선택할 수 있어, 장기간…",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI 에이전트·자동화",
+       "title": "바이브 코딩에 검토 폭증... AI 보안 민관 협력 돌파구는?",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CTjRXbFJOQ0xyM2pWYkdZYjFfcjU5Y3ExamFsRnVKOElmQzFidDhqM0hBUlJHQ2YxLXh1SnBmam1DLUhQLUZkSlpoYVIwTmpSZHJSeXNNVXY1NExYSy0tNUtONVdnZm0wZGxn?oc=5",
+       "source": "보안뉴스",
+       "note": "",
+       "at": "2026-12-01",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "claude",
+     "name": "클로드·앤트로픽",
+     "count": 4,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-06",
+       "desc": "앤트로픽이 미공개 AI 모델 3개의 성능을 공식 공개했다. 현재 내부에서 사용하는 최신 모델 중 2개는 공개 모델 중 최고 성능인 '페이블 5.2'는 물론, 지난달 외부 평가기관이 공개한 내부 모델의 성능 점수도 크게 웃돌았다.재러드 카플란 앤트로픽 공동창립자 겸 최고과학책임자(CSO)는 4일(현지시간) 공식 블로그를 통해 자사 모델의 사전학습 손실(los",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
+       "url": "https://news.hada.io/topic?id=38323",
+       "source": "GeekNews",
+       "note": "13 points",
+       "at": "2026-12-04",
+       "desc": "주요 오픈 웨이트 모델 여러 개는 가중치 공개 시점에 독점 모델이 약 2~6개월 전 도달한 성능을 기록함 비교에는 Artificial Analysis Progress Index v1 을 사용하며, 일반에 공개된 독점 모델이 같은 점수 이상에 최초로 도달한 날부터 가중치 공개일까지를 격차로 계산함 12월 3일 기준 , 폐쇄형 선두는 Claude Fable 5.2(368점) , 오픈 웨이트…",
+       "desc_en": ""
+      },
+      {
+       "platform": "앤트로픽 · 클로드",
+       "title": "클로드 답변 불만에 ‘본사 폭파’ 쓴 한국인 남성…FBI 거쳐 경찰 들이닥쳤다",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4NzRVLWVkZGpBQVBiMWZVOUFMRGdKR01LWmZiWFNzbFF0Z2p0Q1pJakFpRXZmU2E3X2JjTDludVVDUU9jd0VTWFAzR19rbi1zX0FBeWZLZkVEcC16a3U0dF9wNA?oc=5",
+       "source": "한겨레",
+       "note": "",
+       "at": "2026-12-02",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "앤트로픽 · 클로드",
+       "title": "남양주 40대, 클로드에 '본사 폭파' 협박…美 FBI까지 움직였다",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2dEtqQ3VGTGd6NmhsdXVGZkRGdTFMLWIxLTRxS0R1aDNnZzNIS2tjcDhLc1dzOEYtUjhnZF82Q3NpSFoyZHF6VTczWVM2NVNtckw5V01iY1BNQQ?oc=5",
+       "source": "한국경제",
+       "note": "",
+       "at": "2026-12-02",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "image",
+     "name": "이미지·영상·음성 생성",
+     "count": 3,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218121",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-05",
+       "desc": "마이크로소프트(MS)가 1시간 분량의 음성을 6초 이내에 텍스트로 변환하는 자체 AI 모델을 공개했다. 처리 속도는 경쟁 모델의 최대 8.7배에 달하며, 다국어 음성 인식 정확도 평가에서도 구글과 오픈AI 등의 모델을 앞섰다.MS는 3일(현지시간) 차세대 음성 인식 모델 'MAI 트랜스크라이브 2.5(MAI Transcribe 2.5)'를 출시했다고 밝혔다",
+       "desc_en": ""
+      },
+      {
+       "platform": "구글 · 제미나이",
+       "title": "구글, '제미나이 4 라이브' 공개...오픈AI 음성 모델 가격의 5분의 1",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91RFMwNmpVN3hIeWxsNjA4TlBXOW12S2U5Y3VLM2lGM1BNU2s0YUg1d1ZReEZLcVFQc2k5TnA1YUZyeDdISmQwR2N2R3lHTFBMVklhSkc2enhRQW5GVVFYRThqU0djN2pWWWc?oc=5",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-03",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "구글 · 제미나이",
+       "title": "구글, 응답속도 0.5초 미만 음성 AI '제미나이4 라이브' 공개",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2X1dIdU9ZaW0tMzRueS1GejBaLXVhTGROX0FwTHNNUEJGY2U2eUtYbzFNdXpsQkRsQzZ5RndSSXdBajBiQWlzaG5wMzlJUQ?oc=5",
+       "source": "전자신문",
+       "note": "",
+       "at": "2026-12-03",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "chatgpt",
+     "name": "챗GPT·OpenAI",
+     "count": 3,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218150",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-07",
+       "desc": "알리바바가 자체 AI 모델 '큐원(Qwen)'을 기반으로 개발한 과학 연구 시스템 '버뮤다스코프(BermudaScope)'를 전 세계 연구자들에게 개방했다. 최근 오픈AI와 앤트로픽이 잇달아 수학 난제 해결 성과를 공개하는 가운데, 알리바바도 20년 된 수학적 추측에 반례를 제시하는 등 AI의 연구 능력을 과시했다.4일 중국 관영 신화통신과 사우스차이나모닝",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\"",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218137",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-06",
+       "desc": "찰스 3세 영국 국왕과 엔비디아, 오픈AI, 구글 딥마인드, 앤트로픽, 마이크로소프트, 아마존 등 주요 빅테크 기업들이 인간의 통제권과 책임을 핵심으로 하는 AI 개발 원칙을 발표했다. AI의 발전을 장려하되 중대한 결과를 초래하는 결정과 그에 따른 책임은 인간의 몫이라는 내용이다.찰스 3세는 4일(현지시간) 버킹엄궁에서 기업 및 정부 관계자들과 함께 '덤",
+       "desc_en": ""
+      },
+      {
+       "platform": "OpenAI · 챗GPT",
+       "title": "오픈AI, 챗GPT 유료 사용자 1억명 돌파...'닷츠'로 소비자 매출 확대",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OdmdfYUJfZnZwY04tSU5zeGtEUXpJV0JPc0NsYzBsdzF5S0FHUUkxRVFXNGczOHBmb1Jmck1ReEo3OTAyTHVGODJSZlFCbF9neEgtY1ZnTW5ZUzljTmVoWlpGRUFrWk9Gb0E?oc=5",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-03",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "copilot",
+     "name": "코파일럿·마이크로소프트",
+     "count": 2,
+     "items": [
+      {
+       "platform": "마이크로소프트 · 코파일럿",
+       "title": "열지도 않은 메일로 기밀 유출 가능했다... 마이크로소프트, 코파일럿 ‘리리크’ 결함 3건 수정",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkb1lBUWwwUVFnekZ4MHI2dVN0NUJHTDVfd05td1Z1ZzVWU0lRTnRFNVNsVWFMdmJ3MHRQTVNFUFBWVk5sNW1KU0VqUFJyaUFpUDdvRjVheEVQd0NjN2xEeDB4aDE3VWJySmRB?oc=5",
+       "source": "보안뉴스",
+       "note": "",
+       "at": "2026-12-04",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "마이크로소프트 · 코파일럿",
+       "title": "스노우플레이크-MS, AI·데이터 분야 협력…애저 투자 늘린다",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zbW9XeTlMT3V0VXdXb2dLZUdMalY2bndBYkJIRUJBNHRpR29NUmpnRDlsX21ZaFJBTjU4LUpTZF9PQXV6LWQzZm9JdXI0bExmSldnM05MeG0zcDYtZFBVSU5TZnk3cEd0?oc=5",
+       "source": "테크월드",
+       "note": "",
+       "at": "2026-12-03",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "oss",
+     "name": "오픈소스 모델·도구",
+     "count": 2,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "알리바바, 대형급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218127",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-05",
+       "desc": "알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 '큐원4-35B-A3B(Qwen4-35B-A3B)'를 공개했다. 전체 350억개 매개변수 중 실제 연산에는 약 30억개만 활성화하는 전문가 혼합(MoE) 구조를 적용해 기존 대형 모델에 근접한 성능을 제공하면서 추론 비용을 크게 낮췄다.알리바바는 4일(현지시간) 큐원4 시리즈의 첫 오픈웨이트 모",
+       "desc_en": ""
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "thesysdev/openui",
+       "url": "https://github.com/thesysdev/openui",
+       "source": "TypeScript",
+       "note": "3,232 stars (이번 주)",
+       "at": "",
+       "desc": "생성형 UI를 위한 개방형 표준",
+       "desc_en": "The Open Standard for Generative UI"
+      }
+     ]
+    },
+    {
+     "key": "gemini",
+     "name": "제미나이·구글",
+     "count": 1,
+     "items": [
+      {
+       "platform": "퍼플렉시티 · AI 검색",
+       "title": "구글, 언론사에 AI 검색 클릭수·클릭률도 공개…\"투명성 강화\"",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yeERFcVV4Z0V5UDlsLVlzUi1XSDd1MmJtYUhfT1FFT3NQM29qelZlOEpSaU5OLU9mWmhwb1k2d2llaUpwdVJPOWljNUxxUnRWZjVOdF9PbWMtaEHSAWBBVV95cUxQZ29aTlRKRDIxZlAtTTBRWXZ1d1k3UFJzVlJSWnhUXzhNUXVjMlBJVkdoYmxodTFZWXlzTVFZUWxIeHFONkZIUUotZUZudGc2RnQ1clk3dWhBY2xGRnVZWUI?oc=5",
+       "source": "연합뉴스",
+       "note": "",
+       "at": "2026-12-03",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "search",
+     "name": "AI 검색·퍼플렉시티",
+     "count": 1,
+     "items": [
+      {
+       "platform": "퍼플렉시티 · AI 검색",
+       "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wOEwtd3Z2Mzg3dWxGQjR3a2dIMTFFV0ZFUWJtM19BTXJUb3V6RU11S0I0OFMxcXkydzRFekJ4bGMzUm53X0NjNDlsbDJzRjI2MEt5VXE5dmVmNGVVMVl3dS1tdXhRTDVwU2c?oc=5",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-06",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "other",
+     "name": "그 밖의 AI 소식",
+     "count": 3,
+     "items": [
+      {
+       "platform": "조코딩 IT뉴스 라이브 (유튜브)",
+       "title": "IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
+       "url": "https://www.youtube.com/watch?v=quVcVuLR42I",
+       "source": "조코딩",
+       "note": "3.3만 · 스트리밍 시간: 15시간 전",
+       "at": "",
+       "desc": "한 주의 AI·IT 소식을 라이브로 짚어 주는 방송. 제목의 항목이 그 주 다룬 주제다.",
+       "desc_en": ""
+      },
+      {
+       "platform": "이미지·영상 생성",
+       "title": "[단독] 생성형 AI '뤼튼' 내년 초 서비스 종료 타진",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SaUl3V1NkS2VGd2ktVXotd1RiUl9oT3Y4TDZQR1dWS0hXTjUzYVlOUEdHVmtUc0M5V0VfXzBhMUlJdDFoV2xVS1FzSFprQQ?oc=5",
+       "source": "전자신문",
+       "note": "",
+       "at": "2026-11-30",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "이미지·영상 생성",
+       "title": "\"미키마우스도 AI가 그린다?\"…디즈니, 어도비와 손잡고 전용 AI 모델 만든다",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SVERjTmpQeGN5LXFkLU9vZzBGYlU4WEI5TFR6VVRDRUxLYnQtR2duMkRSNS0yRldKa2Y3TlNGalNYa0JaS3BnMm1IRUsyMnZhMmtfWEVvYnZfMXN0OXdEcNIBeEFVX3lxTFBPVlZjSl9WYWI1SWxFYmlrV2lEMnZPRjN6UHFDRU1GekdkVzNzSFdRQ196UjEzVXAwQnFpU004dzlrczFjRkRKMzgzQ3JMZWtHYk9DRHB5aHlWb2RqVm5FdUpMNEx1Um9SMjdEbEdmUzJRNEhpa216eA?oc=5",
+       "source": "뉴시스",
+       "note": "",
+       "at": "2026-12-01",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "platform": "조코딩 IT뉴스 라이브 (유튜브)",
+     "title": "IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
+     "url": "https://www.youtube.com/watch?v=quVcVuLR42I",
+     "source": "조코딩",
+     "note": "3.3만 · 스트리밍 시간: 15시간 전",
+     "at": "",
+     "desc": "한 주의 AI·IT 소식을 라이브로 짚어 주는 방송. 제목의 항목이 그 주 다룬 주제다.",
+     "topic": "other"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "stablyai/orca",
+     "url": "https://github.com/stablyai/orca",
+     "source": "TypeScript",
+     "note": "15,240 stars (이번 주)",
+     "at": "",
+     "desc": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+     "topic": "coding"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "elementalsouls/Claude-BugHunter",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "source": "Python",
+     "note": "7,983 stars (이번 주)",
+     "at": "",
+     "desc": "버그 헌팅 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개의 핵심 취약점 클래스에 걸쳐 선별된 85개의 스킬, 16개의 슬래시 명령, 681개의 공개 보고서 패턴, 그리고 엔터프라이즈 ID + 인프라 공격 매트릭스.",
+     "topic": "coding"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "VoltAgent/awesome-design-md",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "source": "GitHub",
+     "note": "5,939 stars (이번 주)",
+     "at": "",
+     "desc": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "obra/superpowers",
+     "url": "https://github.com/obra/superpowers",
+     "source": "Shell",
+     "note": "5,642 stars (이번 주)",
+     "at": "",
+     "desc": "효과적인 에이전트형 스킬 프레임워크 및 소프트웨어 개발 방법론.",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "cathrynlavery/diagram-design",
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "source": "HTML",
+     "note": "4,658 stars (이번 주)",
+     "at": "",
+     "desc": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 편집 다이어그램 디자인. 54가지 다이어그램 유형. 독립 실행형 HTML + SVG. 그림자가 없습니다. Mermaid slop이 없습니다.",
+     "topic": "coding"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "mvanhorn/last30days-skill",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "source": "Python",
+     "note": "4,233 stars (이번 주)",
+     "at": "",
+     "desc": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "zhouxiaoka/autoclip",
+     "url": "https://github.com/zhouxiaoka/autoclip",
+     "source": "Python",
+     "note": "4,162 stars (이번 주)",
+     "at": "",
+     "desc": "AutoClip｜오픈 소스 OpusClip 대안 — 로컬 우선 AI 클리핑 및 MCP 서버, 구독료 없음. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "thesysdev/openui",
+     "url": "https://github.com/thesysdev/openui",
+     "source": "TypeScript",
+     "note": "3,232 stars (이번 주)",
+     "at": "",
+     "desc": "생성형 UI를 위한 개방형 표준",
+     "topic": "oss"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
+     "url": "https://news.hada.io/topic?id=38169",
+     "source": "GeekNews",
+     "note": "50 points",
+     "at": "2026-12-01",
+     "desc": "응용 AI 엔지니어 채용에서는 실제 사용자 문제를 풀고, 서비스 규모에 맞게 시스템을 설계하는 능력 을 중요하게 봄. 기존 소프트웨어 개발 경험도 여기에 활용할 수 있음 포트폴리오는 실제 사용자가 있는 문제 하나를 깊게 파고들어 만들 것. 작은 프로젝트라도 직접 써 본 사람의 피드백을 받아 개선한 과정이 있으면 설계 판단을 보여줄 수 있음 이력서에는 내가 맡은 일과 그 결과 를 구체적으로…",
+     "topic": "coding"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "에이전트 하네스 비쥬얼 가이드",
+     "url": "https://news.hada.io/topic?id=38162",
+     "source": "GeekNews",
+     "note": "36 points",
+     "at": "2026-12-01",
+     "desc": "에이전트 하네스 는 모델이 요청한 도구를 실행하고, 그 결과를 모델에 돌려주며, 작업 기록을 저장하는 실행 환경임. 같은 모델도 하네스에 따라 쓸 수 있는 도구와 작업을 이어가는 방식이 달라짐 TinyAgent와 Pi 는 공통 기반인 추론/행동/관찰 반복 구조를 보여주며, Pi는 여기에 대화 압축, 세션 분기, 정밀 편집, 실행 중 지시 변경을 더함 OpenCode 는 에이전트 실행을…",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+     "url": "https://news.hada.io/topic?id=38258",
+     "source": "GeekNews",
+     "note": "21 points",
+     "at": "2026-12-03",
+     "desc": "더 크고 똑똑한 모델이 등장하면 모델 위에 덧붙인 워크플로와 하네스 가 효용을 잃지만, 많은 사용자는 수개월 동안 낡은 방식을 고수함 복잡한 지시가 항상 성능을 높이지는 않음. Zstd 구현 에이전트 실험 에서는 추가 지시가 없는 조건이 평균을 크게 웃돌았고, 인기 있는 테스트 스킬은 부진했음 모델 발전에 따라 프롬프트 기법, 계획 모드, 명세 기반 개발, 검토자 워크플로가 차례로…",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "AI 시대에 대비해 지금 할 수 있는 일",
+     "url": "https://news.hada.io/topic?id=38357",
+     "source": "GeekNews",
+     "note": "15 points",
+     "at": "2026-12-04",
+     "desc": "AI가 일상 서비스에 더 깊이 들어오기 전에, 내 이메일과 계정 복구를 누가 관리하는지 점검하고 어떤 정보를 읽을지 직접 고르는 습관 부터 들일 수 있음 이메일은 여러 온라인 계정의 복구 수단이므로, 해킹뿐 아니라 제공업체의 계정 정지 도 심각한 통제권 상실로 이어질 수 있음 개인 데이터를 외부 에이전트에 모두 맡기기보다 사용자가 통제하는 에이전트 를 지향하고, AI를 자체 호스팅의 기술…",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
+     "url": "https://news.hada.io/topic?id=38323",
+     "source": "GeekNews",
+     "note": "13 points",
+     "at": "2026-12-04",
+     "desc": "주요 오픈 웨이트 모델 여러 개는 가중치 공개 시점에 독점 모델이 약 2~6개월 전 도달한 성능을 기록함 비교에는 Artificial Analysis Progress Index v1 을 사용하며, 일반에 공개된 독점 모델이 같은 점수 이상에 최초로 도달한 날부터 가중치 공개일까지를 격차로 계산함 12월 3일 기준 , 폐쇄형 선두는 Claude Fable 5.2(368점) , 오픈 웨이트…",
+     "topic": "claude"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "AI 도입은 조직 설계의 문제다",
+     "url": "https://news.hada.io/topic?id=38312",
+     "source": "GeekNews",
+     "note": "13 points",
+     "at": "2026-12-04",
+     "desc": "AI 사용 강제보다 조직 구조의 변화 가 중요함. 기존 업무 방식과 책임 배분을 그대로 둔 채 AI만 도입하면, 직원의 자율성과 충돌하거나 병목이 다른 단계로 옮겨갈 수 있음 토큰 사용량이 아니라 실제 성과 에 보상을 연결해야 함. 명목상 도입률보다 납품 속도, 품질, 사업 가치가 개선됐는지가 의미 있는 도입의 기준임 클라우드 전환 은 참고할 만한 선례임. 개발팀의 책임 확대와 플랫폼,…",
+     "topic": "work"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "코딩과 바이브 코딩 사이의 스펙트럼",
+     "url": "https://news.hada.io/topic?id=38410",
+     "source": "GeekNews",
+     "note": "11 points",
+     "at": "2026-12-05",
+     "desc": "LLM 활용은 사용 여부의 이분법이 아니라 사람이 설계와 코드를 얼마나 이해하고 책임지는지 에 따른 연속적인 스펙트럼이며, 프로젝트 안에서도 작업별로 적절한 수준을 선택해야 함 기본 작업 방식으로는 LLM이 코드를 작성하고 사람이 전부 검토하며 설계와 구현을 책임지는 vibetyping 을 권장함 LLM은 코드 생성에는 능숙하지만 잘못된 추상화와 과잉 설계 를 선택할 수 있어, 장기간…",
+     "topic": "coding"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "AI로 제품을 만들기 위해 빅테크를 그만두다",
+     "url": "https://news.hada.io/topic?id=38349",
+     "source": "GeekNews",
+     "note": "11 points",
+     "at": "2026-12-04",
+     "desc": "소프트웨어를 깊이 다뤄본 적 없던 경력 23년의 제품 설계 엔지니어가 빅테크를 떠나, 손그림이나 화이트보드 사진으로 공학 문제를 푸는 DrawSolve 를 AI 코딩 도구로 5개월 만에 출시함 AI는 웹사이트, 로그인, 결제 같은 반복적인 구현 작업 에는 강했지만, 새로운 핵심 로직에서는 불필요한 복잡성을 더하거나 필요한 정보의 존재 여부를 놓침 에이전트가 반복 구현을 맡자 사람은 핵심…",
+     "topic": "agent"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218150",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-07",
+     "desc": "알리바바가 자체 AI 모델 '큐원(Qwen)'을 기반으로 개발한 과학 연구 시스템 '버뮤다스코프(BermudaScope)'를 전 세계 연구자들에게 개방했다. 최근 오픈AI와 앤트로픽이 잇달아 수학 난제 해결 성과를 공개하는 가운데, 알리바바도 20년 된 수학적 추측에 반례를 제시하는 등 AI의 연구 능력을 과시했다.4일 중국 관영 신화통신과 사우스차이나모닝",
+     "topic": "chatgpt"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-06",
+     "desc": "앤트로픽이 미공개 AI 모델 3개의 성능을 공식 공개했다. 현재 내부에서 사용하는 최신 모델 중 2개는 공개 모델 중 최고 성능인 '페이블 5.2'는 물론, 지난달 외부 평가기관이 공개한 내부 모델의 성능 점수도 크게 웃돌았다.재러드 카플란 앤트로픽 공동창립자 겸 최고과학책임자(CSO)는 4일(현지시간) 공식 블로그를 통해 자사 모델의 사전학습 손실(los",
+     "topic": "claude"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218137",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-06",
+     "desc": "찰스 3세 영국 국왕과 엔비디아, 오픈AI, 구글 딥마인드, 앤트로픽, 마이크로소프트, 아마존 등 주요 빅테크 기업들이 인간의 통제권과 책임을 핵심으로 하는 AI 개발 원칙을 발표했다. AI의 발전을 장려하되 중대한 결과를 초래하는 결정과 그에 따른 책임은 인간의 몫이라는 내용이다.찰스 3세는 4일(현지시간) 버킹엄궁에서 기업 및 정부 관계자들과 함께 '덤",
+     "topic": "chatgpt"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "알리바바, 대형급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218127",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-05",
+     "desc": "알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 '큐원4-35B-A3B(Qwen4-35B-A3B)'를 공개했다. 전체 350억개 매개변수 중 실제 연산에는 약 30억개만 활성화하는 전문가 혼합(MoE) 구조를 적용해 기존 대형 모델에 근접한 성능을 제공하면서 추론 비용을 크게 낮췄다.알리바바는 4일(현지시간) 큐원4 시리즈의 첫 오픈웨이트 모",
+     "topic": "oss"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218121",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-05",
+     "desc": "마이크로소프트(MS)가 1시간 분량의 음성을 6초 이내에 텍스트로 변환하는 자체 AI 모델을 공개했다. 처리 속도는 경쟁 모델의 최대 8.7배에 달하며, 다국어 음성 인식 정확도 평가에서도 구글과 오픈AI 등의 모델을 앞섰다.MS는 3일(현지시간) 차세대 음성 인식 모델 'MAI 트랜스크라이브 2.5(MAI Transcribe 2.5)'를 출시했다고 밝혔다",
+     "topic": "image"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "구글, AI 협업 게임 제작 도구 '필로우포트' 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218120",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-05",
+     "desc": "구글이 AI를 활용해 2D·3D 게임을 제작하고 다른 이용자와 함께 발전시킬 수 있는 도구를 선보였다. 코딩 지식 없이 게임을 제작하는 것은 물론, 게임 화면에 직접 그림을 그려 수정 사항을 전달할 수 있는 것이 특징이다.구글은 3일(현지시간) 공식 블로그를 통해 실험용 AI 게임 제작 도구 '필로우포트(Pillowfort)'를 공개했다. '제미나이 4' ",
+     "topic": "coding"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218110",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-05",
+     "desc": "구글이 환자 기록 분석과 임상 지침 검색 등 의료진의 진료 업무를 지원하는 에이전트 기능을 강화한 의료 업무 지원 AI 모델을 공개했다. 특히 소형 모델은 인터넷 연결 없이 스마트폰에서도 구동할 수 있도록 설계했다.구글은 3일(현지시간) 공식 블로그를 통해 오픈 모델 '메드젬마 2(MedGemma 2)'를 공개했다.'젬마 4(Gemma 4)'를 기반으로 의",
+     "topic": "agent"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "\"트랜스포머 대체 목표\"...400만 토큰 추론 모델 '서브Q 서번트' 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218109",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-05",
+     "desc": "AI 스타트업 서브쿼드래틱(Subquadratic)이 400만 토큰의 컨텍스트를 지원하는 저비용 추론 모델을 출시했다. 기존 트랜스포머의 구조적 한계로 꼽히는 장문 처리 연산량 문제에 대응한 것으로, 대규모 코드 저장소와 기업 문서를 처리하는 AI 에이전트의 비용 절감에 초점을 맞췄다.서브쿼드래틱은 2일(현지시간) 공식 블로그를 통해 독자적인 희소 어텐션 ",
+     "topic": "agent"
+    },
+    {
+     "platform": "OpenAI · 챗GPT",
+     "title": "세일즈포스-오픈AI, '챗GPT포스' 공개…닷츠로 기업 업무 자동화",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ma1NvLUFGOVB0WlhubUJNN3pUMDl1cDh5YzZKQ2VqaHdaMUgyRVBRYzlRUkhXQ29EekVPdkVCWFJzSXl6SGhuckNyWExxcDNnU1E5U1RB?oc=5",
+     "source": "지디넷코리아",
+     "note": "",
+     "at": "2026-12-04",
+     "desc": "",
+     "topic": "agent"
+    },
+    {
+     "platform": "OpenAI · 챗GPT",
+     "title": "오픈AI, 챗GPT 유료 사용자 1억명 돌파...'닷츠'로 소비자 매출 확대",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OdmdfYUJfZnZwY04tSU5zeGtEUXpJV0JPc0NsYzBsdzF5S0FHUUkxRVFXNGczOHBmb1Jmck1ReEo3OTAyTHVGODJSZlFCbF9neEgtY1ZnTW5ZUzljTmVoWlpGRUFrWk9Gb0E?oc=5",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-03",
+     "desc": "",
+     "topic": "chatgpt"
+    },
+    {
+     "platform": "앤트로픽 · 클로드",
+     "title": "클로드 답변 불만에 ‘본사 폭파’ 쓴 한국인 남성…FBI 거쳐 경찰 들이닥쳤다",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4NzRVLWVkZGpBQVBiMWZVOUFMRGdKR01LWmZiWFNzbFF0Z2p0Q1pJakFpRXZmU2E3X2JjTDludVVDUU9jd0VTWFAzR19rbi1zX0FBeWZLZkVEcC16a3U0dF9wNA?oc=5",
+     "source": "한겨레",
+     "note": "",
+     "at": "2026-12-02",
+     "desc": "",
+     "topic": "claude"
+    },
+    {
+     "platform": "앤트로픽 · 클로드",
+     "title": "남양주 40대, 클로드에 '본사 폭파' 협박…美 FBI까지 움직였다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2dEtqQ3VGTGd6NmhsdXVGZkRGdTFMLWIxLTRxS0R1aDNnZzNIS2tjcDhLc1dzOEYtUjhnZF82Q3NpSFoyZHF6VTczWVM2NVNtckw5V01iY1BNQQ?oc=5",
+     "source": "한국경제",
+     "note": "",
+     "at": "2026-12-02",
+     "desc": "",
+     "topic": "claude"
+    },
+    {
+     "platform": "구글 · 제미나이",
+     "title": "구글, '제미나이 4 라이브' 공개...오픈AI 음성 모델 가격의 5분의 1",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91RFMwNmpVN3hIeWxsNjA4TlBXOW12S2U5Y3VLM2lGM1BNU2s0YUg1d1ZReEZLcVFQc2k5TnA1YUZyeDdISmQwR2N2R3lHTFBMVklhSkc2enhRQW5GVVFYRThqU0djN2pWWWc?oc=5",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-03",
+     "desc": "",
+     "topic": "image"
+    },
+    {
+     "platform": "구글 · 제미나이",
+     "title": "구글, 응답속도 0.5초 미만 음성 AI '제미나이4 라이브' 공개",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2X1dIdU9ZaW0tMzRueS1GejBaLXVhTGROX0FwTHNNUEJGY2U2eUtYbzFNdXpsQkRsQzZ5RndSSXdBajBiQWlzaG5wMzlJUQ?oc=5",
+     "source": "전자신문",
+     "note": "",
+     "at": "2026-12-03",
+     "desc": "",
+     "topic": "image"
+    },
+    {
+     "platform": "마이크로소프트 · 코파일럿",
+     "title": "열지도 않은 메일로 기밀 유출 가능했다... 마이크로소프트, 코파일럿 ‘리리크’ 결함 3건 수정",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkb1lBUWwwUVFnekZ4MHI2dVN0NUJHTDVfd05td1Z1ZzVWU0lRTnRFNVNsVWFMdmJ3MHRQTVNFUFBWVk5sNW1KU0VqUFJyaUFpUDdvRjVheEVQd0NjN2xEeDB4aDE3VWJySmRB?oc=5",
+     "source": "보안뉴스",
+     "note": "",
+     "at": "2026-12-04",
+     "desc": "",
+     "topic": "copilot"
+    },
+    {
+     "platform": "마이크로소프트 · 코파일럿",
+     "title": "스노우플레이크-MS, AI·데이터 분야 협력…애저 투자 늘린다",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zbW9XeTlMT3V0VXdXb2dLZUdMalY2bndBYkJIRUJBNHRpR29NUmpnRDlsX21ZaFJBTjU4LUpTZF9PQXV6LWQzZm9JdXI0bExmSldnM05MeG0zcDYtZFBVSU5TZnk3cEd0?oc=5",
+     "source": "테크월드",
+     "note": "",
+     "at": "2026-12-03",
+     "desc": "",
+     "topic": "copilot"
+    },
+    {
+     "platform": "퍼플렉시티 · AI 검색",
+     "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wOEwtd3Z2Mzg3dWxGQjR3a2dIMTFFV0ZFUWJtM19BTXJUb3V6RU11S0I0OFMxcXkydzRFekJ4bGMzUm53X0NjNDlsbDJzRjI2MEt5VXE5dmVmNGVVMVl3dS1tdXhRTDVwU2c?oc=5",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-06",
+     "desc": "",
+     "topic": "search"
+    },
+    {
+     "platform": "퍼플렉시티 · AI 검색",
+     "title": "구글, 언론사에 AI 검색 클릭수·클릭률도 공개…\"투명성 강화\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yeERFcVV4Z0V5UDlsLVlzUi1XSDd1MmJtYUhfT1FFT3NQM29qelZlOEpSaU5OLU9mWmhwb1k2d2llaUpwdVJPOWljNUxxUnRWZjVOdF9PbWMtaEHSAWBBVV95cUxQZ29aTlRKRDIxZlAtTTBRWXZ1d1k3UFJzVlJSWnhUXzhNUXVjMlBJVkdoYmxodTFZWXlzTVFZUWxIeHFONkZIUUotZUZudGc2RnQ1clk3dWhBY2xGRnVZWUI?oc=5",
+     "source": "연합뉴스",
+     "note": "",
+     "at": "2026-12-03",
+     "desc": "",
+     "topic": "gemini"
+    },
+    {
+     "platform": "네이버 · 국내 AI",
+     "title": "[단독] 네이버, AI 에이전트 '피클' 로그인 서비스 연동 제한",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GLUZTZFA5c3I3aVBEOUFYSkIwTmtzdjJsTUxPVUtKQmN4LThuRTh4bGJmcE11ZjRIRHF1ZjJuLXN0a0E5SmhwUmxXeFFCaGRBdnZMTUw1emZ0Zw?oc=5",
+     "source": "한국경제",
+     "note": "",
+     "at": "2026-12-03",
+     "desc": "",
+     "topic": "agent"
+    },
+    {
+     "platform": "네이버 · 국내 AI",
+     "title": "네이버, AI 비서 ’피클’ 로그인 연동 차단…무신사도 상담 제한",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tMV9vQzNDWjhlaHUwVjNnN3dPSWZPT2k5bWJrOURtV21ZWG9CZGZCZ3dneG1zUzdLOVdqSkFHUnBaMW1MZFk0QklWdFNzUzlDWURLQmh1dzdQTFNVOEktOU1NZ0VUREE?oc=5",
+     "source": "연합뉴스TV",
+     "note": "",
+     "at": "2026-12-03",
+     "desc": "",
+     "topic": "korea"
+    },
+    {
+     "platform": "이미지·영상 생성",
+     "title": "[단독] 생성형 AI '뤼튼' 내년 초 서비스 종료 타진",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SaUl3V1NkS2VGd2ktVXotd1RiUl9oT3Y4TDZQR1dWS0hXTjUzYVlOUEdHVmtUc0M5V0VfXzBhMUlJdDFoV2xVS1FzSFprQQ?oc=5",
+     "source": "전자신문",
+     "note": "",
+     "at": "2026-11-30",
+     "desc": "",
+     "topic": "other"
+    },
+    {
+     "platform": "이미지·영상 생성",
+     "title": "\"미키마우스도 AI가 그린다?\"…디즈니, 어도비와 손잡고 전용 AI 모델 만든다",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SVERjTmpQeGN5LXFkLU9vZzBGYlU4WEI5TFR6VVRDRUxLYnQtR2duMkRSNS0yRldKa2Y3TlNGalNYa0JaS3BnMm1IRUsyMnZhMmtfWEVvYnZfMXN0OXdEcNIBeEFVX3lxTFBPVlZjSl9WYWI1SWxFYmlrV2lEMnZPRjN6UHFDRU1GekdkVzNzSFdRQ196UjEzVXAwQnFpU004dzlrczFjRkRKMzgzQ3JMZWtHYk9DRHB5aHlWb2RqVm5FdUpMNEx1Um9SMjdEbEdmUzJRNEhpa216eA?oc=5",
+     "source": "뉴시스",
+     "note": "",
+     "at": "2026-12-01",
+     "desc": "",
+     "topic": "other"
+    },
+    {
+     "platform": "AI 에이전트·자동화",
+     "title": "바이브 코딩에 검토 폭증... AI 보안 민관 협력 돌파구는?",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CTjRXbFJOQ0xyM2pWYkdZYjFfcjU5Y3ExamFsRnVKOElmQzFidDhqM0hBUlJHQ2YxLXh1SnBmam1DLUhQLUZkSlpoYVIwTmpSZHJSeXNNVXY1NExYSy0tNUtONVdnZm0wZGxn?oc=5",
+     "source": "보안뉴스",
+     "note": "",
+     "at": "2026-12-01",
+     "desc": "",
+     "topic": "coding"
+    },
+    {
+     "platform": "AI 에이전트·자동화",
+     "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBod1RvamZieTdydnZBbFdiQmYyZDJ3Z2N4YTFaZGt3NHZ5YmEzbGJkbVVBY1pZNVNkUDNPYkhwaG8tUFhZMng5Q0c1LXVxakpaR1hLblBMSHRrV2JPUkJPSG96ZGREU0lpUkE?oc=5",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-04",
+     "desc": "",
+     "topic": "agent"
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "label": "2026년 11월 5주",
