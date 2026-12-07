@@ -4,6 +4,8 @@
 
 > **2026-12-07 — 공개 모집 지원서로 바꿈(박사님 「권장안대로」).** 새 「소셜앤비즈 강사진 모집 지원서」(5구역 15문항, 로그인 없음)를 `scripts/instructor-recruit-form.gs`로 만든다. 문항·설명 문구·사진 규격·동의 문구 전문은 snb-k-bridge `docs/intents/instructor-recruit/intent.md` 3절이 기준이다. 아래 2절의 9월 「강사진 등록 양식」은 사진 업로드 문항 때문에 구글 로그인이 필요해(구글 도움말 answer/7322334) 응답을 마감하고 보관한다. 홈페이지 강사진 구역과 「소개 › 강사진」 메뉴는 누구에게나 보이고, 구역 아래 「지원서 쓰기」 단추가 새 폼을 연다. 사진은 폼의 링크 칸이나 메일(제목 「강사 지원 사진 – 성함」)로 받는다.
 >
+> **만든 폼(2026-12-07).** 편집 https://docs.google.com/forms/d/1OcFLAzQzWyxCYQS244uOEmoWjJna-PIjXCefD8v8Jhw/edit · 응답(홈페이지 단추) https://docs.google.com/forms/d/e/1FAIpQLSc_7wWj7WEtqFvl9BiegbxL3m9m0hBFgOChNUs_h6SqdOoIFA/viewform · 응답 시트 https://docs.google.com/spreadsheets/d/10v60Drg4qhj9I8UYs4j7u7RvFJFd9x5AjWxqlvPdPcg/edit · 새 응답 메일 알림 켬. 스크립트로 만든 폼은 만들자마자 「게시됨」 상태였다. 9월 양식은 「응답 받지 않음」(응답 0건)이고, 스크립트의 마감 안내 문구 넣기는 "잘못된 데이터 업데이트 양식" 오류로 실패했다(사진 업로드 문항이 있는 양식으로 추정, 확인 필요).
+>
 > **지원서 → instructors.json 옮기기.** 대표 직함 → `title` · 경력 위 3줄 → `affiliations` · 주요 강의 분야(쉼표) → `fields` · 대표 SNS·홈페이지 → `link` · 사진 → `python scripts/prep-photo.py 받은사진.jpg 영문이름` 결과를 `photo`. 「게시 동의하지 않음」을 고른 분은 옮기지 않는다.
 
 
