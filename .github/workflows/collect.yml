@@ -48,9 +48,10 @@ jobs:
       - name: 기사 속 기관명 (매주 월요일)
         if: steps.day.outputs.monday == 'yes' || github.event_name == 'workflow_dispatch'
         run: python scripts/fetch-clients.py || echo "clients failed"
+      # [skip netlify] — main에 올리면 넷리파이가 프로덕션 배포(15크레딧)를 돌리는데, 데이터는 홈페이지가 GitHub에서 직접 읽으므로 배포를 건너뛴다(2026-12-09)
       - name: 변경이 있으면 커밋
         run: |
           git config user.name "snb-collector"
           git config user.email "aceyun88@users.noreply.github.com"
           git add news.json ai-news.json ai-daily.json books.json clients.json
-          git diff --cached --quiet && echo "no change" || (git commit -m "자동 수집 $(date -u +%Y-%m-%d) — 오늘의 AI 소식·칼럼·주간 AI 소식·저서" && git push)
+          git diff --cached --quiet && echo "no change" || (git commit -m "자동 수집 $(date -u +%Y-%m-%d) — 오늘의 AI 소식·칼럼·주간 AI 소식·저서 [skip netlify]" && git push)
