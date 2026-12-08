@@ -236,8 +236,8 @@ body[data-drawer="open"]{overflow:hidden}
 .tabbar a svg{width:22px;height:22px}
 .tabbar a[aria-current="page"],.tabbar a:hover{color:var(--navy)}
 .tabbar a[aria-current="page"] svg{stroke-width:2.4}
-/* 1024~1179px — 메뉴 7개와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(폭 예산은 scripts/check-nav-budget.py) */
-@media(min-width:1024px) and (max-width:1179px){
+/* 1024~1279px — 메뉴와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(강사진 추가로 1179→1279, 2026-12-07 · 폭 예산은 scripts/check-nav-budget.py) */
+@media(min-width:1024px) and (max-width:1279px){
   .topbar .logo .logo-role{display:none}
   .topbar .nav-links{font-size:15.5px}
   .topbar .nav-links > a,.topbar .nav-links > details > summary{padding:8px 10px}

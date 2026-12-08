@@ -298,9 +298,27 @@
     .tcard .t-aff{margin:0;padding:0;list-style:none;font-size:13px;color:var(--gray);line-height:1.55}
     .tcard .t-aff li{padding-left:10px;text-indent:-10px}
     .tcard .t-aff li::before{content:'· '}
-    .tcard .t-fields{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+    .tcard .t-fields{display:flex;flex-wrap:wrap;gap:6px;padding-top:4px}
     .tcard .t-fields span{font-size:12px;font-weight:800;color:var(--teal-ink,#015E66);background:#E7F2F3;border-radius:999px;padding:3px 9px}
-    .tcard a.t-more{font-size:12px;font-weight:800;color:var(--navy);text-decoration:none;margin-top:6px}
+    /* 강사 등급·연락처·채널 — 모든 카드가 같은 자리에 같은 모양으로(값이 없는 칸은 나오지 않는다) */
+    .tcard .t-role{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--navy);background:#E8EEF6;border-radius:999px;padding:3px 10px}
+    .tcard .t-role.is-lead{color:#9A3412;background:#FFEDD5}
+    /* 경력·분야는 위에서부터 붙여 쓰고, 연락처·채널 묶음만 카드 바닥에 맞춘다(같은 줄 카드끼리 단추 높이 일치) */
+    .tcard .t-foot{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;flex-direction:column}
+    .tcard .t-foot > :first-child{margin-top:0}
+    .tcard .t-contact{display:grid;gap:2px;font-size:13px;line-height:1.5;word-break:break-all}
+    .tcard .t-contact a{color:var(--text);text-decoration:none}
+    .tcard .t-contact a:hover{color:var(--navy);text-decoration:underline}
+    .tcard .t-contact b{display:inline-block;min-width:30px;font-size:12px;color:var(--gray)}
+    .tcard .t-ch{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+    .tcard .t-ch a{font-size:12px;font-weight:800;color:var(--navy);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:3px 9px;background:#fff}
+    .tcard .t-ch a:hover{border-color:var(--navy)}
+    .team-recruit{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px 28px;margin-top:28px;padding:24px 26px;background:var(--light);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:16px;word-break:keep-all}
+    .team-recruit h3{margin:0 0 10px;font-size:22px;color:var(--navy);letter-spacing:-.02em}
+    .team-recruit ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:16px;line-height:1.6;color:var(--text)}
+    .team-recruit li b{color:var(--navy);margin-right:8px}
+    .team-recruit .btn{flex:none}
+    @media(max-width:640px){.team-recruit{padding:20px 18px}.team-recruit .btn{width:100%}}
     @media(max-width:640px){.team{padding:52px 0}.team-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}.tcard .t-name{font-size:16px}.tcard .t-body{padding:10px 12px 12px}}
     /* 대표 커리큘럼 — 두 트랙 */
     .curri-head{margin-top:44px;max-width:860px}
@@ -579,8 +597,8 @@ body[data-drawer="open"]{overflow:hidden}
 .tabbar a svg{width:22px;height:22px}
 .tabbar a[aria-current="page"],.tabbar a:hover{color:var(--navy)}
 .tabbar a[aria-current="page"] svg{stroke-width:2.4}
-/* 1024~1179px — 메뉴 7개와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(폭 예산은 scripts/check-nav-budget.py) */
-@media(min-width:1024px) and (max-width:1179px){
+/* 1024~1279px — 메뉴와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(강사진 추가로 1179→1279, 2026-12-07 · 폭 예산은 scripts/check-nav-budget.py) */
+@media(min-width:1024px) and (max-width:1279px){
   .topbar .logo .logo-role{display:none}
   .topbar .nav-links{font-size:15.5px}
   .topbar .nav-links > a,.topbar .nav-links > details > summary{padding:8px 10px}
@@ -628,9 +646,9 @@ body[data-drawer="open"]{overflow:hidden}
           <a href="/clients/">출강 기관·갤러리</a>
           <a href="/#events" id="navEvents" hidden>강의·행사</a>
           <a href="/#schedule">교육일정</a>
-          <a href="/#team" id="navTeam" hidden>강사진</a>
         </div>
       </details>
+      <a href="/#team">강사진</a>
       <a href="/institutions/" class="nav-cta">기관 의뢰</a>
       <details class="ndd"><summary>PK-PDCA<span class="caret" aria-hidden="true"></span></summary>
         <div class="ndd-panel">
@@ -668,9 +686,9 @@ body[data-drawer="open"]{overflow:hidden}
           <a href="/clients/">출강 기관·갤러리</a>
           <a href="/#events">강의·행사</a>
           <a href="/#schedule">교육일정</a>
-          <a href="/#team">강사진</a>
         </div>
     </details>
+    <a href="/#team">강사진 · 강사 모집</a>
     <a href="/institutions/" class="drawer-cta">기관 의뢰 — 1분 요청서</a>
     <details open><summary>PK-PDCA</summary>
         <div class="drawer-sub">
@@ -1125,7 +1143,7 @@ body[data-drawer="open"]{overflow:hidden}
       </div>
     </section>
 
-    <section id="team" class="team" hidden>
+    <section id="team" class="team">
       <div class="container">
         <div class="section-title">
           <div class="eyebrow">INSTRUCTORS</div>
@@ -1133,6 +1151,17 @@ body[data-drawer="open"]{overflow:hidden}
           <p>소셜앤비즈와 함께 강의하는 전문가들입니다. 기관의 목표와 교육 대상에 맞춰 강사진을 구성합니다.</p>
         </div>
         <div class="team-grid" id="teamGrid"></div>
+        <div class="team-recruit" id="recruit">
+          <div>
+            <h3>함께할 강사를 모십니다</h3>
+            <ul>
+              <li><b>모집 분야</b>생성형 AI 활용 교육 — AI 기본·프롬프트·마케팅·홍보·문서·행정·도구 활용·판별·안전</li>
+              <li><b>진행</b>지원서 검토 → 개별 연락 → 강사진 등록 → 홈페이지 강사진 소개 게시</li>
+              <li><b>지원서</b>약 5분, 구글 로그인 없이 작성 · 연락처는 공개하지 않습니다</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSc_7wWj7WEtqFvl9BiegbxL3m9m0hBFgOChNUs_h6SqdOoIFA/viewform" target="_blank" rel="noopener">지원서 쓰기<span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
 
@@ -1310,8 +1339,9 @@ body[data-drawer="open"]{overflow:hidden}
   })();
   </script>
   <script>
-  /* 데이터는 GitHub 저장소(main)에서 먼저 읽는다 — 자동 수집(칼럼·기사·AI 소식 매주 월요일, 저서 매달 1일)이 저장소만 갱신하므로 배포 없이도 최신이다. 실패하면 배포된 파일로 */
-  const RAW = 'https://raw.githubusercontent.com/aceyun88/snb-aceyun88/main/';
+  /* 데이터는 GitHub 저장소(main)에서 먼저 읽는다 — 자동 수집(칼럼·기사·AI 소식 매주 월요일, 저서 매달 1일)이 저장소만 갱신하므로 배포 없이도 최신이다. 실패하면 배포된 파일로.
+     미리보기(netlify.app)·로컬 주소는 그 배포에 든 파일을 읽는다 — 브랜치에서 고친 데이터를 미리보기에서 확인하려고(2026-12-07) */
+  const RAW = /(^|\.)socialnbiz\.com$/.test(location.hostname) ? 'https://raw.githubusercontent.com/aceyun88/snb-aceyun88/main/' : '';
   function loadData(name){
     return fetch(RAW + name + '?t=' + Math.floor(Date.now() / 300000)).then(r => { if(!r.ok) throw 0; return r.json(); })
       .catch(() => fetch(name + '?v=' + Date.now()).then(r => r.json()));
@@ -1437,13 +1467,10 @@ body[data-drawer="open"]{overflow:hidden}
   (function(){
     const grid = document.getElementById('teamGrid');
     if(!grid) return;
-    // 아직 외부 강사진이 없어 운영자 기기에서만 본다. 주소 뒤에 ?admin=1 을 한 번 붙여 열면 그 기기에 기억되고, ?admin=0 이면 지운다
+    // 강사진은 2026-12-07부터 누구에게나 보인다(강사 모집과 함께). 운영자 기기 표시는 강의·행사의 link 항목용으로 남긴다 — ?admin=1 기억, ?admin=0 지움
     const adm = new URLSearchParams(location.search).get('admin');
     if(adm === '1') localStorage.setItem('snb_admin', '1');
     if(adm === '0') localStorage.removeItem('snb_admin');
-    if(localStorage.getItem('snb_admin') !== '1') return;
-    document.getElementById('team').hidden = false;
-    document.getElementById('navTeam').hidden = false;
     const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
     loadData('instructors.json').then(d => {
       const items = (d.items || []).filter(p => p.name && !String(p.name).startsWith('['));   // [이름] 같은 견본 항목은 화면에 안 나온다
@@ -1454,12 +1481,22 @@ body[data-drawer="open"]{overflow:hidden}
         const img = photo
           ? `<img class="t-photo" src="${esc(photo)}" alt="${esc(p.name)} 강사 사진" loading="lazy" width="600" height="800"${local ? ` onerror="this.onerror=null;this.src='${esc(local)}'"` : ''}>`
           : `<div class="t-initial" aria-hidden="true">${esc(String(p.name).slice(0,1))}</div>`;
+        const ch = p.channels || {};
+        const chLinks = [['blog','블로그'],['youtube','유튜브'],['instagram','인스타'],['home','홈페이지']]
+          .filter(([k]) => ch[k]).map(([k, label]) => `<a href="${esc(ch[k])}" target="_blank" rel="noopener" aria-label="${esc(p.name)} ${label}">${label}</a>`).join('')
+          + (p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener" aria-label="${esc(p.name)} 소개 더 보기">소개 ›</a>` : '');
+        const contact = (p.phone ? `<a href="tel:${esc(String(p.phone).replace(/[^0-9]/g, ''))}"><b>전화</b>${esc(p.phone)}</a>` : '')
+          + (p.email ? `<a href="mailto:${esc(p.email)}"><b>메일</b>${esc(p.email)}</a>` : '');
         return `<article class="tcard">${img}<div class="t-body">
+          ${p.role ? `<span class="t-role${p.role === '대표강사' ? ' is-lead' : ''}">${esc(p.role)}</span>` : ''}
           <div class="t-name">${esc(p.name)}${p.title ? `<small>${esc(p.title)}</small>` : ''}</div>
-          <ul class="t-aff">${(p.affiliations || []).slice(0,3).map(a => `<li>${esc(a)}</li>`).join('')}</ul>
+          <ul class="t-aff">${(p.affiliations || []).slice(0,5).map(a => `<li>${esc(a)}</li>`).join('')}</ul>
           <div class="t-fields">${(p.fields || []).slice(0,5).map(f => `<span>${esc(f)}</span>`).join('')}</div>
           ${p.note ? `<div class="t-note">${esc(p.note)}</div>` : ''}
-          ${p.link ? `<a class="t-more" href="${esc(p.link)}" target="_blank" rel="noopener">소개 더 보기 ›</a>` : ''}
+          ${(contact || chLinks) ? `<div class="t-foot">
+          ${contact ? `<div class="t-contact">${contact}</div>` : ''}
+          ${chLinks ? `<div class="t-ch">${chLinks}</div>` : ''}
+          </div>` : ''}
         </div></article>`;
       }).join('') || '<p class="news-empty">강사진을 준비 중입니다.</p>';
     }).catch(() => { grid.innerHTML = '<p class="news-empty">강사진을 불러오지 못했습니다.</p>'; });

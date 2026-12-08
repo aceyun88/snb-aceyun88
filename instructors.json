@@ -1,14 +1,17 @@
 {
- "updated": "2026-09-03",
- "_안내": "강사 한 명 = 항목 하나. name이 [ 로 시작하는 항목은 견본이라 화면에 나오지 않는다. affiliations는 현재 직함부터 3개까지, fields는 3~5개. photo는 instructors/영문이름.jpg (600×800, 세로 3:4). 자세한 절차는 docs/instructors-form.md note는 선택(출강 기관·분야 한 줄).",
+ "updated": "2026-12-07",
+ "_안내": "강사 한 명 = 항목 하나. 화면 순서 = 이 목록 순서(대표강사 → 수석강사). name이 [ 로 시작하는 항목은 견본이라 화면에 나오지 않는다. role은 대표강사·수석강사 등 등급 표시. title은 학위 또는 대표 직함. affiliations는 현재 직함부터 5개까지, fields는 3~5개. note는 선택(주요 출강 한 줄). phone·email은 대표강사(윤성임)만 — 다른 강사의 개인 연락처(전화·메일)는 넣지 않는다(개인정보, 2026-12-07 박사님). 강사 연결은 블로그·유튜브·홈페이지 같은 공개 채널로. channels는 blog·youtube·instagram·home(홈페이지) 주소, 없으면 칸을 지운다. photo는 instructors/영문이름.jpg (600×800, 세로 3:4, scripts/prep-photo.py). source는 화면에 나오지 않는 출처·기준일 기록. 자세한 절차는 docs/instructors-form.md",
  "items": [
   {
    "name": "윤성임",
+   "role": "대표강사",
    "title": "기술창업학박사",
    "affiliations": [
     "소셜앤비즈 · 한국AI융합비즈연구소 대표",
     "건양사이버대학교 겸임교수",
-    "한국소셜미디어진흥원 · 디지털융합교육원 부원장"
+    "국립목포대학교 외래교수",
+    "한국평생교육진흥원 교육이사",
+    "기술벤처스타트업협회 부회장"
    ],
    "fields": [
     "생성형 AI 실무",
@@ -19,10 +22,195 @@
    ],
    "photo": "profile-yun-sung-im.jpg",
    "link": "https://bridge.socialnbiz.com/about",
-   "note": "주요 출강 — 경찰청 · KOTRA · LG그룹 · 하나은행 · 농촌진흥청 · 건양사이버대학교 등"
+   "note": "주요 출강 — 경찰청 · KOTRA · LG그룹 · 하나은행 · 농촌진흥청 · 건양사이버대학교 등",
+   "phone": "010-2777-5004",
+   "email": "aceyun88@gmail.com",
+   "channels": {
+    "blog": "https://blog.naver.com/aceyun88",
+    "youtube": "https://www.youtube.com/@aceyun5004"
+   },
+   "source": "기존 항목 그대로 + 홈페이지 공개 연락처·채널(2026-12-07)"
+  },
+  {
+   "name": "김재연",
+   "role": "수석강사",
+   "title": "넥스미디어 대표",
+   "affiliations": [
+    "KBS예술과학원 AI활용 겸임교수",
+    "(사)한국AI NFT협회 이사",
+    "숭실대 중소기업대학원 AI비즈니스혁신학과 석사과정"
+   ],
+   "fields": [
+    "AI 업무자동화",
+    "AI 에이전트·바이브코딩",
+    "AI 콘텐츠 제작",
+    "소상공인 AI 마케팅",
+    "AI 광고·홍보영상"
+   ],
+   "photo": "instructors/kim-jaeyeon.jpg",
+   "link": "",
+   "note": "주요 출강 — 대우건설 · 기아 · 한국전력공사 · 경찰청 · 숭실대 등",
+   "channels": {
+    "blog": "https://blog.naver.com/nexjy",
+    "home": "https://www.nexjy.com"
+   },
+   "source": "본인 강사 프로필 PDF(2026-10-31) + 블로그 공개 소개(2026-12-07)"
+  },
+  {
+   "name": "이승주",
+   "role": "수석강사",
+   "title": "AI크리에이팅연구소 대표",
+   "affiliations": [
+    "한국AI마케팅연구소 교육이사 · AI Artist",
+    "AI융합비즈포럼 AI융합강사",
+    "KAICON AI 영화제 플랫폼 위원장"
+   ],
+   "fields": [
+    "AI 업무효율화",
+    "미드저니 아트",
+    "AI 영상·뮤직 제작",
+    "AI 시화·전자책",
+    "영상편집"
+   ],
+   "photo": "instructors/lee-seungju.jpg",
+   "link": "",
+   "note": "주요 출강 — 경기대 평생교육원 · 숙명여대 미래교육원 · 강원도농업기술원 · 매일경제 등",
+   "channels": {
+    "blog": "https://blog.naver.com/judyangel72",
+    "youtube": "https://www.youtube.com/@%EC%B4%88%EC%9A%B0%EB%8B%88AI",
+    "home": "https://litt.ly/chowooni"
+   },
+   "source": "본인 강사 이력서 HWP(2026-10-28)·프로필 PDF(2026-03-24) + 유튜브 공개 소개(2026-12-07)"
+  },
+  {
+   "name": "송민경",
+   "role": "수석강사",
+   "title": "위드AI솔루션 · 크리메타쏭 대표",
+   "affiliations": [
+    "(사)AI융합비즈포럼 수석연구원",
+    "(사)국제디지털콘텐츠협회 캔바지국장",
+    "(사)한국소상공인마케팅협회 전문위원"
+   ],
+   "fields": [
+    "AI 실무활용·자동화",
+    "캔바 실무",
+    "AI 콘텐츠 기획",
+    "AI 영상 제작",
+    "캐릭터 디자인"
+   ],
+   "photo": "instructors/song-minkyung.jpg",
+   "link": "",
+   "note": "주요 출강 — 성균관대 · 건국대 · 우체국금융개발원 · 이투데이 · 서초여성가족플라자 등",
+   "channels": {
+    "blog": "https://blog.naver.com/lizssong",
+    "youtube": "https://www.youtube.com/@canvaailab",
+    "home": "https://litt.ly/ssongliz"
+   },
+   "source": "본인 이력서 PDF(2026, 강사 프로필 폴더) + 블로그 프로필 글·유튜브 공개 소개(2026-12-07)"
+  },
+  {
+   "name": "조수현",
+   "role": "수석강사",
+   "title": "한국AI교육연구원 대표",
+   "affiliations": [
+    "디지털융합교육원 지도교수",
+    "한국AI예술협회 부회장",
+    "서울교육대학교 대학원 인공지능 전공",
+    "AI 아티스트 · NFT 작가 · 등단 시인"
+   ],
+   "fields": [
+    "생성형 AI·챗GPT",
+    "AI 업무효율화",
+    "프롬프트",
+    "AI 아트·콘텐츠",
+    "구글 AI 활용"
+   ],
+   "photo": "instructors/jo-suhyun.jpg",
+   "link": "",
+   "note": "주요 출강 — 전기공사공제조합 · 렉스젠 등 · 제1회 인공지능 콘텐츠 강사경진대회 대상",
+   "channels": {
+    "blog": "https://blog.naver.com/bobossam9678",
+    "youtube": "https://www.youtube.com/channel/UCuNzvLEU_qtUS8EX_j2bT9g"
+   },
+   "source": "웹 공개 자료(2026-12-07~09) — 유튜브 채널 소개(본인 작성: 한국AI교육연구원 대표·AI활용 업무효율화 강사·프롬프트 전문가·AI아티스트/NFT작가/등단시인), 교보문고 인물 소개(디지털융합교육원 교수·한국AI예술협회 부회장·강사경진대회 대상·저서 『챗GPT 활용 선거 홍보 전략』『누구나 따라 할 수 있는 AI 아트』), 파이낸스투데이 칼럼 필자 소개(한국AI교육연구원 원장·서울교대 대학원 인공지능 전공), 같은 매체 기사 제목(전기공사공제조합 교육·렉스젠 특강). 『구글 AI 3종 완전정복』(두온교육, 공저)은 재확인 못 함. 사진은 박사님 제공(2026-12-09, 원본 828×512에서 글자·테두리 빼고 잘라 냄). 프로필 미수령·확인 필요. 개인 연락처는 싣지 않음."
+  },
+  {
+   "name": "김예서",
+   "role": "수석강사",
+   "title": "AI애듀랩 대표",
+   "affiliations": [
+    "소셜앤비즈 선임연구원",
+    "한국AI마케팅연구소 홍보이사",
+    "(사)디지털전환교육원 수석연구원"
+   ],
+   "fields": [
+    "구글 제미나이 활용",
+    "구글 워크스페이스",
+    "AI 리터러시·전자책",
+    "시니어 디지털 교육",
+    "외식·푸드테크 AI"
+   ],
+   "photo": "instructors/kim-yeseo.jpg",
+   "link": "",
+   "note": "주요 출강 — 경기대 평생교육원 · 우석대 · 과천소방서 · 충북보건과학대 평생교육원 등",
+   "channels": {
+    "blog": "https://blog.naver.com/korean_life_cook"
+   },
+   "source": "본인 강사카드 HWP(2026-06) + 소상공인뉴스 기사(2026-08-01, 선임연구원) + 블로그 공개 소개(2026-12-07)"
+  },
+  {
+   "name": "김윤선",
+   "role": "수석강사",
+   "title": "해피에듀아이 대표",
+   "affiliations": [
+    "AI 마케팅 강사 · 진로체험 강사",
+    "숭실대 일반대학원 코칭심리학과 박사과정",
+    "영유아 교사 10년 · 부모교육 상담"
+   ],
+   "fields": [
+    "교사 AI 업무효율화",
+    "AI 마케팅",
+    "MS 코파일럿",
+    "진로체험 교육",
+    "심리·부모 상담"
+   ],
+   "photo": "instructors/kim-yunseon.jpg",
+   "link": "",
+   "note": "주요 출강 — 세종사이버대 · 제주여자상업고 · 경복비즈니스고 · 어린이집 교사 연수 등",
+   "channels": {
+    "blog": "https://blog.naver.com/dmsco999",
+    "youtube": "https://www.youtube.com/@happyaduai"
+   },
+   "source": "본인 강사 이력서 PDF(2026-03) + 홈페이지 ai-master-7 강사 표기(해피에듀아이 대표)·유튜브 공개 소개(2026-12-07)"
+  },
+  {
+   "name": "정현정",
+   "role": "수석강사",
+   "title": "국제융합인재교육평가원 대표",
+   "affiliations": [
+    "한국AI융합교육원 오라(Aura)AI아카데미 소장",
+    "한국AI리터러시강사협회 지부장",
+    "디지털융합교육원 전임교수"
+   ],
+   "fields": [
+    "생성형 AI",
+    "AI 리터러시",
+    "AI 영상·영화 제작",
+    "AI 책쓰기",
+    "GEO 마케팅"
+   ],
+   "photo": "instructors/jung-hyunjung.jpg",
+   "link": "",
+   "note": "주요 출강 — 무역협회 · 영남이공대 · 국립원예특작과학원 · 강원농업기술원 · 영덕농업기술센터 등",
+   "channels": {
+    "blog": "https://blog.naver.com/gukje9160",
+    "youtube": "https://www.youtube.com/@%EC%B1%97GPT%EA%B0%95%EC%82%ACAI%EC%9E%91%EA%B0%80"
+   },
+   "source": "본인 강사 이력서 HWP(2026-02-19)·이력서 PDF(2026-03) + 유튜브 공개 소개(2026-12-07)"
   },
   {
    "name": "[이름]",
+   "role": "[대표강사·수석강사 등]",
    "title": "[학위 또는 대표 직함 — 없으면 빈칸]",
    "affiliations": [
     "[소속 1 · 직함]",
@@ -35,7 +223,15 @@
     "[전문 분야 3]"
    ],
    "photo": "instructors/[영문이름].jpg",
-   "link": ""
+   "link": "",
+   "note": "[주요 출강 — 기관 · 기관 등]",
+   "channels": {
+    "blog": "[블로그 주소]",
+    "youtube": "[유튜브 주소]",
+    "instagram": "[인스타그램 주소]",
+    "home": "[홈페이지 주소]"
+   },
+   "source": "[출처·기준일]"
   }
  ]
 }

@@ -42,6 +42,7 @@ def top_items(font, pad):
     """상단 메뉴 7개(강의요청 단추 제외)의 필요 폭 — nav-chrome 의 정의를 그대로 쓴다."""
     items = []
     items.append(('소개', w('소개', font) + 13 + pad * 2 + 6))          # + 캐럿
+    items.append(('강사진', w('강사진', font) + pad * 2))                # 2026-12-07 1단으로
     items.append(('기관 의뢰', w('기관 의뢰', font) + 7 + pad * 2 + 7))   # + 금색 점
     items.append(('PK-PDCA', w('PK-PDCA', font) + 13 + pad * 2 + 6))   # + 캐럿(묶음 메뉴)
     items.append(('실습 자료', w('실습 자료', font) + 15 + 6 + pad * 2))   # + 자물쇠 아이콘(2026-12-04)
@@ -54,7 +55,7 @@ def band(vw):
     """화면 폭 → (메뉴 글자 px, 좌우 여백, 로고 역할글 보임, 강의요청 단추 보임)"""
     if vw < 1024:
         return None
-    if vw <= 1179:
+    if vw <= 1279:
         return (15.5, 10, False, 14.5)
     return (17, 13, True, 15.5)
 
@@ -66,10 +67,11 @@ def need(vw):
         return 44 + 10 + w('윤성임', 17) + 10 + 44
     font, pad, role, apply_px = b
     logo = (w('AI융합교육전문가', 13) + 7 if role else 0) + w('윤성임', 19)
-    nav = sum(x[1] for x in top_items(font, pad)) + 5 * 2
-    apply_btn = w('강의요청', apply_px) + (36 if vw > 1179 else 28)
+    items = top_items(font, pad)
+    nav = sum(x[1] for x in items) + (len(items) - 1) * 2
+    apply_btn = w('강의요청', apply_px) + (36 if vw > 1279 else 28)
     search = 44
-    gaps = 3 * (14 if vw > 1179 else 12)
+    gaps = 3 * (14 if vw > 1279 else 12)
     return logo + nav + apply_btn + search + gaps
 
 
@@ -78,7 +80,7 @@ def container(vw):
 
 
 def main():
-    checks = [320, 360, 390, 414, 600, 768, 834, 1023, 1024, 1180, 1280, 1440, 1600, 1920]
+    checks = [320, 360, 390, 414, 600, 768, 834, 1023, 1024, 1180, 1240, 1279, 1280, 1440, 1600, 1920]
     bad = 0
     print('%-7s %10s %10s %8s  %s' % ('화면', '필요(px)', '컨테이너', '여유', '판정'))
     for vw in checks:

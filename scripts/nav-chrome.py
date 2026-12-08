@@ -35,8 +35,9 @@ INTRO = [
     ('/clients/', '출강 기관·갤러리', 'clients'),
     ('/#events', '강의·행사', 'navEvents'),
     ('/#schedule', '교육일정', ''),
-    ('/#team', '강사진', 'navTeam'),
 ]
+# 강사진은 2026-12-07 박사님 결정으로 소개 밖 상단 1단 메뉴(소개 바로 다음)로 올렸다 — 강사 모집과 함께
+TEAM = ('/#team', '강사진')
 WORKS = [
     ('/books/', '저서', 'books'),
     ('/columns/', '칼럼·뉴스', 'columns'),
@@ -80,12 +81,14 @@ def header_html(current=''):
     out.append('      <details class="ndd"><summary>소개<span class="caret" aria-hidden="true"></span></summary>')
     out.append('        <div class="ndd-panel">')
     for href, label, key in INTRO:
-        ident = key if key in ('navEvents', 'navTeam') else ''
+        ident = key if key == 'navEvents' else ''
         hidden = ' hidden' if ident else ''
         cur = ' aria-current="page"' if key and key == current else ''
         out.append('          <a href="%s"%s%s%s>%s</a>' % (href, (' id="%s"' % ident) if ident else '', hidden, cur, label))
     out.append('        </div>')
     out.append('      </details>')
+    # ①-2 강사진 — 강사진 소개와 강사 모집(2026-12-07)
+    out.append('      ' + _link(*TEAM))
     # ② 기관 의뢰 — 금색 강조
     out.append('      ' + _link('/institutions/', '기관 의뢰', current == 'institutions', 'nav-cta'))
     # ③ PK-PDCA — 브릿지 홈·실습 모드·자료실을 한 묶음으로 (왕초보가 「어디부터」를 묻지 않게)
@@ -148,6 +151,7 @@ def drawer_html(current=''):
     out.append('    <details open><summary>소개</summary>')
     out += _sub(INTRO, current)
     out.append('    </details>')
+    out.append('    ' + _link(TEAM[0], '강사진 · 강사 모집'))
     out.append('    ' + _link('/institutions/', '기관 의뢰 — 1분 요청서', current == 'institutions', 'drawer-cta'))
     out.append('    <details open><summary>PK-PDCA</summary>')
     out.append('        <div class="drawer-sub">')
@@ -308,8 +312,8 @@ body[data-drawer="open"]{overflow:hidden}
 .tabbar a svg{width:22px;height:22px}
 .tabbar a[aria-current="page"],.tabbar a:hover{color:var(--navy)}
 .tabbar a[aria-current="page"] svg{stroke-width:2.4}
-/* 1024~1179px — 메뉴 7개와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(폭 예산은 scripts/check-nav-budget.py) */
-@media(min-width:1024px) and (max-width:1179px){
+/* 1024~1279px — 메뉴와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(강사진 추가로 1179→1279, 2026-12-07 · 폭 예산은 scripts/check-nav-budget.py) */
+@media(min-width:1024px) and (max-width:1279px){
   .topbar .logo .logo-role{display:none}
   .topbar .nav-links{font-size:15.5px}
   .topbar .nav-links > a,.topbar .nav-links > details > summary{padding:8px 10px}

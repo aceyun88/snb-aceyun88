@@ -2,6 +2,12 @@
 
 홈페이지 「강사진」 구역은 `instructors.json` 한 파일을 읽어 카드로 보여준다. 강사 한 명을 더할 때 필요한 것은 **정보 6줄과 사진 1장**뿐이며, 넷리파이 배포 없이 GitHub에 올리면 5분 안에 반영된다.
 
+> **2026-12-07 — 공개 모집 지원서로 바꿈(박사님 「권장안대로」).** 새 「소셜앤비즈 강사진 모집 지원서」(5구역 15문항, 로그인 없음)를 `scripts/instructor-recruit-form.gs`로 만든다. 문항·설명 문구·사진 규격·동의 문구 전문은 snb-k-bridge `docs/intents/instructor-recruit/intent.md` 3절이 기준이다. 아래 2절의 9월 「강사진 등록 양식」은 사진 업로드 문항 때문에 구글 로그인이 필요해(구글 도움말 answer/7322334) 응답을 마감하고 보관한다. 홈페이지 강사진 구역과 「소개 › 강사진」 메뉴는 누구에게나 보이고, 구역 아래 「지원서 쓰기」 단추가 새 폼을 연다. 사진은 폼의 링크 칸이나 메일(제목 「강사 지원 사진 – 성함」)로 받는다.
+>
+> **만든 폼(2026-12-07).** 편집 https://docs.google.com/forms/d/1OcFLAzQzWyxCYQS244uOEmoWjJna-PIjXCefD8v8Jhw/edit · 응답(홈페이지 단추) https://docs.google.com/forms/d/e/1FAIpQLSc_7wWj7WEtqFvl9BiegbxL3m9m0hBFgOChNUs_h6SqdOoIFA/viewform · 응답 시트 https://docs.google.com/spreadsheets/d/10v60Drg4qhj9I8UYs4j7u7RvFJFd9x5AjWxqlvPdPcg/edit · 새 응답 메일 알림 켬. 스크립트로 만든 폼은 만들자마자 「게시됨」 상태였다. 9월 양식은 「응답 받지 않음」(응답 0건)이고, 스크립트의 마감 안내 문구 넣기는 "잘못된 데이터 업데이트 양식" 오류로 실패했다(사진 업로드 문항이 있는 양식으로 추정, 확인 필요).
+>
+> **지원서 → instructors.json 옮기기.** 대표 직함 → `title` · 경력 위 3줄 → `affiliations` · 주요 강의 분야(쉼표) → `fields` · 대표 SNS·홈페이지 → `link` · 사진 → `python scripts/prep-photo.py 받은사진.jpg 영문이름` 결과를 `photo`. 「게시 동의하지 않음」을 고른 분은 옮기지 않는다.
+
 
 > **제출 뒤 확인 메시지(2026-09-05).** 폼 설정 → 프레젠테이션 → 확인 메시지에 감사 인사를 넣었다. "등록 정보를 잘 받았습니다. 함께해 주셔서 감사합니다. 사진과 소개는 규격에 맞춰 정리한 뒤 홈페이지 강사진에 올리고, 올라가면 연락드리겠습니다. 수정·삭제는 언제든 말씀해 주세요. — 소셜앤비즈 윤성임 드림". 이 폼은 이메일을 수집하지 않아 감사 메일은 보내지 않는다(응답 설정 "이메일 주소 수집"을 켜면 개선 요청 폼처럼 자동 메일도 가능).
 
@@ -78,12 +84,25 @@ python scripts/prep-photo.py 받은사진.jpg hong-gildong
   ],
   "fields": ["데이터 분석·시각화", "AI 업무 자동화", "소상공인 마케팅"],
   "photo": "instructors/hong-gildong.jpg",
-  "link": "https://example.com/profile"
+  "link": "https://example.com/profile",
+  "role": "수석강사",
+  "note": "주요 출강 — ○○시청 · △△대학교 등",
+  "channels": {
+    "blog": "https://blog.naver.com/아이디",
+    "youtube": "https://www.youtube.com/@채널",
+    "instagram": "https://www.instagram.com/아이디",
+    "home": "https://example.com"
+  },
+  "source": "프로필 파일(2026-12) + 웹 확인 — 화면에 나오지 않는 기록용"
 }
 ```
 
 - `name` 필수. `[` 로 시작하는 항목은 견본으로 취급해 화면에 나오지 않는다.
-- `affiliations`는 3개까지, `fields`는 5개까지만 표시된다.
+- `role`은 이름 위 배지(대표강사는 주황, 그 밖은 남색). `note`는 분야 아래 한 줄.
+- `phone`·`email`은 **대표강사(윤성임)만** 쓴다. 다른 강사의 개인 연락처(전화·메일)는 넣지 않는다(개인정보, 2026-12-07 박사님). 강사 연결은 `channels`의 공개 채널로 한다.
+- `channels`는 블로그·유튜브·인스타·홈페이지 단추가 된다. 없는 칸은 지우거나 비운다.
+- `source`는 출처·확인 상태 기록이며 화면에 나오지 않는다.
+- `affiliations`와 `fields`는 5개까지만 표시된다.
 - `photo`가 비어 있으면 이름 첫 글자를 넣은 색 상자가 대신 나온다.
 - 카드 순서는 파일에 적힌 순서 그대로다.
 
