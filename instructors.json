@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "_안내": "강사 한 명 = 항목 하나. 화면 순서 = 이 목록 순서(대표강사 → 수석강사). name이 [ 로 시작하는 항목은 견본이라 화면에 나오지 않는다. role은 대표강사·수석강사 등 등급 표시. title은 학위 또는 대표 직함. affiliations는 현재 직함부터 5개까지, fields는 3~5개. note는 선택(주요 출강 한 줄). phone·email은 대표강사(윤성임)만 — 다른 강사의 개인 연락처(전화·메일)는 넣지 않는다(개인정보, 2026-12-07 박사님). 강사 연결은 블로그·유튜브·홈페이지 같은 공개 채널로. channels는 blog·youtube·instagram·home(홈페이지) 주소, 없으면 칸을 지운다. photo는 instructors/영문이름.jpg (600×800, 세로 3:4, scripts/prep-photo.py). source는 화면에 나오지 않는 출처·기준일 기록. 자세한 절차는 docs/instructors-form.md",
  "items": [
   {
@@ -22,14 +22,14 @@
    ],
    "photo": "profile-yun-sung-im.jpg",
    "link": "https://bridge.socialnbiz.com/about",
-   "note": "주요 출강 — 경찰청 · KOTRA · LG그룹 · 하나은행 · 농촌진흥청 · 건양사이버대학교 등",
+   "note": "주요 출강 — 경찰청 · KOTRA · LG그룹 · 하나은행 · 농촌진흥청 · 건양사이버대학교 · 국립경상대(생성형AI지도사) · 전북서남상공회의소(AI활용마케팅) 등",
    "phone": "010-2777-5004",
    "email": "aceyun88@gmail.com",
    "channels": {
     "blog": "https://blog.naver.com/aceyun88",
     "youtube": "https://www.youtube.com/@aceyun5004"
    },
-   "source": "기존 항목 그대로 + 홈페이지 공개 연락처·채널(2026-12-07)"
+   "source": "기존 항목 그대로 + 홈페이지 공개 연락처·채널(2026-12-07) + 출강 국립경상대학교 생성형AI지도사·전북서남상공회의소 AI활용마케팅(박사님, 2026-12-10)"
   },
   {
    "name": "김재연",
@@ -181,13 +181,14 @@
     "blog": "https://blog.naver.com/dmsco999",
     "youtube": "https://www.youtube.com/@happyaduai"
    },
-   "source": "본인 강사 이력서 PDF(2026-03) + 홈페이지 ai-master-7 강사 표기(해피에듀아이 대표)·유튜브 공개 소개(2026-12-07)"
+   "source": "본인 강사 이력서 PDF(2026-03) + 홈페이지 ai-master-7 강사 표기(해피에듀아이 대표)·유튜브 공개 소개(2026-12-07) · 사진 교체(박사님 제공, 2026-12-10)"
   },
   {
    "name": "정현정",
    "role": "수석강사",
    "title": "국제융합인재교육평가원 대표",
    "affiliations": [
+    "숭실대학교 글로벌미래교육원 소속교수",
     "한국AI융합교육원 오라(Aura)AI아카데미 소장",
     "한국AI리터러시강사협회 지부장",
     "디지털융합교육원 전임교수"
@@ -201,12 +202,12 @@
    ],
    "photo": "instructors/jung-hyunjung.jpg",
    "link": "",
-   "note": "주요 출강 — 무역협회 · 영남이공대 · 국립원예특작과학원 · 강원농업기술원 · 영덕농업기술센터 등",
+   "note": "주요 출강 — 국립경상대(생성형AI지도사) · 전북서남상공회의소(AI활용마케팅) · 무역협회 · 영남이공대 등",
    "channels": {
     "blog": "https://blog.naver.com/gukje9160",
     "youtube": "https://www.youtube.com/@%EC%B1%97GPT%EA%B0%95%EC%82%ACAI%EC%9E%91%EA%B0%80"
    },
-   "source": "본인 강사 이력서 HWP(2026-02-19)·이력서 PDF(2026-03) + 유튜브 공개 소개(2026-12-07)"
+   "source": "본인 강사 이력서 HWP(2026-02-19)·이력서 PDF(2026-03) + 유튜브 공개 소개(2026-12-07) + 박사님 제공(2026-12-10): 숭실대학교 글로벌미래교육원 소속교수, 출강 국립경상대학교 생성형AI지도사·전북서남상공회의소 AI활용마케팅. 화면 출강 줄에서 뺀 기관: 국립원예특작과학원·강원농업기술원·영덕농업기술센터(다른 카드와 길이 맞춤, 세 줄 안팎)"
   },
   {
    "name": "[이름]",
