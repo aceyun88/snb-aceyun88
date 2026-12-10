@@ -22,6 +22,11 @@ BRIDGE_RES = 'https://bridge.socialnbiz.com/resources'     # 가이드·워크�
 PACK = 'https://prompt.socialnbiz.com/'   # 2단계에서 bridge /prompts 로 옮긴다
 FORM = 'https://forms.gle/zseFvFP8LaFWBUG29'
 PRACTICE = '/practice/'   # 수강생 전용 실습 자료 — 비밀번호로 여는 암호화 페이지(2026-12-04)
+NEWSLETTER = '/newsletter/'   # AI 인사이트 뉴스레터 — 네이버 블로그 공개 글을 다시 쓴 정적 아카이브(2026-12-11)
+# 메뉴 이름 — 상단은 폭 예산(scripts/check-nav-budget.py)을 위해 짧게, 드로어는 전체 이름(2026-12-11 확정)
+NEWSLETTER_TOP = 'AI 뉴스레터'
+NEWSLETTER_FULL = 'AI 뉴스레터'
+NEWSLETTER_DRAWER = 'AI 뉴스레터 — AI 인사이트 브리핑'
 LOCK = ('<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" '
         'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/>'
         '<path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>')
@@ -45,7 +50,7 @@ WORKS = [
     ('/articles/', '아티클', 'articles'),
 ]
 
-CURRENT_KEYS = {'institutions', 'books', 'columns', 'clients', 'articles', 'practice'}
+CURRENT_KEYS = {'institutions', 'books', 'columns', 'clients', 'articles', 'practice', 'newsletter'}
 
 
 def _path(path):
@@ -112,6 +117,9 @@ def header_html(current=''):
         out.append('          <a href="%s"%s>%s</a>' % (href, cur, label))
     out.append('        </div>')
     out.append('      </details>')
+    # ⑤-2 뉴스레터 — 네이버 블로그 공개 글을 다시 쓴 주간 AI 인사이트 브리핑(2026-12-11)
+    out.append('      ' + _link(NEWSLETTER, NEWSLETTER_TOP, current == 'newsletter',
+                              extra='title="AI 뉴스레터 — 이번 주 공개 글 17편을 다시 쓴 브리핑"'))
     out.append('    </nav>')
     # ⑥ 강의요청 — 금색 단추
     out.append('    <a class="nav-apply btn btn-gold" href="/#apply">강의요청</a>')
@@ -165,6 +173,7 @@ def drawer_html(current=''):
     out.append('    <details open><summary>칼럼·저서</summary>')
     out += _sub(WORKS, current)
     out.append('    </details>')
+    out.append('    ' + _link(NEWSLETTER, NEWSLETTER_DRAWER, current == 'newsletter'))
     out.append('  </div>')
     out.append('  <div class="drawer-foot"><a class="btn btn-gold" href="/#apply">강의요청</a></div>')
     out.append('</aside>')
@@ -258,11 +267,12 @@ html{scroll-padding-top:calc(var(--sitebar-h) + 6px)}
 .topbar .logo{display:inline-flex;align-items:baseline;gap:7px;font-weight:900;color:var(--navy);font-size:19px;letter-spacing:-.04em;white-space:nowrap;flex:none}
 .topbar .logo .logo-role{font-size:13px;font-weight:800;color:var(--gray);letter-spacing:0}
 .topbar .logo .logo-name{color:var(--gold)}
-.topbar .nav-links{display:flex;flex:1;justify-content:center;align-items:center;gap:2px;min-width:0;font-size:17px;color:var(--navy);font-weight:800;letter-spacing:-.015em}
-.topbar .nav-links > a,.topbar .nav-links > details > summary{display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border-radius:999px;white-space:nowrap;cursor:pointer;line-height:1.2;min-height:42px}
+.topbar .nav-links{display:flex;flex:1;justify-content:center;align-items:center;gap:1px;min-width:0;font-size:16.5px;color:var(--navy);font-weight:800;letter-spacing:-.015em}
+.topbar .nav-links > a,.topbar .nav-links > details > summary{display:inline-flex;align-items:center;gap:6px;padding:9px 11px;border-radius:999px;white-space:nowrap;cursor:pointer;line-height:1.2;min-height:42px}
 .topbar .nav-links > details > summary{list-style:none}
 .topbar .nav-links > details > summary::-webkit-details-marker{display:none}
 .topbar .nav-links > a:hover,.topbar .nav-links > details > summary:hover,.topbar .nav-links > details[open] > summary{background:#EEF3F8;color:var(--blue)}
+.topbar .nav-links > a[aria-current="page"]{background:#EEF3F8;color:var(--blue)}
 .topbar .nav-links .caret{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .18s ease}
 .topbar .nav-links details[open] .caret{transform:translateY(1px) rotate(-135deg)}
 .topbar .ndd{position:relative}
@@ -270,7 +280,7 @@ html{scroll-padding-top:calc(var(--sitebar-h) + 6px)}
 .topbar .ndd-panel a{display:flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:12px;font-size:15.5px;font-weight:800;color:var(--navy);white-space:nowrap}
 .topbar .ndd-panel a:hover{background:var(--light);color:var(--blue)}
 .topbar .ndd-panel a[aria-current="page"]{background:#EEF3F8;color:var(--blue)}
-.topbar .nav-apply{padding:11px 18px;font-size:15.5px;white-space:nowrap;flex:none}
+.topbar .nav-apply{padding:11px 17px;font-size:15px;white-space:nowrap;flex:none}
 .topbar .nav-search{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;border-radius:999px;border:1.5px solid var(--line);color:var(--navy);background:#fff}
 .topbar .nav-search:hover{background:var(--light);border-color:var(--gold);color:var(--gold-ink)}
 .nav-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;flex:none;border:1.5px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;padding:0}
@@ -312,13 +322,13 @@ body[data-drawer="open"]{overflow:hidden}
 .tabbar a svg{width:22px;height:22px}
 .tabbar a[aria-current="page"],.tabbar a:hover{color:var(--navy)}
 .tabbar a[aria-current="page"] svg{stroke-width:2.4}
-/* 1024~1279px — 메뉴와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(강사진 추가로 1179→1279, 2026-12-07 · 폭 예산은 scripts/check-nav-budget.py) */
+/* 1024~1279px — 메뉴와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(강사진 2026-12-07, 뉴스레터 2026-12-11 · 폭 예산은 scripts/check-nav-budget.py) */
 @media(min-width:1024px) and (max-width:1279px){
   .topbar .logo .logo-role{display:none}
-  .topbar .nav-links{font-size:15.5px}
-  .topbar .nav-links > a,.topbar .nav-links > details > summary{padding:8px 10px}
-  .topbar .nav-apply{padding:10px 14px;font-size:14.5px}
-  .topbar .nav{gap:12px}
+  .topbar .nav-links{font-size:15px;gap:1px}
+  .topbar .nav-links > a,.topbar .nav-links > details > summary{padding:8px 7px}
+  .topbar .nav-apply{padding:8px 14px;font-size:14px}
+  .topbar .nav{gap:10px}
 }
 @media(max-width:1023px){
   :root{--sitebar-h:56px}

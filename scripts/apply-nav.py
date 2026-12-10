@@ -11,6 +11,7 @@
 
 두 번 돌려도 결과가 같다(멱등). 페이지 본문은 건드리지 않는다.
 """
+import glob
 import os
 import re
 import sys
@@ -33,6 +34,12 @@ PAGES = [
     ('articles/ai-question-method/index.html', 'articles'),
     ('practice/index.html', 'practice'),
 ]
+
+# AI 뉴스레터(/newsletter/) — build-blog.py 가 만드는 목록·호수·상세 페이지도 같은 메뉴를 쓴다(2026-12-11)
+if os.path.exists(os.path.join(ROOT, 'newsletter/index.html')):
+    PAGES.append(('newsletter/index.html', 'newsletter'))
+for _p in sorted(glob.glob(os.path.join(ROOT, 'newsletter/*/index.html'))):
+    PAGES.append((os.path.relpath(_p, ROOT).replace(os.sep, '/'), 'newsletter'))
 
 BEGIN, END = '<!-- NAV:BEGIN', '<!-- NAV:END -->'
 CSS_B, CSS_E = '/* ── NAV:CSS:BEGIN', '/* ── NAV:CSS:END ── */'
