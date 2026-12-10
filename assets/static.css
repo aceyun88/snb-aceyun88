@@ -392,7 +392,9 @@ body[data-drawer="open"]{overflow:hidden}
 .nl-toc h2{font-size:17px;color:var(--navy);margin:0 0 10px;letter-spacing:-.02em}
 .nl-toc ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:toc}
 .nl-toc li{counter-increment:toc}
-.nl-toc a{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)}
+.nl-toc a{display:grid;grid-template-columns:26px 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)}
+.nl-toc a::before{grid-row:1 / span 2;align-self:start}
+.nl-toc b,.nl-toc span{grid-column:2}
 .nl-toc li:first-child a{border-top:0}
 .nl-toc a::before{content:counter(toc);font-weight:900;color:var(--gold-ink);font-size:13.5px;border:1.5px solid #efdcbf;background:#fdf5e4;border-radius:999px;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center}
 .nl-toc b{display:block;font-size:16px;color:var(--navy);line-height:1.45;word-break:keep-all}
