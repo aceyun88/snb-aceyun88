@@ -260,6 +260,7 @@ def post_page(p, idx):
     body = '''    <article class="nl">
       <header class="nl-head">
         <div class="container">
+          <p class="nl-back"><a href="/newsletter/%s/">← %s 종합 뉴스레터로 돌아가기</a></p>
           <p class="crumb"><a href="/">홈</a> › <a href="/newsletter/">AI 뉴스레터</a> › <a href="/newsletter/%s/">%s 종합</a> › <span>%s</span></p>
           <p class="nl-kicker"><span class="nl-badge">AI 뉴스레터</span><span>%s</span><span>데일리 제%d호 수록</span><span>%s</span></p>
           <h1>%s</h1>
@@ -304,7 +305,7 @@ def post_page(p, idx):
 %s%s%s
       </div>
     </article>
-''' % (p['daily'], MONTHDAY(p['daily']), e(short_title(p['title'])), LONGDATE(p['date']),
+''' % (p['daily'], MONTHDAY(p['daily']), p['daily'], MONTHDAY(p['daily']), e(short_title(p['title'])), LONGDATE(p['date']),
        blog_data.ISSUE[p['daily']], e(p['cat']), p['title'], e(p['dek']),
        p['date'], p['time'], read,
        ''.join('<li>%s</li>' % e(x) for x in p['summary']),

@@ -278,6 +278,9 @@ body[data-drawer="open"]{overflow:hidden}
 .nl-dek{font-size:17.5px;color:#344054;margin:0;max-width:840px;word-break:keep-all}
 .nl-meta{display:flex;flex-wrap:wrap;gap:6px 16px;margin:16px 0 0;padding:0;list-style:none;font-size:13.5px;color:var(--gray);font-weight:700}
 .nl-meta li{position:relative}
+.nl-back{margin:0 0 8px;font-size:14px;font-weight:800}
+.nl-back a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.nl-back a:hover{color:var(--gold-ink)}
 .nl-wrap{padding:34px 0 8px}
 
 /* 요약·대표 이미지 */
