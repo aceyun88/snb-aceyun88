@@ -496,6 +496,7 @@ LEAD_CSS = """/* ── LEAD:CSS:BEGIN  무료 자료 띠(freestrip) · 이메�
 .endcap p{color:#4a5568;margin:0 0 18px;font-size:16.5px;line-height:1.75;word-break:keep-all}
 .endcap .alt{font-size:16px;margin:18px 0 0;color:var(--text)}
 .endcap .alt a{font-weight:900;color:var(--gold-ink);text-decoration:underline}
+.endcap .alt a.btn{color:#fff;text-decoration:none}
 @media(max-width:860px){
   .free3{grid-template-columns:1fr}
   .endcap{padding:26px 20px;margin:40px 0 56px}
