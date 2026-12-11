@@ -250,7 +250,7 @@ def tabbar_html(current=''):
 
 
 # 측정 훅 — GA4 측정 ID 하나만 넣으면 켜진다. 아이디를 지어 넣지 않는다(2026-12-11)
-SCRIPT = """<script>
+SCRIPT = r"""<script>
 /* 메뉴 드로어 — 2차 목록은 <details> 라 스크립트가 죽어도 펼쳐진다. 여기서는 열기·닫기·포커스만 맡는다 */
 (function(){
   var body = document.body, tgl = document.getElementById('navToggle'), dr = document.getElementById('drawer');
@@ -464,6 +464,7 @@ LEAD_CSS = """/* ── LEAD:CSS:BEGIN  무료 자료 띠(freestrip) · 이메�
 .free3 b{display:block;font-size:19.5px;margin-bottom:7px;color:var(--navy);line-height:1.38}
 .free3 span{display:block;font-size:15.5px;color:var(--gray);margin-bottom:14px;line-height:1.65}
 .free3 .go{margin-top:auto;font-weight:900;color:var(--gold-ink);font-size:16.5px;line-height:1.5}
+.free3 .go-row .go{margin-top:0}
 .free3 .go:hover{text-decoration:underline}
 .free3 .go + .go{margin-top:6px}
 .lead-form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:16px 18px;max-width:760px}
@@ -480,6 +481,14 @@ LEAD_CSS = """/* ── LEAD:CSS:BEGIN  무료 자료 띠(freestrip) · 이메�
 .lead-inline .btn{padding:13px 22px;font-size:16.5px;white-space:nowrap}
 .fine{font-size:14.5px;color:#4a5568;margin:12px 0 0;line-height:1.7}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* 버튼 기본 — 하위 페이지(assets/static.css)에는 .btn 규칙이 없어 글자만 보이던 문제를 고쳤다(2026-12-11) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:14px 22px;font:inherit;font-size:16.5px;font-weight:900;line-height:1.35;text-align:center;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+.btn-gold{background:linear-gradient(135deg,#d6a042,#b77c1e);color:#fff;box-shadow:0 8px 18px rgba(201,146,46,.25)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(201,146,46,.32);color:#fff}
+.btn-outline{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.btn-outline:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 8px 18px rgba(6,27,58,.12)}
+.btn:focus-visible,.btn-outline:focus-visible{outline:3px solid #8a6414;outline-offset:2px}
+.free3 .go-row{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:auto}
 /* 글 말미 전환 상자 — 모든 글 끝에서 같은 자리, 같은 문구 */
 .endcap{background:#fff;border:1.5px solid var(--line);border-top:4px solid var(--gold);border-radius:22px;padding:34px 36px;margin:56px auto 72px;max-width:min(1120px,92%)}
 .container .endcap{margin-left:0;margin-right:0;max-width:none}

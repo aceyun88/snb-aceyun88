@@ -644,6 +644,7 @@ body[data-drawer="open"]{overflow:hidden}
 .free3 b{display:block;font-size:19.5px;margin-bottom:7px;color:var(--navy);line-height:1.38}
 .free3 span{display:block;font-size:15.5px;color:var(--gray);margin-bottom:14px;line-height:1.65}
 .free3 .go{margin-top:auto;font-weight:900;color:var(--gold-ink);font-size:16.5px;line-height:1.5}
+.free3 .go-row .go{margin-top:0}
 .free3 .go:hover{text-decoration:underline}
 .free3 .go + .go{margin-top:6px}
 .lead-form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:16px 18px;max-width:760px}
@@ -660,6 +661,14 @@ body[data-drawer="open"]{overflow:hidden}
 .lead-inline .btn{padding:13px 22px;font-size:16.5px;white-space:nowrap}
 .fine{font-size:14.5px;color:#4a5568;margin:12px 0 0;line-height:1.7}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* 버튼 기본 — 하위 페이지(assets/static.css)에는 .btn 규칙이 없어 글자만 보이던 문제를 고쳤다(2026-12-11) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:14px 22px;font:inherit;font-size:16.5px;font-weight:900;line-height:1.35;text-align:center;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+.btn-gold{background:linear-gradient(135deg,#d6a042,#b77c1e);color:#fff;box-shadow:0 8px 18px rgba(201,146,46,.25)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(201,146,46,.32);color:#fff}
+.btn-outline{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.btn-outline:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 8px 18px rgba(6,27,58,.12)}
+.btn:focus-visible,.btn-outline:focus-visible{outline:3px solid #8a6414;outline-offset:2px}
+.free3 .go-row{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:auto}
 /* 글 말미 전환 상자 — 모든 글 끝에서 같은 자리, 같은 문구 */
 .endcap{background:#fff;border:1.5px solid var(--line);border-top:4px solid var(--gold);border-radius:22px;padding:34px 36px;margin:56px auto 72px;max-width:min(1120px,92%)}
 .container .endcap{margin-left:0;margin-right:0;max-width:none}
@@ -959,8 +968,7 @@ body[data-drawer="open"]{overflow:hidden}
           <li>
             <b>AI 프롬프트 (AI Prompt) 173장</b>
             <span>복사해 붙이면 끝 · 가입 없이 웹에서</span>
-            <a class="go" href="https://prompt.socialnbiz.com/" target="_blank" rel="noopener">웹에서 바로 보기 ↗</a>
-            <a class="go" href="#lead">한 파일로 받기 ↓</a>
+            <span class="go-row"><a class="go" href="https://prompt.socialnbiz.com/" target="_blank" rel="noopener">웹에서 바로 보기 ↗</a><a class="go" href="#lead">한 파일로 받기 ↓</a></span>
           </li>
           <li>
             <b>도구별 치트시트 (Cheat Sheet) 4장</b>
@@ -982,8 +990,8 @@ body[data-drawer="open"]{overflow:hidden}
             <label for="lead-email">받으실 이메일 (Email)</label>
             <input id="lead-email" type="email" name="email" required autocomplete="email" placeholder="name@example.com" />
           </div>
-          <div class="lf-field" style="flex:0 1 190px">
-            <label for="lead-interest">관심 분야 <span style="font-weight:700">(고르지 않아도 됩니다)</span></label>
+          <div class="lf-field" style="flex:0 1 210px">
+            <label for="lead-interest">관심 분야 <span style="font-weight:700">(선택)</span></label>
             <select id="lead-interest" name="interest">
               <option>AI 프롬프트</option><option>클로드</option><option>챗GPT</option>
               <option>제미나이</option><option>힉스필드·영상</option><option>기관 교육 의뢰</option>
@@ -993,7 +1001,7 @@ body[data-drawer="open"]{overflow:hidden}
             뉴스레터와 새 자료 안내를 이메일로 받는 데 동의합니다. 언제든 수신을 거부할 수 있습니다.</label>
           <button class="btn btn-gold" type="submit">무료 자료 받기</button>
         </form>
-        <p class="fine">자료는 다음 화면에서 바로 내려받습니다. 이메일은 자료 발송과 새 자료·뉴스레터 안내에만 씁니다. 수신 거부는 메일 하단 링크 또는 <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a>으로 언제든 하실 수 있습니다.</p>
+        <p class="fine">자료는 다음 화면에서 바로 내려받습니다. 이메일은 자료 발송과 새 자료·뉴스레터 안내에만 씁니다. 수신 거부는 메일 하단 링크 또는 <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a>으로 언제든 하실 수 있습니다. 이미 신청하셨다면 <a href="/thanks/">내려받기 페이지로 바로 가기</a>.</p>
       </div>
     </section>
 
