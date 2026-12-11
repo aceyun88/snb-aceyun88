@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""AI 뉴스레터 정적 페이지 — /newsletter/ 목록 · 날짜별 종합 호수 5개 · 상세 17편.
+"""AI 뉴스레터 정적 페이지 — /newsletter/ 목록 · 날짜별 종합 호수 5개 · 상세 21편.
 
     python3 scripts/build-blog.py
 
 읽는 곳
-    scripts/blog_data.py   글 17편의 제목·요약·본문 구역·Q&A·키워드 30개·대표 이미지
+    scripts/blog_data.py   글 21편의 제목·요약·본문(Q&A·키워드 30개·대표 이미지)
     scripts/nav-chrome.py  상단 메뉴·드로어·탭바(모든 페이지가 같은 것을 쓴다)
     ai-daily.json          날짜별 글로벌 AI 단신(하루 1통 하단에 3~5건)
 
 쓰는 곳
-    newsletter/index.html          아카이브 — 최신 호수 · 5개 호수 카드 · 17편 목록
+    newsletter/index.html          아카이브 — 최신 호수 · 5개 호수 카드 · 21편 목록
     newsletter/{YYYY-MM-DD}/        데일리 종합 뉴스레터 5개(제1호~제5호)
-    newsletter/{logNo}/             상세 인사이트 17편
+    newsletter/{logNo}/             상세 인사이트 21편(네이버 logNo 17 + 12-11 저녁 4편)
     sitemap.xml · llms.txt          NEWSLETTER 마커 사이를 다시 쓴다(멱등)
 
 원칙
@@ -58,8 +58,29 @@ def short_title(t):
     return t.strip()
 
 
+def plain_text(p):
+    """읽는 시간·글자 수 계산용 — body_html 이 있으면 태그를 걷어낸다."""
+    if p.get('body_html'):
+        return htmllib.unescape(re.sub(r'<[^>]+>', ' ', p['body_html']))
+    return ''.join(x for s in p['sections'] for x in s.get('paras', []) + s.get('bullets', []))
+
+
+def topic_minutes(p):
+    """데일리 호수의 '약 N분' — 기존 17편은 본문 문단만 세던 기준을 지킨다."""
+    if p.get('body_html'):
+        return minutes([plain_text(p)])
+    return minutes([x for s in p['sections'] for x in s.get('paras', [])])
+
+
 def thumb_url(p):
     return '%s/newsletter/assets/%s.jpg' % (BASE, p['logNo'])
+
+
+def og_url(p):
+    """SNS·검색 공유용 대표 이미지 — 1200x630 이 따로 있으면 그것을 쓴다."""
+    if p.get('og_image'):
+        return '%s/newsletter/assets/%s' % (BASE, p['og_image'])
+    return thumb_url(p)
 
 
 def post_url(p):
@@ -183,8 +204,8 @@ def ld_post(p):
                 'dateModified': p['date'],
                 'articleSection': p['cat'],
                 'keywords': ', '.join(p['keywords']),
-                'wordCount': sum(len(t) for s in p['sections'] for t in s.get('paras', []) + s.get('bullets', [])),
-                'image': {'@type': 'ImageObject', 'url': thumb_url(p), 'width': 800, 'height': 800},
+                'wordCount': len(plain_text(p)),
+                'image': {'@type': 'ImageObject', 'url': og_url(p), 'width': p.get('thumb_w', 800), 'height': p.get('thumb_h', 800)},
                 'mainEntityOfPage': {'@id': post_url(p)},
                 'author': {
                     '@type': 'Person', 'name': '윤성임', 'alternateName': 'Dr. Sung-im Yoon',
@@ -226,16 +247,20 @@ def post_page(p, idx):
     newer = posts[idx - 1] if idx > 0 else None
     older = posts[idx + 1] if idx + 1 < len(posts) else None
 
-    sections = []
-    for s in p['sections']:
-        sections.append('          <h2>%s</h2>' % e(s['h2']))
-        for t in s.get('paras', []):
-            sections.append('          <p>%s</p>' % e(t))
-        if s.get('bullets'):
-            sections.append('          <ul class="nl-list">')
-            for b in s['bullets']:
-                sections.append('            <li>%s</li>' % e(b))
-            sections.append('          </ul>')
+    if p.get('body_html'):
+        sections_html = p['body_html']
+    else:
+        sections = []
+        for s in p['sections']:
+            sections.append('          <h2>%s</h2>' % e(s['h2']))
+            for t in s.get('paras', []):
+                sections.append('          <p>%s</p>' % e(t))
+            if s.get('bullets'):
+                sections.append('          <ul class="nl-list">')
+                for b in s['bullets']:
+                    sections.append('            <li>%s</li>' % e(b))
+                sections.append('          </ul>')
+        sections_html = '\n'.join(sections)
 
     faq = []
     for f in p['faq']:
@@ -252,8 +277,17 @@ def post_page(p, idx):
 ''' % rows
 
     chips = ''.join('<li>%s</li>' % e(k) for k in p['keywords'])
-    read = minutes([x for s in p['sections'] for x in s.get('paras', []) + s.get('bullets', [])]
-                   + [f['a'] for f in p['faq']])
+    read = minutes([plain_text(p)] + [f['a'] for f in p['faq']])
+
+    # 원문(네이버 블로그)이 없는 글은 출처 목록으로 대신한다
+    if p.get('naver'):
+        src_line = '이 글은 <a href="%s" target="_blank" rel="noopener">네이버 블로그 원문</a>(%s 발행)을 뉴스레터 형식으로 다시 정리한 것입니다.' % (p['naver'], p['date'])
+    else:
+        src_line = '이 글은 소셜앤비즈 AI 뉴스레터에 실은 원고입니다.'
+    if p.get('sources'):
+        src_line += ' 출처: ' + ' · '.join(
+            '<a href="%s" target="_blank" rel="noopener">%s</a>' % (e(x['url']), e(x['label'])) for x in p['sources'])
+    src_line += ' 문의 <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a>.'
 
     nav_prev = ''
     if older or newer:
@@ -288,7 +322,7 @@ def post_page(p, idx):
             <ol>%s</ol>
           </section>
           <figure class="nl-fig">
-            <img src="/newsletter/assets/%s.jpg" width="800" height="800" alt="%s" loading="eager" />
+            <img src="/newsletter/assets/%s.jpg" width="%d" height="%d" alt="%s" loading="eager" />
             <figcaption>%s</figcaption>
           </figure>
         </div>
@@ -308,7 +342,7 @@ def post_page(p, idx):
           <ul class="nl-chips">%s</ul>
         </section>
 
-        <p class="nl-src">이 글은 <a href="%s" target="_blank" rel="noopener">네이버 블로그 원문</a>(%s 발행)을 뉴스레터 형식으로 다시 정리한 것입니다. 문의 <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a>.</p>
+        <p class="nl-src">%s</p>
 %s%s%s
       </div>
 %s
@@ -317,15 +351,15 @@ def post_page(p, idx):
        blog_data.ISSUE[p['daily']], e(p['cat']), p['title'], e(p['dek']),
        p['date'], p['time'], read,
        ''.join('<li>%s</li>' % e(x) for x in p['summary']),
-       p['logNo'], e(p['thumb_alt']), e(p['thumb_alt']),
-       '\n'.join(sections), '\n'.join(faq), term_html, chips,
-       p['naver'], p['date'], nav_prev, subscribe_banner('post'), ask_cta(), endcap('newsletter-post'))
+       p['logNo'], p.get('thumb_w', 800), p.get('thumb_h', 800), e(p['thumb_alt']), e(p['thumb_alt']),
+       sections_html, '\n'.join(faq), term_html, chips,
+       src_line, nav_prev, subscribe_banner('post'), ask_cta(), endcap('newsletter-post'))
 
     title = '%s | AI 뉴스레터 — 윤성임 박사' % p['title']
     desc = p['summary'][0]
     head_extra = '  <meta name="keywords" content="%s" />\n  <meta property="article:published_time" content="%sT%s:00+09:00" />\n  <meta property="article:section" content="%s" />\n  <meta property="article:author" content="윤성임" />\n  <script type="application/ld+json">\n%s\n  </script>\n' % (
         e(', '.join(p['keywords'])), p['date'], p['time'], e(p['cat']), ld_post(p))
-    return shell(title, desc, post_url(p), head_extra, body, 'article', thumb_url(p))
+    return shell(title, desc, post_url(p), head_extra, body, 'article', og_url(p))
 
 
 # ── 데일리 종합 뉴스레터 ────────────────────────────────────────────────────
@@ -356,6 +390,9 @@ def daily_page(d, entries):
 
     topics = []
     for i, p in enumerate(posts):
+        acts = '<a class="nl-btn" href="/newsletter/%s/">상세 글 보러 가기 →</a>' % p['logNo']
+        if p.get('naver'):
+            acts += '<a class="nl-btn nl-btn-ghost" href="%s" target="_blank" rel="noopener">네이버 블로그 원문 ↗</a>' % p['naver']
         topics.append('''        <section class="nl-topic" id="t%d">
           <div class="nl-topic-head">
             <span class="nl-topic-n">%d</span>
@@ -366,13 +403,13 @@ def daily_page(d, entries):
           </div>
           <ul class="nl-list nl-list-3">%s</ul>
           <div class="nl-why"><b>WHY IT MATTERS · 왜 중요한가</b><p>%s</p></div>
-          <p class="nl-acts"><a class="nl-btn" href="/newsletter/%s/">상세 글 보러 가기 →</a><a class="nl-btn nl-btn-ghost" href="%s" target="_blank" rel="noopener">네이버 블로그 원문 ↗</a></p>
+          <p class="nl-acts">%s</p>
         </section>''' % (
             i + 1, i + 1, e(p['cat']),
-            minutes([x for s in p['sections'] for x in s.get('paras', [])]),
+            topic_minutes(p),
             p['logNo'], e(p['title']),
             ''.join('<li>%s</li>' % e(x) for x in p['summary']),
-            e(p['why']), p['logNo'], p['naver']))
+            e(p['why']), acts))
 
     news_items, used, note = ai_picks(d['date'])
     news = []
@@ -464,7 +501,7 @@ def daily_page(d, entries):
                 'inLanguage': 'ko',
                 'datePublished': d['date'] + 'T07:00:00+09:00',
                 'dateModified': d['date'],
-                'image': thumb_url(posts[0]),
+                'image': og_url(posts[0]),
                 'author': {'@type': 'Person', 'name': '윤성임', 'alternateName': 'Dr. Sung-im Yoon', 'url': BASE + '/'},
                 'publisher': {'@type': 'Organization', 'name': '소셜앤비즈', 'url': BASE + '/'},
                 'isPartOf': {'@id': BASE + '/newsletter/#blog'},
@@ -482,7 +519,7 @@ def daily_page(d, entries):
         ],
     }
     head_extra = '  <script type="application/ld+json">\n%s\n  </script>\n' % json.dumps(ld, ensure_ascii=False, indent=1)
-    return shell(title, desc, daily_url(d['date']), head_extra, body, 'article', thumb_url(posts[0]))
+    return shell(title, desc, daily_url(d['date']), head_extra, body, 'article', og_url(posts[0]))
 
 
 # ── 목록 ──────────────────────────────────────────────────────────────────
@@ -526,9 +563,9 @@ def index_page():
     body = '''    <section class="nl-head nl-head-index">
       <div class="container">
         <p class="crumb"><a href="/">홈</a> › <span>AI 뉴스레터</span></p>
-        <p class="nl-kicker"><span class="nl-badge">AI 뉴스레터 (AI Newsletter)</span><span>2026년 12월 1주차</span><span>5개 호수 · 17편</span></p>
+        <p class="nl-kicker"><span class="nl-badge">AI 뉴스레터 (AI Newsletter)</span><span>2026년 12월 1주차</span><span>%d개 호수 · %d편</span></p>
         <h1>윤성임 박사의 AI 인사이트 뉴스레터</h1>
-        <p class="nl-dek">네이버 블로그에 공개한 이번 주 글 17편을 하루 한 통의 종합 뉴스레터로 다시 묶었습니다. 하루치 호수에서 핵심 3줄 요약과 ‘왜 중요한가’를 먼저 읽고, 상세 인사이트로 들어가십시오.</p>
+        <p class="nl-dek">이번 주에 쓴 글 %d편을 하루 한 통의 종합 뉴스레터로 다시 묶었습니다. 하루치 호수에서 핵심 3줄 요약과 ‘왜 중요한가’를 먼저 읽고, 상세 인사이트로 들어가십시오.</p>
         <ul class="nl-meta"><li>매주 평일 발행</li><li>2026년 12월 7일 ~ 12월 11일</li><li>글 윤성임 박사 (Dr. Sung-im Yoon)</li><li>소셜앤비즈 (SocialnBiz)</li></ul>
       </div>
     </section>
@@ -541,20 +578,20 @@ def index_page():
           <ul class="issue-hero-list">%s</ul>
           <p class="nl-acts"><a class="nl-btn" href="/newsletter/%s/">제%d호 전체 읽기 →</a><a class="nl-btn nl-btn-ghost" href="/newsletter/">지난 호수 전체 보기</a></p>
         </div>
-        <a class="issue-hero-thumb" href="/newsletter/%s/"><img src="/newsletter/assets/%s.jpg" width="800" height="800" alt="제%d호 대표 이미지" /></a>
+        <a class="issue-hero-thumb" href="/newsletter/%s/"><img src="/newsletter/assets/%s.jpg" width="%d" height="%d" alt="제%d호 대표 이미지" /></a>
       </section>
 
       <section class="block" aria-labelledby="issues-h">
         <h2 id="issues-h">이번 주 호수</h2>
-        <p class="lead">하루 한 통, 5개 호수입니다. 최신 호부터 놓았습니다.</p>
+        <p class="lead">하루 한 통, %d개 호수입니다. 최신 호부터 놓았습니다.</p>
         <ul class="issue-grid">
 %s
         </ul>
       </section>
 
       <section class="block" aria-labelledby="posts-h">
-        <h2 id="posts-h">이번 주 17편 — 날짜별</h2>
-        <p class="lead">글 제목을 누르면 뉴스레터 형식의 상세 인사이트로 갑니다. 원문은 각 글 하단의 네이버 블로그 링크에서 열립니다.</p>
+        <h2 id="posts-h">이번 주 %d편 — 날짜별</h2>
+        <p class="lead">글 제목을 누르면 뉴스레터 형식의 상세 인사이트로 갑니다. 원문은 각 글 하단의 네이버 블로그 링크나 출처에서 열립니다.</p>
         %s
       </section>
 
@@ -571,15 +608,16 @@ def index_page():
 %s%s
     </div>
 %s
-''' % (latest['issue'], LONGDATE(latest['date']), daily_read(latest_posts, latest),
+''' % (len(daily), len(posts), len(posts),
+       latest['issue'], LONGDATE(latest['date']), daily_read(latest_posts, latest),
        latest['date'], e(latest['headline']), hero_topics,
        latest['date'], latest['issue'],
-       latest['date'], latest_posts[0]['logNo'], latest['issue'],
-       '\n'.join(issue_cards), '\n'.join(groups),
+       latest['date'], latest_posts[0]['logNo'], latest_posts[0].get('thumb_w', 800), latest_posts[0].get('thumb_h', 800), latest['issue'],
+       len(daily), '\n'.join(issue_cards), len(posts), '\n'.join(groups),
        subscribe_banner('index'), ask_cta(), endcap('newsletter-index'))
 
     title = 'AI 뉴스레터 — 윤성임 박사의 AI 인사이트 | 소셜앤비즈'
-    desc = '네이버 블로그 공개 글을 하루 한 통의 AI 뉴스레터로 다시 묶었습니다. 2026년 12월 1주차 5개 호수·17편, 핵심 3줄 요약과 왜 중요한가, 실무 Q&A와 글로벌 AI 단신.'
+    desc = '이번 주에 쓴 글을 하루 한 통의 AI 뉴스레터로 다시 묶었습니다. 2026년 12월 1주차 %d개 호수·%d편, 핵심 3줄 요약과 왜 중요한가, 실무 Q&A와 글로벌 AI 단신.' % (len(daily), len(posts))
 
     ld = {
         '@context': 'https://schema.org',
@@ -644,7 +682,7 @@ def update_llms():
     path = os.path.join(ROOT, 'llms.txt')
     src = open(path, encoding='utf-8').read()
     posts = blog_data.POSTS
-    lines = ['## AI 뉴스레터 — 데일리 종합 5호 · 상세 17편',
+    lines = ['## AI 뉴스레터 — 데일리 종합 %d호 · 상세 %d편' % (len(blog_data.DAILY), len(posts)),
              '- [AI 뉴스레터](%s/newsletter/): 이번 주 공개 글을 하루 한 통의 종합 뉴스레터와 상세 인사이트로 다시 쓴 아카이브. 핵심 3줄 요약, 왜 중요한가, 실무 Q&A, 글로벌 AI 단신.' % BASE]
     for d in sorted(blog_data.DAILY, key=lambda x: x['date'], reverse=True):
         lines.append('  - [제%d호 · %s](%s): %s' % (d['issue'], LONGDATE(d['date']), daily_url(d['date']), d['headline']))
