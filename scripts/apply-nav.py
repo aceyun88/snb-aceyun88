@@ -4,10 +4,10 @@
     python3 scripts/apply-nav.py
 
 하는 일
-    1) index.html · books · columns · clients · institutions · articles 두 쪽의 머리 부분을
-       scripts/nav-chrome.py 의 표준 7개 메뉴로 바꾼다(<!-- NAV:BEGIN --> … <!-- NAV:END -->).
-    2) index.html 의 <style> 끝에 NAV:CSS 블록을 넣는다.
-    3) assets/static.css 끝에 같은 NAV:CSS 블록을 넣는다(두 곳 내용이 같아야 한다).
+    1) index.html · books · columns · clients · institutions · articles 두 쪽 · practice ·
+       newsletter(목록·호수·상세) · thanks 의 머리 부분을 scripts/nav-chrome.py 의
+       표준 6개 메뉴로 바꾼다(<!-- NAV:BEGIN --> … <!-- NAV:END -->).
+    2) index.html 의 <style> 끝과 assets/static.css 끝에 NAV:CSS · LEAD:CSS 블록을 넣는다.
 
 두 번 돌려도 결과가 같다(멱등). 페이지 본문은 건드리지 않는다.
 """
@@ -33,16 +33,20 @@ PAGES = [
     ('articles/index.html', 'articles'),
     ('articles/ai-question-method/index.html', 'articles'),
     ('practice/index.html', 'practice'),
+    ('thanks/index.html', 'thanks'),
 ]
 
-# AI 뉴스레터(/newsletter/) — build-blog.py 가 만드는 목록·호수·상세 페이지도 같은 메뉴를 쓴다(2026-12-11)
+# AI 뉴스레터(/newsletter/) — build-blog.py 가 만드는 목록·호수·상세 페이지도 같은 메뉴를 쓴다
 if os.path.exists(os.path.join(ROOT, 'newsletter/index.html')):
     PAGES.append(('newsletter/index.html', 'newsletter'))
 for _p in sorted(glob.glob(os.path.join(ROOT, 'newsletter/*/index.html'))):
     PAGES.append((os.path.relpath(_p, ROOT).replace(os.sep, '/'), 'newsletter'))
 
 BEGIN, END = '<!-- NAV:BEGIN', '<!-- NAV:END -->'
-CSS_B, CSS_E = '/* ── NAV:CSS:BEGIN', '/* ── NAV:CSS:END ── */'
+CSS_BLOCKS = [
+    ('/* ── NAV:CSS:BEGIN', '/* ── NAV:CSS:END ── */', nav_chrome.CSS),
+    ('/* ── LEAD:CSS:BEGIN', '/* ── LEAD:CSS:END ── */', nav_chrome.LEAD_CSS),
+]
 
 
 def put_block(src, block):
@@ -58,14 +62,14 @@ def put_block(src, block):
     return pre + block + src[m.end():]
 
 
-def put_css(src, css):
-    i, j = src.find(CSS_B), src.find(CSS_E)
+def put_css(src, block, begin, end):
+    i, j = src.find(begin), src.find(end)
     if i >= 0 and j > i:
-        return src[:i] + css + src[j + len(CSS_E):]
+        return src[:i] + block + src[j + len(end):]
     k = src.rfind('</style>')
     if k < 0:
-        return src.rstrip() + '\n\n' + css + '\n'
-    return src[:k] + css + '\n' + src[k:]
+        return src.rstrip() + '\n\n' + block + '\n'
+    return src[:k] + block + '\n' + src[k:]
 
 
 def main():
@@ -78,7 +82,8 @@ def main():
         src = open(p, encoding='utf-8').read()
         out = put_block(src, nav_chrome.header_html(cur))
         if rel == 'index.html':
-            out = put_css(out, nav_chrome.CSS)
+            for begin, end, css in CSS_BLOCKS:
+                out = put_css(out, css, begin, end)
         if out != src:
             open(p, 'w', encoding='utf-8').write(out)
             changed.append(rel)
@@ -87,7 +92,9 @@ def main():
 
     css_path = os.path.join(ROOT, 'assets/static.css')
     css = open(css_path, encoding='utf-8').read()
-    new_css = put_css(css, nav_chrome.CSS)
+    new_css = css
+    for begin, end, block in CSS_BLOCKS:
+        new_css = put_css(new_css, block, begin, end)
     if new_css != css:
         open(css_path, 'w', encoding='utf-8').write(new_css)
         changed.append('assets/static.css')

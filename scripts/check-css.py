@@ -13,11 +13,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = [
     'index.html', 'books/index.html', 'columns/index.html', 'clients/index.html',
     'institutions/index.html', 'articles/index.html', 'articles/ai-question-method/index.html',
+    'thanks/index.html', 'practice/index.html',
     '404.html', 'privacy.html', 'terms.html', 'email-policy.html',
 ]
 CSS_FILES = ['assets/static.css']
 BEGIN = '/* ── NAV:CSS:BEGIN'
 END = '/* ── NAV:CSS:END ── */'
+LEAD_BEGIN = '/* ── LEAD:CSS:BEGIN'
+LEAD_END = '/* ── LEAD:CSS:END ── */'
 
 
 def style_blocks(html):
@@ -109,16 +112,17 @@ def main():
         if missing:
             problems.append('%s: 정의 없는 CSS 변수 %s' % (rel, ', '.join(missing)))
 
-    # 두 곳의 NAV:CSS 가 같은가(한 곳만 고치면 화면이 어긋난다)
+    # 두 곳의 NAV:CSS · LEAD:CSS 가 같은가(한 곳만 고치면 화면이 어긋난다)
     idx = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
     st = open(os.path.join(ROOT, 'assets/static.css'), encoding='utf-8').read()
-    a = idx[idx.find(BEGIN):idx.find(END)]
-    b = st[st.find(BEGIN):st.find(END)]
     norm = lambda s: re.sub(r'\s+', ' ', s).strip()
-    if not a or not b:
-        problems.append('NAV:CSS 블록이 index.html 또는 assets/static.css 에 없음')
-    elif norm(a) != norm(b):
-        problems.append('NAV:CSS 가 index.html 과 assets/static.css 에서 다름 — scripts/apply-nav.py 를 다시 돌린다')
+    for label, b0, e0 in (('NAV:CSS', BEGIN, END), ('LEAD:CSS', LEAD_BEGIN, LEAD_END)):
+        a = idx[idx.find(b0):idx.find(e0)]
+        b = st[st.find(b0):st.find(e0)]
+        if not a or not b:
+            problems.append('%s 블록이 index.html 또는 assets/static.css 에 없음' % label)
+        elif norm(a) != norm(b):
+            problems.append('%s 가 index.html 과 assets/static.css 에서 다름 — scripts/apply-nav.py 를 다시 돌린다' % label)
 
     # 브레이크포인트 목록(참고 출력) — @media 안의 폭만 센다
     bps = sorted({int(x) for x in re.findall(r'@media[^{]*?(?:max|min)-width\s*:\s*(\d+)px', idx + st)})

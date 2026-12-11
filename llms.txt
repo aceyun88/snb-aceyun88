@@ -11,7 +11,7 @@
 - [아티클](https://socialnbiz.com/articles/): AI 질문법·메타인지, AI 리터러시, 시니어 AI 인문학을 강의 현장 경험으로 정리한 원문 글.
   - [AI 질문법 — 같은 AI인데 결과가 다른 이유, 메타인지 4칸과 질문 3문장](https://socialnbiz.com/articles/ai-question-method/)
 - [PK-PDCA 브릿지](https://bridge.socialnbiz.com/): AI 문제 해결 워크북·가이드·프롬프트 모음집 플랫폼.
-- [업무 지시서](https://prompt.socialnbiz.com/): 복사해서 쓰는 업무별 프롬프트 173장.
+- [AI 프롬프트 173장](https://prompt.socialnbiz.com/): 복사해서 쓰는 업무별 프롬프트 173장. 웹에서 바로 쓰고, 한 파일(PDF·TXT)로는 [무료 자료 받기](https://socialnbiz.com/#free)에서 이메일 한 칸으로 받습니다.
 - [강의 신청](https://socialnbiz.com/#apply): 출강 요청 양식, 전화 010-2777-5004, 이메일 aceyun88@gmail.com.
 
 ## 정적 페이지 (검색 봇용)
@@ -20,6 +20,7 @@
 - https://socialnbiz.com/columns/ — 칼럼·기사 전체 목록
 - https://socialnbiz.com/clients/ — 분야별 출강 기관 목록
 - https://socialnbiz.com/articles/ — 아티클 허브
+- https://socialnbiz.com/thanks/ — 무료 자료 신청 뒤 바로 내려받는 페이지(검색 노출 없음). AI 프롬프트 173장 PDF·TXT, 도구별 치트시트 4장 PDF
 
 <!-- NEWSLETTER:BEGIN -->
 ## AI 뉴스레터 — 데일리 종합 5호 · 상세 17편

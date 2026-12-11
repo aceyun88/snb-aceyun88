@@ -141,13 +141,20 @@ def footer():
 
 
 def subscribe_banner(where):
-    """구독 안내 — 아직 구독 DB 가 없으므로 폼을 만들지 않고 있는 길만 안내한다."""
-    return '''      <section class="nl-sub" aria-labelledby="sub-h">
-        <h2 id="sub-h">AI 뉴스레터 구독</h2>
-        <p>새 호는 <a href="https://blog.naver.com/aceyun88" target="_blank" rel="noopener">네이버 블로그</a>에 먼저 올라오고, 이곳에 다시 정리됩니다. 블로그에서 이웃 추가와 알림을 켜 두시면 새 호를 놓치지 않습니다. 이메일 구독은 준비 중이며, 열리면 이 자리에서 안내드립니다.</p>
-        <p class="nl-sub-links"><a class="nl-btn" href="https://blog.naver.com/aceyun88" target="_blank" rel="noopener">네이버 블로그에서 새 글 받기 ↗</a><a class="nl-btn nl-btn-ghost" href="/newsletter/">지난 호수 보기</a></p>
+    """구독 안내 — 무료 자료/뉴스레터 폼(snb-lead) 하나로 받는다. 2026-12-11 퍼널 개편."""
+    return '''      <section class="nl-sub" id="subscribe" aria-labelledby="sub-h" data-form-location="newsletter-%s">
+        <h2 id="sub-h">AI 뉴스레터 (Newsletter) 구독</h2>
+        <p>매주 금요일 아침, 그 주의 AI 소식을 한 통으로 정리해 보내 드립니다. 새 프롬프트와 치트시트도 함께 갑니다. 광고 없이, 언제든 한 번에 그만두실 수 있습니다.</p>
+        <p class="nl-sub-links">지난 호는 웹에서 계속 무료로 읽으실 수 있습니다.</p>
+        %s
       </section>
-'''
+''' % (where, nav.lead_form('newsletter-' + where, '구독하기'))
+
+
+def endcap(where):
+    # 그 페이지 위에 이미 구독 폼(#subscribe)이 있으므로 같은 이름의 폼을 두 번 두지 않는다
+    return nav.endcap(where, '이 글에서 쓴 프롬프트를 한 파일로 받으십시오',
+                      'AI 프롬프트 173장 모음과 도구별 치트시트 4장을 이메일 한 칸으로 보내 드립니다. ', form=False)
 
 
 def ask_cta(title='출강·자문 문의', note='AI 리터러시·AI 인문학·AI 리더십 교육과 조직 자문을 받으실 수 있습니다. 1분 요청서로 남겨 주시면 일정과 범위를 함께 정리해 답드립니다.'):
@@ -304,6 +311,7 @@ def post_page(p, idx):
         <p class="nl-src">이 글은 <a href="%s" target="_blank" rel="noopener">네이버 블로그 원문</a>(%s 발행)을 뉴스레터 형식으로 다시 정리한 것입니다. 문의 <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a>.</p>
 %s%s%s
       </div>
+%s
     </article>
 ''' % (p['daily'], MONTHDAY(p['daily']), p['daily'], MONTHDAY(p['daily']), e(short_title(p['title'])), LONGDATE(p['date']),
        blog_data.ISSUE[p['daily']], e(p['cat']), p['title'], e(p['dek']),
@@ -311,7 +319,7 @@ def post_page(p, idx):
        ''.join('<li>%s</li>' % e(x) for x in p['summary']),
        p['logNo'], e(p['thumb_alt']), e(p['thumb_alt']),
        '\n'.join(sections), '\n'.join(faq), term_html, chips,
-       p['naver'], p['date'], nav_prev, subscribe_banner('post'), ask_cta())
+       p['naver'], p['date'], nav_prev, subscribe_banner('post'), ask_cta(), endcap('newsletter-post'))
 
     title = '%s | AI 뉴스레터 — 윤성임 박사' % p['title']
     desc = p['summary'][0]
@@ -433,11 +441,12 @@ def daily_page(d, entries):
         <p class="nl-issues"><a class="nl-btn nl-btn-ghost" href="/newsletter/">← AI 뉴스레터 전체 호수 보기</a></p>
 %s%s%s
       </div>
+%s
     </article>
 ''' % (issue, LONGDATE(d['date']), issue, LONGDATE(d['date']), read, len(posts),
        e(d['headline']), e(d['dek']), LONGDATE(d['date']), len(posts),
        toc, '\n\n'.join(topics), tips, news_date, len(news_items), news_note,
-       '\n'.join(news), nav_block, subscribe_banner('daily'), ask_cta())
+       '\n'.join(news), nav_block, subscribe_banner('daily'), ask_cta(), endcap('newsletter-daily'))
 
     title = '제%d호 %s — %s | AI 뉴스레터' % (issue, d['headline'], MONTHDAY(d['date']))
     desc = '%s %s 수록 %d편의 핵심 3줄 요약과 왜 중요한가, 글로벌 AI 단신을 한 통에 정리했습니다.' % (
@@ -561,12 +570,13 @@ def index_page():
 
 %s%s
     </div>
+%s
 ''' % (latest['issue'], LONGDATE(latest['date']), daily_read(latest_posts, latest),
        latest['date'], e(latest['headline']), hero_topics,
        latest['date'], latest['issue'],
        latest['date'], latest_posts[0]['logNo'], latest['issue'],
        '\n'.join(issue_cards), '\n'.join(groups),
-       subscribe_banner('index'), ask_cta())
+       subscribe_banner('index'), ask_cta(), endcap('newsletter-index'))
 
     title = 'AI 뉴스레터 — 윤성임 박사의 AI 인사이트 | 소셜앤비즈'
     desc = '네이버 블로그 공개 글을 하루 한 통의 AI 뉴스레터로 다시 묶었습니다. 2026년 12월 1주차 5개 호수·17편, 핵심 3줄 요약과 왜 중요한가, 실무 Q&A와 글로벌 AI 단신.'

@@ -169,16 +169,16 @@ img{max-width:100%}
 }
 @media print{.sitefoot,.req .btns{display:none}}
 
-/* ── NAV:CSS:BEGIN  상단 메뉴(표준 7개) · 모바일 드로어 · 하단 탭바
+/* ── NAV:CSS:BEGIN  상단 메뉴(표준 6개) · 모바일 드로어 · 하단 탭바
    scripts/nav-chrome.py 가 만든다. 이 블록은 직접 고치지 말고 그 파일을 고친 뒤
-   scripts/apply-nav.py 를 돌린다(2026-11-30 메뉴·모바일 UX 개편 1단계). ── */
+   scripts/apply-nav.py 를 돌린다(2026-12-11 퍼널 개편 — 표준 6개 메뉴). ── */
 :root{--sitebar-h:64px;--tabbar-h:56px}
 html{scroll-padding-top:calc(var(--sitebar-h) + 6px)}
 .skip{position:absolute;left:-9999px;top:0;z-index:120;background:#fff;color:var(--navy);padding:12px 18px;border-radius:0 0 12px 0;font-weight:900}
 .skip:focus{left:0}
 .topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);zoom:var(--fzinv,1)}
 .topbar > .container{width:min(1260px,94%)}
-.topbar .nav{height:var(--sitebar-h);display:flex;align-items:center;gap:14px}
+.topbar .nav{height:var(--sitebar-h);display:flex;align-items:center;gap:12px}
 .topbar .logo{display:inline-flex;align-items:baseline;gap:7px;font-weight:900;color:var(--navy);font-size:19px;letter-spacing:-.04em;white-space:nowrap;flex:none}
 .topbar .logo .logo-role{font-size:13px;font-weight:800;color:var(--gray);letter-spacing:0}
 .topbar .logo .logo-name{color:var(--gold)}
@@ -195,6 +195,8 @@ html{scroll-padding-top:calc(var(--sitebar-h) + 6px)}
 .topbar .ndd-panel a{display:flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:12px;font-size:15.5px;font-weight:800;color:var(--navy);white-space:nowrap}
 .topbar .ndd-panel a:hover{background:var(--light);color:var(--blue)}
 .topbar .ndd-panel a[aria-current="page"]{background:#EEF3F8;color:var(--blue)}
+.topbar .nav-cta{padding:10px 15px;font-size:15px;white-space:nowrap;flex:none;border:1.6px solid var(--line);border-radius:999px;color:var(--navy);font-weight:800}
+.topbar .nav-cta:hover,.topbar .nav-cta[aria-current="page"]{border-color:var(--gold);color:var(--gold-ink);background:#fffaf1}
 .topbar .nav-apply{padding:11px 17px;font-size:15px;white-space:nowrap;flex:none}
 .topbar .nav-search{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;border-radius:999px;border:1.5px solid var(--line);color:var(--navy);background:#fff}
 .topbar .nav-search:hover{background:var(--light);border-color:var(--gold);color:var(--gold-ink)}
@@ -228,22 +230,22 @@ body[data-drawer="open"]{overflow:hidden}
 .drawer-sub a:hover{background:var(--light);color:var(--blue)}
 .drawer-sub a[aria-current="page"]{color:var(--blue);font-weight:900}
 .drawer-search{margin:2px 0 8px;background:var(--light);border:1px solid var(--line);color:var(--navy)!important}
-.drawer-cta{background:linear-gradient(135deg,#fdf5e4,#fbe9c6);border:1.5px solid #e0b976;color:var(--gold-ink)!important}
 .drawer-foot{padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
-.drawer-foot .btn{width:100%;justify-content:center}
+.drawer-foot .btn{width:100%;justify-content:center;font-size:15.5px}
 /* 하단 탭바 */
 .tabbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(255,255,255,.98);border-top:1px solid var(--line);height:calc(var(--tabbar-h) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);zoom:var(--fzinv,1)}
 .tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;color:var(--gray);font-size:12px;font-weight:800;letter-spacing:-.02em}
 .tabbar a svg{width:22px;height:22px}
 .tabbar a[aria-current="page"],.tabbar a:hover{color:var(--navy)}
 .tabbar a[aria-current="page"] svg{stroke-width:2.4}
-/* 1024~1279px — 메뉴와 로고·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(강사진 2026-12-07, 뉴스레터 2026-12-11 · 폭 예산은 scripts/check-nav-budget.py) */
+/* 1024~1279px — 메뉴·단추·검색이 한 줄에 넉넉히 들어가게 한 단계 줄인다(폭 예산은 scripts/check-nav-budget.py) */
 @media(min-width:1024px) and (max-width:1279px){
   .topbar .logo .logo-role{display:none}
   .topbar .nav-links{font-size:15px;gap:1px}
   .topbar .nav-links > a,.topbar .nav-links > details > summary{padding:8px 7px}
-  .topbar .nav-apply{padding:8px 14px;font-size:14px}
-  .topbar .nav{gap:10px}
+  .topbar .nav-apply{padding:8px 13px;font-size:14px}
+  .topbar .nav-cta{padding:8px 12px;font-size:14px}
+  .topbar .nav{gap:9px}
 }
 @media(max-width:1023px){
   :root{--sitebar-h:56px}
@@ -251,7 +253,7 @@ body[data-drawer="open"]{overflow:hidden}
   .topbar .logo{font-size:17px}
   .topbar .logo .logo-role{display:none}
   .topbar .nav-links{display:none}
-  .topbar .nav-apply{display:none}
+  .topbar .nav-apply,.topbar .nav-cta{display:none}
   .nav-toggle{display:inline-flex}
   .tabbar{display:flex}
   body{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom))}
@@ -471,3 +473,70 @@ body[data-drawer="open"]{overflow:hidden}
   .nl-kicker{font-size:12.5px}
   .nl-chips li{font-size:12px;padding:4px 9px}
 }
+
+/* ── LEAD:CSS:BEGIN  무료 자료 띠(freestrip) · 이메일 폼(lead-form) · 글 말미 전환 상자(endcap)
+   scripts/nav-chrome.py 가 만든다. 이 블록은 직접 고치지 말고 그 파일을 고친 뒤
+   scripts/apply-nav.py 를 돌린다(2026-12-11 퍼널 개편 P0). ── */
+.kick{display:inline-block;margin:0 0 14px;padding:6px 14px;border-radius:999px;font-size:13.5px;font-weight:800;letter-spacing:.04em;color:var(--gold-ink);background:rgba(201,146,46,.12)}
+.freestrip{padding:46px 0 34px;background:linear-gradient(180deg,#fff,#f6f8fb);border-bottom:1px solid var(--line)}
+.freestrip h2{font-size:clamp(23px,3vw,31px);letter-spacing:-.03em;margin:0 0 6px;color:var(--navy);line-height:1.32;word-break:keep-all}
+.freestrip .sub{margin:0 0 24px;color:#4a5568;font-size:16.5px;line-height:1.75;word-break:keep-all}
+.free3{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 20px;padding:0}
+.free3 li{display:flex;flex-direction:column;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:22px 20px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.free3 li:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(6,27,58,.09);border-color:rgba(201,146,46,.5)}
+.free3 b{display:block;font-size:19.5px;margin-bottom:7px;color:var(--navy);line-height:1.38}
+.free3 span{display:block;font-size:15.5px;color:var(--gray);margin-bottom:14px;line-height:1.65}
+.free3 .go{margin-top:auto;font-weight:900;color:var(--gold-ink);font-size:16.5px;line-height:1.5}
+.free3 .go:hover{text-decoration:underline}
+.free3 .go + .go{margin-top:6px}
+.lead-form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:16px 18px;max-width:760px}
+.lead-form .lf-field{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:5px}
+.lead-form label{font-size:14.5px;font-weight:800;color:#40506b}
+.lead-form input[type=email],.lead-form input[type=text],.lead-form select{font:inherit;font-size:16.5px;padding:12px 14px;border:1.5px solid #cfd6e2;border-radius:12px;background:#fff;color:inherit;width:100%}
+.lead-form input:focus,.lead-form select:focus{outline:3px solid rgba(201,146,46,.28);border-color:var(--gold);outline-offset:1px}
+.lead-form .agree{flex:1 1 100%;display:flex;gap:8px;align-items:flex-start;font-size:14.5px;color:#40506b;font-weight:600;line-height:1.6}
+.lead-form .agree input{margin-top:3px;flex:none;width:18px;height:18px}
+.lead-form .btn{flex:none}
+.lead-inline{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:8px 8px 8px 18px;max-width:620px}
+.lead-inline label{flex:1 1 200px;min-width:150px;display:flex;align-items:center;gap:8px;font-size:15px;color:#40506b;font-weight:700}
+.lead-inline input[type=email]{border:0;outline:0;font:inherit;font-size:16.5px;padding:10px 0;flex:1;min-width:120px;background:transparent;color:var(--text)}
+.lead-inline .btn{padding:13px 22px;font-size:16.5px;white-space:nowrap}
+.fine{font-size:14.5px;color:#4a5568;margin:12px 0 0;line-height:1.7}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* 글 말미 전환 상자 — 모든 글 끝에서 같은 자리, 같은 문구 */
+.endcap{background:#fff;border:1.5px solid var(--line);border-top:4px solid var(--gold);border-radius:22px;padding:34px 36px;margin:56px auto 72px;max-width:min(1120px,92%)}
+.container .endcap{margin-left:0;margin-right:0;max-width:none}
+.endcap h2{font-size:clamp(23px,2.7vw,29px);margin:0 0 10px;letter-spacing:-.03em;color:var(--navy);line-height:1.38;word-break:keep-all}
+.endcap p{color:#4a5568;margin:0 0 18px;font-size:16.5px;line-height:1.75;word-break:keep-all}
+.endcap .alt{font-size:16px;margin:18px 0 0;color:var(--text)}
+.endcap .alt a{font-weight:900;color:var(--gold-ink);text-decoration:underline}
+@media(max-width:860px){
+  .free3{grid-template-columns:1fr}
+  .endcap{padding:26px 20px;margin:40px 0 56px}
+  .lead-form{padding:14px 14px;border-radius:18px}
+  .lead-form .btn{width:100%;justify-content:center}
+  .lead-inline{border-radius:18px;padding:14px}
+  .lead-inline .btn{width:100%;justify-content:center}
+}
+/* 자료 신청 감사 페이지(/thanks/) */
+.thanks-hero{padding:44px 0 8px}
+.thanks-hero h1{font-size:clamp(26px,3.6vw,38px);letter-spacing:-.03em;margin:0 0 10px;color:var(--navy);line-height:1.3;word-break:keep-all}
+.thanks-hero p{margin:0 0 6px;color:#4a5568;font-size:17px;line-height:1.8;word-break:keep-all}
+.dl-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;padding:0;margin:8px 0 0}
+.dl-list a{display:flex;flex-direction:column;gap:4px;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:18px 18px;color:var(--navy);transition:transform .15s,border-color .15s,box-shadow .15s}
+.dl-list a:hover{transform:translateY(-2px);border-color:rgba(201,146,46,.55);box-shadow:0 10px 24px rgba(6,27,58,.09)}
+.dl-list b{font-size:17.5px;font-weight:900;line-height:1.45}
+.dl-list small{font-size:15px;color:#4a5568;line-height:1.6}
+.dl-list .dl-go{margin-top:8px;font-weight:900;color:var(--gold-ink);font-size:16px}
+.tool-table{width:100%;border-collapse:collapse;font-size:16px;margin:6px 0 0}
+.tool-table th,.tool-table td{border:1px solid #d8dee8;padding:11px 13px;text-align:left;vertical-align:top;line-height:1.7}
+.tool-table th{background:var(--light);color:var(--navy);font-weight:900}
+.tool-table td b{color:var(--navy)}
+.thanks-steps{font-size:16.5px;line-height:1.85;padding-left:22px;margin:6px 0 0;color:#243047;word-break:keep-all}
+.thanks-steps li{margin:0 0 10px}
+.thanks-steps a{color:var(--blue);font-weight:900;text-decoration:underline}
+.codebox{background:#fff;border:1.5px solid #d8dee8;border-radius:14px;padding:16px 18px;margin:14px 0 0}
+.codebox b{display:block;font-size:15px;color:var(--navy);margin-bottom:8px}
+.codebox code{display:block;white-space:pre-wrap;font-size:15px;line-height:1.75;color:#243047;font-family:inherit}
+@media(max-width:640px){.tool-table{font-size:15px}.tool-table th,.tool-table td{padding:9px 10px}.thanks-steps{font-size:16px}}
+/* ── LEAD:CSS:END ── */

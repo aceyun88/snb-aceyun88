@@ -47,7 +47,7 @@ def nav_of(path):
     return nav_chrome.header_html(key if key in nav_chrome.CURRENT_KEYS else '')
 
 
-def head(title, desc, path, ld, keywords=''):
+def head(title, desc, path, ld, keywords='', noindex=False):
     url = BASE + path
     og_type = 'article' if '/articles/' in path else 'website'
     return f'''<!DOCTYPE html>
@@ -57,6 +57,7 @@ def head(title, desc, path, ld, keywords=''):
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}" />
+  {"<meta name='robots' content='noindex, follow' />" if noindex else ""}
   {"<meta name='keywords' content='" + esc(keywords) + "' />" if keywords else ""}
   <link rel="canonical" href="{url}" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -234,7 +235,8 @@ def build_books():
             '『생성형 AI 활용 바이블』, 『MS365 코파일럿 사용설명서』 등 제목·출판사·출간일을 한눈에 봅니다.')
     html = head(title, desc, '/books/', ld,
                 keywords='윤성임 저서, AI 에이전트 책, 생성형 AI 활용 바이블, MS365 코파일럿, 소상공인 마케팅 책, 시니어 AI 인문학')
-    html += body + FOOT
+    html += body + nav_chrome.endcap('page-books', '이 책들에서 쓴 프롬프트를 한 파일로 받으십시오',
+                                    '강의에서 쓰는 AI 프롬프트 173장과 도구별 치트시트 4장을 이메일 한 칸으로 보내 드립니다. ') + FOOT
     return write('/books/', html)
 
 
@@ -364,7 +366,8 @@ def build_columns():
             '네이버 블로그·티스토리에 공개한 강의 후기를 최신순으로 모았습니다. AI 리터러시, AI 인문학, 소상공인·농업 마케팅 글 목록.')
     html = head(title, desc, '/columns/', ld,
                 keywords='윤성임 칼럼, AI 리터러시 칼럼, AI 인문학, 소상공인 마케팅 칼럼, 파이낸스투데이, 소상공인뉴스, 강의 후기')
-    html += body + FOOT
+    html += body + nav_chrome.endcap('page-columns', '이 글에서 쓴 프롬프트를 한 파일로 받으십시오',
+                                    '칼럼에 나온 프롬프트를 모은 AI 프롬프트 173장과 도구별 치트시트 4장을 이메일 한 칸으로 보내 드립니다. ') + FOOT
     return write('/columns/', html)
 
 
@@ -484,7 +487,8 @@ def build_clients():
             '농업기술센터·농협, 협회·재단, 언론사까지 윤성임이 강의한 기관 목록을 분야별로 정리했습니다.')
     html = head(title, desc, '/clients/', ld,
                 keywords='AI 강사 출강, 공공기관 AI 교육, 대학 AI 특강, 농업인 AI 교육, 기업 AX 교육')
-    html += body + FOOT
+    html += body + nav_chrome.endcap('page-clients', '기관 교육에 쓰는 프롬프트를 먼저 받아 보십시오',
+                                    '강의 현장에서 쓰는 AI 프롬프트 173장과 도구별 치트시트 4장을 이메일 한 칸으로 보내 드립니다. ') + FOOT
     return write('/clients/', html)
 
 
@@ -597,7 +601,7 @@ def build_institutions():
           <p class="r-note">요청서와 메일은 새 창에서 열립니다. 보내주신 내용은 강의 검토와 회신 목적으로만 씁니다. <a href="/privacy">개인정보처리방침</a></p>
         </div>
 
-        <div class="b2g">
+        <div class="b2g" id="b2g">
           <h2>공공기관 수의계약·B2G 협업 안내</h2>
           <p>지자체·공공기관 담당자분이 계약까지 한 번에 진행하실 수 있도록 서류와 절차를 맞춰 드립니다.</p>
           <ul>
@@ -618,11 +622,95 @@ def build_institutions():
             '기업·임직원 AX(AI 리더십·업무 자동화) 세 트랙으로 맞춤 교육을 설계합니다. 1분 의뢰 — 출강 요청서·전화·메일.')
     html = head(title, desc, '/institutions/', ld,
                 keywords='기관 AI 교육 의뢰, 공공기관 AI 강사, 소상공인 AI 교육, 기업 AX 교육, AI 리터러시 강의, 수의계약 AI 교육')
-    html += body + FOOT
+    html += body + nav_chrome.endcap('page-institutions', '기관 교육에 쓰는 프롬프트를 먼저 받아 보십시오',
+                                    '강의 현장에서 쓰는 AI 프롬프트 173장과 도구별 치트시트 4장을 이메일 한 칸으로 보내 드립니다. ') + FOOT
     return write('/institutions/', html)
 
 
+# ──────────────────────── 무료 자료 신청 감사·내려받기 ────────────────────────
+def build_thanks():
+    ld = {'@context': 'https://schema.org', '@type': 'WebPage', '@id': BASE + '/thanks/#page',
+          'url': BASE + '/thanks/', 'name': '무료 자료 내려받기', 'inLanguage': 'ko',
+          'isPartOf': {'@id': BASE + '/#site'}, 'publisher': {'@id': BASE + '/#org'}}
+    body = '''    <div class="thanks-hero">
+      <div class="container">
+        <p class="kick">신청 완료 — 고맙습니다</p>
+        <h1>바로 내려받으십시오</h1>
+        <p>아래에서 오늘 받으실 자료를 내려받고, 3분 안에 프롬프트 하나를 써 보십시오. 메일을 기다리실 필요 없습니다.</p>
+      </div>
+    </div>
+
+    <section class="block">
+      <div class="container">
+        <h2>오늘 받으실 자료</h2>
+        <ul class="dl-list">
+          <li><a href="/library/files/ai-prompts-173.pdf" download>
+            <b>AI 프롬프트 (AI Prompt) 173장 — PDF</b>
+            <small>표지·3분 사용법·도구 4종 요약·분야별 목차까지 100여 쪽</small>
+            <span class="dl-go">PDF 내려받기 ↓</span></a></li>
+          <li><a href="/library/files/ai-prompts-173.txt" download>
+            <b>AI 프롬프트 173장 — 복사용 TXT</b>
+            <small>통째로 복사해 붙여 넣으실 때 · 휴대폰 메모장에도 열립니다</small>
+            <span class="dl-go">TXT 내려받기 ↓</span></a></li>
+          <li><a href="/library/files/cheatsheet-4tools.pdf" download>
+            <b>도구별 치트시트 (Cheat Sheet) 4장 — PDF</b>
+            <small>클로드 · 챗GPT · 제미나이·노트북LM · 힉스필드 — 각 1장, 복사용 프롬프트 3개씩</small>
+            <span class="dl-go">치트시트 내려받기 ↓</span></a></li>
+        </ul>
+        <p class="fine">파일이 열리지 않으면 브라우저를 한 번 새로 고치거나, <a href="https://prompt.socialnbiz.com/" target="_blank" rel="noopener">프롬프트 팩 웹사이트</a>에서 173장을 바로 복사해 쓰실 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="block tint">
+      <div class="container">
+        <h2>3분 사용법 — 첫 결과까지</h2>
+        <ol class="thanks-steps">
+          <li><b>하나를 고르십시오.</b> 가장 자주 하는 일을 고릅니다. 회의가 많으면 「회의록 정리」, 글을 자주 쓰면 「주간보고 작성」.</li>
+          <li><b>빈칸만 바꾸십시오.</b> [ ] 안에 회사명·대상·기간·금액 같은 사실만 넣습니다. 나머지 문장은 지우지 않습니다.</li>
+          <li><b>통째로 붙여 넣으십시오.</b> 결과가 아쉬우면 "③번을 더 짧게"처럼 한 가지만 다시 시킵니다.</li>
+        </ol>
+        <div class="codebox"><b>예 — 회의록 정리</b><code>당신은 10년 차 전략기획팀 수석입니다. 아래 회의 내용을 정리해주세요.
+[출력 형식] 1) 결정된 것 2) 해야 할 일(담당·기한) 3) 남은 쟁점 4) 놓친 리스크 1가지
+[규칙] 회의에 없는 사실·수치는 만들지 말 것
+[회의 내용] (여기에 붙여넣기)</code></div>
+        <p class="fine">AI가 만든 숫자·인용·날짜는 원문과 한 번 대조하십시오. 이 자료의 프롬프트에는 "없으면 쓰지 마세요" 문장이 들어 있습니다. 그 문장은 지우지 마십시오.</p>
+      </div>
+    </section>
+
+    <section class="block" id="tools">
+      <div class="container">
+        <h2>AI 도구 4종 30초 요약</h2>
+        <p class="lead">같은 프롬프트도 도구에 따라 결과가 다릅니다. 오늘 할 일에 맞는 도구를 고르십시오. (2026-12-11 확인 · 기능과 요금은 바뀔 수 있습니다)</p>
+        <table class="tool-table">
+          <tr><th>도구</th><th>무엇에 강한가</th><th>처음 할 일</th></tr>
+          <tr><td><b>클로드</b><br />Claude</td><td>긴 문서 읽기·문체 교정·회의록 정리. 계약서·보고서처럼 글이 긴 자료</td><td>claude.ai 로그인 → 새 대화에 파일 첨부</td></tr>
+          <tr><td><b>챗GPT</b><br />ChatGPT</td><td>메일·공문·기획안 초안. 처음부터 끝까지 한 번에 쓰는 일</td><td>chatgpt.com 로그인 → 역할과 형식을 먼저 지정</td></tr>
+          <tr><td><b>제미나이·노트북LM</b><br />Gemini · NotebookLM</td><td>내 PDF 묶음에서 근거 찾기, 회의 녹음 정리</td><td>notebooklm.google.com 에 자료를 올리고 "자료에만 근거해"</td></tr>
+          <tr><td><b>힉스필드</b><br />Higgsfield</td><td>이미지 한 장에서 5초 클립. 카메라 움직임 지시</td><td>higgsfield.ai 가입 → 스틸 먼저, 그다음 클립</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="block tint">
+      <div class="container">
+        <h2>다음에 하실 일 셋</h2>
+        <ol class="thanks-steps">
+          <li><a href="/newsletter/">이번 주 AI 뉴스레터 읽기</a> — 이번 주 공개 글을 하루 한 통으로 다시 쓴 3줄 요약·실무 Q&amp;A.</li>
+          <li><a href="https://prompt.socialnbiz.com/" target="_blank" rel="noopener">프롬프트 173장을 웹에서 찾아 쓰기</a> — 분야별 검색과 복사 단추.</li>
+          <li><a href="/institutions/">기관 교육이 필요하시면 1분 출강 요청서</a> — 공공·기업·대학·소상공인 3트랙.</li>
+        </ol>
+        <p class="fine">받으신 이메일은 자료 발송과 새 자료·뉴스레터 안내에만 씁니다. 수신 거부는 앞으로 받으실 메일 하단에서, 또는 <a href="mailto:aceyun88@gmail.com">aceyun88@gmail.com</a>으로 언제든 하실 수 있습니다. 자세한 내용은 <a href="/privacy">개인정보처리방침</a>에 있습니다.</p>
+      </div>
+    </section>
+'''
+    title = '자료를 받으셨습니다 — 바로 내려받기 | 소셜앤비즈'
+    desc = '신청하신 무료 자료를 바로 내려받는 페이지입니다. AI 프롬프트 173장 PDF·TXT와 도구별 치트시트 4장, 3분 사용법.'
+    html = head(title, desc, '/thanks/', ld, noindex=True)
+    html += body + FOOT
+    return write('/thanks/', html)
+
+
 if __name__ == '__main__':
-    for fn in (build_books, build_columns, build_clients, build_institutions):
+    for fn in (build_books, build_columns, build_clients, build_institutions, build_thanks):
         path, size = fn()
         print(f'{path:32s} {size/1024:7.1f} KB')

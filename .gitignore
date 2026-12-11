@@ -3,3 +3,7 @@
 
 # 스크립트를 돌리면 생기는 파이썬 캐시
 __pycache__/
+
+# 무료 자료를 만들 때 쓰는 임시 파일 — 결과물(PDF·TXT)만 커밋한다
+scripts/.prompts-cache.js
+scripts/.fonts/
