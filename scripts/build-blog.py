@@ -208,7 +208,7 @@ def ld_post(p):
                 'image': {'@type': 'ImageObject', 'url': og_url(p), 'width': p.get('thumb_w', 800), 'height': p.get('thumb_h', 800)},
                 'mainEntityOfPage': {'@id': post_url(p)},
                 'author': {
-                    '@type': 'Person', 'name': '윤성임', 'alternateName': 'Dr. Sung-im Yoon',
+                    '@type': 'Person', 'name': '윤성임', 'alternateName': 'YUN SUNG IM',
                     'jobTitle': 'AI융합교육전문가 · 기술창업학 박사', 'url': BASE + '/',
                 },
                 'publisher': {
@@ -309,7 +309,7 @@ def post_page(p, idx):
           <ul class="nl-meta">
             <li>발행 %s %s</li>
             <li>읽는 시간 약 %d분</li>
-            <li>글 윤성임 박사 (Dr. Sung-im Yoon)</li>
+            <li>글 윤성임 박사 (YUN SUNG IM)</li>
             <li>소셜앤비즈 (SocialnBiz)</li>
           </ul>
         </div>
@@ -447,7 +447,7 @@ def daily_page(d, entries):
           <ul class="nl-meta">
             <li>발행 %s</li>
             <li>수록 %d편</li>
-            <li>글 윤성임 박사 (Dr. Sung-im Yoon)</li>
+            <li>글 윤성임 박사 (YUN SUNG IM)</li>
             <li>소셜앤비즈 (SocialnBiz)</li>
           </ul>
         </div>
@@ -502,7 +502,7 @@ def daily_page(d, entries):
                 'datePublished': d['date'] + 'T07:00:00+09:00',
                 'dateModified': d['date'],
                 'image': og_url(posts[0]),
-                'author': {'@type': 'Person', 'name': '윤성임', 'alternateName': 'Dr. Sung-im Yoon', 'url': BASE + '/'},
+                'author': {'@type': 'Person', 'name': '윤성임', 'alternateName': 'YUN SUNG IM', 'url': BASE + '/'},
                 'publisher': {'@type': 'Organization', 'name': '소셜앤비즈', 'url': BASE + '/'},
                 'isPartOf': {'@id': BASE + '/newsletter/#blog'},
             },
@@ -566,7 +566,7 @@ def index_page():
         <p class="nl-kicker"><span class="nl-badge">AI 뉴스레터 (AI Newsletter)</span><span>2026년 12월 1주차</span><span>%d개 호수 · %d편</span></p>
         <h1>윤성임 박사의 AI 인사이트 뉴스레터</h1>
         <p class="nl-dek">이번 주에 쓴 글 %d편을 하루 한 통의 종합 뉴스레터로 다시 묶었습니다. 하루치 호수에서 핵심 3줄 요약과 ‘왜 중요한가’를 먼저 읽고, 상세 인사이트로 들어가십시오.</p>
-        <ul class="nl-meta"><li>매주 평일 발행</li><li>2026년 12월 7일 ~ 12월 11일</li><li>글 윤성임 박사 (Dr. Sung-im Yoon)</li><li>소셜앤비즈 (SocialnBiz)</li></ul>
+        <ul class="nl-meta"><li>매주 평일 발행</li><li>2026년 12월 7일 ~ 12월 11일</li><li>글 윤성임 박사 (YUN SUNG IM)</li><li>소셜앤비즈 (SocialnBiz)</li></ul>
       </div>
     </section>
 
@@ -629,7 +629,7 @@ def index_page():
                 'name': '윤성임 박사의 AI 인사이트 뉴스레터',
                 'description': desc,
                 'inLanguage': 'ko',
-                'author': {'@type': 'Person', 'name': '윤성임', 'alternateName': 'Dr. Sung-im Yoon', 'url': BASE + '/'},
+                'author': {'@type': 'Person', 'name': '윤성임', 'alternateName': 'YUN SUNG IM', 'url': BASE + '/'},
                 'publisher': {'@type': 'Organization', 'name': '소셜앤비즈', 'url': BASE + '/'},
                 'blogPost': [
                     {'@type': 'BlogPosting', 'headline': d['headline'], 'url': daily_url(d['date']),

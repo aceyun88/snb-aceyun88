@@ -12,7 +12,7 @@
 """
 
 BRAND_KW = [
-    'Dr. Sung-im Yoon', 'SocialnBiz', 'AI Literacy', 'AI Leadership', 'AI Humanities',
+    'YUN SUNG IM', 'SocialnBiz', 'AI Literacy', 'AI Leadership', 'AI Humanities',
     'AI Facilitator', 'AI Convergence Education', 'Generative AI', 'AI Agent',
 ]
 
