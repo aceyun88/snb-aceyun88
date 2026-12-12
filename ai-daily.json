@@ -1,6 +1,98 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "days": [
+  {
+   "date": "2026-12-12",
+   "count": 10,
+   "items": [
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "GPT‑6.3 Astra 소개",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "at": "2026-12-12 04:00",
+     "desc": "가장 어려운 작업을 위한 새로운 주력 모델인 GPT‑6.3 Astra를 소개합니다.",
+     "title_en": "Introducing GPT‑6.3 Astra",
+     "desc_en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+     "tier": 1,
+     "source": "구글 제미나이 블로그",
+     "title": "2026년 주요 나노 바나나 트렌드 14가지",
+     "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+     "at": "2026-12-12 02:00",
+     "desc": "스테인드글라스, 자수, 초콜릿 등 다양한 스타일로 표현된 바나나 세 송이",
+     "title_en": "14 of the top Nano Banana trends of 2026",
+     "desc_en": "A bunch of three bananas rendered in multiple styles, including stained glass, embroidery, and chocolate"
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "Mozilla가 GPT-6 Cyber를 사용하여 146개의 Firefox 버그를 찾은 방법",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+     "at": "2026-12-11 09:00",
+     "desc": "Mozilla는 GPT-6 Cyber로 약 3주간 테스트한 결과 Firefox 버그 146개를 발견했다고 밝혔습니다. 브라우저 엔지니어들은 결과를 평가하고 사용자가 사용하기 전에 수정 사항을 검토합니다.",
+     "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+     "desc_en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "메타, 인간 뇌 활동 데이터 11만3000시간 학습한 AI 모델 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218341",
+     "at": "2026-12-11 22:21",
+     "desc": "메타가 인간의 뇌 활동 기록 11만3000시간을 학습한 파운데이션 모델을 공개했다. 서로 다른 5가지 방식으로 측정한 뇌 활동 데이터를 하나의 모델로 통합, 문장 복원과 간질 발작 탐지, 수면 분석 등 다양한 과제에서 기존 전문 모델의 성능을 앞섰다.메타는 9일(현지시간) 공식 블로그를 통해 범용 뇌 활동 분석 AI인 '유니버설 브레인…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218365",
+     "at": "2026-12-13 00:51",
+     "desc": "미니맥스가 최신 AI 모델 ‘M4’를 개발하는 과정에서 암호 해독 능력이 자체 예상을 뛰어넘자, 일부 기능을 제한한 채 모델을 공개한 것으로 나타났다. 오픈소스 전략을 앞세워 온 중국 AI 기업들도 기술 악용을 막기 위해 모델 공개 범위를 조정하기 시작했다.미니맥스는 11일 성명을 통해 M4 개발 과정에서 암호학 등 일부 첨단 연구 분야의 성능이 내부…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "오픈AI, 'GPT-6.3 아스트라' 출시 준비 정황...'지속 추론' 기능 포착",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218355",
+     "at": "2026-12-11 23:38",
+     "desc": "오픈AI가 최상위 AI 모델 'GPT-6.2 아스트라'를 출시한 지 한달도 안 돼 후속 모델을 준비 중이라는 정황이 포착됐다. 새 모델에는 '지속 추론(Persistent Reasoning)'이라는 새로운 기능이 추가될 것으로 알려져 관심이 모인다.AI 신제품 정보를 사전에 공개해 온 X(트위터) 계정 '체타슬루아(Chetaslua)'는 10일(현지시간)…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218363",
+     "at": "2026-12-12 14:29",
+     "desc": "오픈AI가 코딩과 전문 업무, 멀티모달 능력을 강화하고 최대 24시간 자율적으로 작업할 수 있는 최신 플래그십 모델 'GPT-6.3 아스트라(Astra)'를 출시했다. 전작의 부진을 만회하기 위해 성능과 비용 효율성을 높이는 동시에 구독자의 사용 한도를 3배로 늘려 최고 성능 모델의 일상적인 활용을 유도한다는 전략이다.오픈AI는 11일(현지시간) 공식…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Pi용 유료 모델 게이트웨이 Radius 정식 출시",
+     "url": "https://news.hada.io/topic?id=38830",
+     "at": "2026-12-12 06:42",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "OpenFace - 공개 AI 모델과 데이터셋을 보존하는 분산 아카이브",
+     "url": "https://news.hada.io/topic?id=38817",
+     "at": "2026-12-12 00:53",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Grafana, Observability를 위한 특화 AI 모델 공개",
+     "url": "https://news.hada.io/topic?id=38788",
+     "at": "2026-12-11 12:32",
+     "desc": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "count": 10,
@@ -1100,76 +1192,6 @@
      "title": "GPT-6.2 Astra, 1808년 익명 스케치북을 그린 사람을 찾다",
      "url": "https://news.hada.io/topic?id=37969",
      "at": "2026-11-28 05:36",
-     "desc": ""
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "count": 8,
-   "items": [
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "코그니션, 코딩 모델 'SWE-2.1' 출시…장기 작업·사이버 보안 성능 강화",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217826",
-     "at": "2026-11-27 01:39",
-     "desc": "AI 코딩 에이전트 '데빈(Devin)'의 개발사 코그니션이 중국 오픈웨이트 모델을 기반으로 장시간 자율 작업 능력과 사이버 보안 성능을 크게 높인 새 모델을 출시했다. 사이버 보안 특화 모델과 추론 속도를 10배 높인 모델도 함께 선보였다.코그니션은 24일(현지시간) 공식 블로그를 통해 코딩 모델 'SWE-2.1'을 공개했다. 전작과 마찬가지로 중국…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "앤트로픽, MCP 서버에 '스킬' 도입…AI 에이전트에 업무 노하우까지 전달",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217847",
-     "at": "2026-11-27 21:23",
-     "desc": "앤트로픽이 AI 에이전트 연결 표준인 모델 컨텍스트 프로토콜(MCP)을 통해 업무 수행 방법을 담은 '스킬(Skills)'을 제공하는 기능을 도입했다. 외부 도구와 데이터를 연결하는 데 더해 업무 노하우 전달과 장시간 작업 위임까지 지원하며 복잡한 업무 자동화를 돕는다는 취지다.앤트로픽은 24일(현지시간) 공식 블로그를 통해 클로드와 클로드 코드에서…"
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Google, AI 에이전트의 Workspace 접근에 자사 MCP 의무화… 공개 Gmail MCP로는 메일 발송 불가",
-     "url": "https://news.hada.io/topic?id=37919",
-     "at": "2026-11-27 06:39",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "영국 중앙은행 총재 \"미공개 최첨단 AI, 암호화 체계 위협 가능성\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217858",
-     "at": "2026-11-27 21:15",
-     "desc": "앤드루 베일리 영국 중앙은행(BoE) 총재가 금융 시스템의 암호화 체계에 대한 질문을 받고 아직 일반에 공개되지 않은 최첨단 AI 모델의 강력한 성능과 개발사들의 신중한 공개 방침을 언급했다. 영국 중앙은행도 AI의 빠른 발전이 암호 기술을 위협할 수 있다며 금융기관에 보안 체계 전환을 서두를 것을 권고했다.베일리 총재는 26일(현지시간) 금융안정 보고서…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "벤타엑스·스톤브이스튜디오, 영화 '한산'에 AI 접목한 VR 콘텐츠 내년 출시",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217857",
-     "at": "2026-11-27 20:25",
-     "desc": "벤타엑스와 스톤브이스튜디오가 영화 '한산'의 제작 데이터를 AI 기술로 재구성한 가상현실(VR) 콘텐츠를 내년 출시한다. 베타 체험전에서 유료 관람 의향이 95% 이상으로 나타나는 등 긍정적인 반응을 얻었다.양사는 영화 '한산'을 기반으로 제작 중인 위치기반 가상현실(LBVR) 콘텐츠 '한산 - 이순신, 그날의 바다에 서다'를 2027년 정식 출시할…"
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Show GN: ARCUS-STACK - 매번하는 반복을 조금 더 똑똑하게, 여러 AI 코딩 에이전트에게 시킬 수 있는 스킬팩",
-     "url": "https://news.hada.io/topic?id=37932",
-     "at": "2026-11-27 11:31",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "State of AI 2026: 올해의 가장 큰 이슈와 2027년 AGI 가능성",
-     "url": "https://news.hada.io/topic?id=37930",
-     "at": "2026-11-27 10:40",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "AI 덕분에 셀프 호스팅이 다시 즐거워졌다",
-     "url": "https://news.hada.io/topic?id=37928",
-     "at": "2026-11-27 09:33",
      "desc": ""
     }
    ]
