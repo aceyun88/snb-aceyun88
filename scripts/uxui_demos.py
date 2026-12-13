@@ -190,4 +190,130 @@ DEMOS = {
                           '<div style="flex:1;margin:5px;border:2px dashed #228b5e;border-radius:6px"></div>'
                           '<i style="height:4px;width:34px;background:#061b3a;border-radius:4px;align-self:center;margin-bottom:4px"></i>'),
     'thumb-zone': PHONE % ('<div style="flex:1;background:linear-gradient(#f6d5cf,#fdf0cf 45%,#d4efdf 75%)"></div>'),
+    'ux': '<div class="col" style="align-items:center;gap:6px"><div class="row" style="gap:5px;font-weight:800"><span class="ch">찾기</span>›'
+          '<span class="ch">이해</span>›<span class="ch">끝내기</span></div>'
+          '<small style="font-size:12.5px;font-weight:800;color:#17603f">☺ 처음부터 끝까지 편했나</small></div>',
+    'ui': '<div class="col" style="align-items:center;gap:6px"><div class="row" style="gap:10px">'
+          '<button type="button" class="pb" style="padding:7px 14px" data-say="버튼도 화면 요소입니다">버튼</button>'
+          '<input type="checkbox" class="tg" checked aria-label="켜고 끄기 견본" />'
+          '<button type="button" class="ib" aria-label="메뉴 견본" data-say="메뉴도 화면 요소입니다">☰</button></div>'
+          '<small style="font-size:12.5px;font-weight:800;color:#475467">눈에 보이고 손으로 누르는 것 전부</small></div>',
+    'usability': '<div class="col" style="gap:7px;font-size:13px;font-weight:800"><div class="row" style="gap:4px"><i class="st on">1</i><i class="ln on"></i>'
+                 '<i class="st on">✓</i><span style="margin-left:6px;color:#17603f">바로 끝냄</span></div><div class="row" style="gap:4px">' +
+                 '<i class="st" style="width:20px;height:20px;font-size:12.5px;color:#475467">?</i>' * 5 +
+                 '<span style="margin-left:6px;color:#b02a14">헤맴</span></div></div>',
+    'accessibility': '<div class="row" style="gap:10px"><span class="sw" style="background:#061b3a;color:#fff">가 큰 글자</span>'
+                     '<div class="col" style="gap:4px;font-size:12.5px;font-weight:800;align-items:flex-start"><span>◐ 뚜렷한 대비</span>'
+                     '<span>⌨ 키보드로 조작</span><span>▣ 그림에 대체 글</span></div></div>',
+    'affordance': '<div class="row" style="gap:18px;align-items:flex-end;text-align:center"><div class="col" style="gap:5px;align-items:center">'
+                  '<span style="font-size:15px;padding:9px 0">신청하기</span><small style="font-size:12.5px;font-weight:800;color:#b02a14">글자인가?</small></div>'
+                  '<div class="col" style="gap:5px;align-items:center"><button type="button" class="pb" style="padding:8px 16px;box-shadow:0 4px 0 #061b3a" '
+                  'data-say="생김새가 누르는 것임을 알려 줍니다">신청하기</button>'
+                  '<small style="font-size:12.5px;font-weight:800;color:#17603f">누르는 거구나</small></div></div>',
+    'ia': '<div class="col" style="align-items:center;gap:0"><span class="ch" style="background:#0b376d;color:#fff;border-color:#0b376d">홈</span>'
+          '<i style="width:2px;height:8px;background:#9fb0cc"></i><i style="width:128px;height:2px;background:#9fb0cc"></i>'
+          '<div class="row" style="gap:0;width:128px;justify-content:space-between">' + '<i style="width:2px;height:8px;background:#9fb0cc"></i>' * 3 +
+          '</div><div class="row" style="gap:6px"><span class="ch">소개</span><span class="ch">강의</span><span class="ch">자료</span></div></div>',
+    'user-flow': '<div class="row" style="gap:4px;font-size:13px;font-weight:800"><span class="dg">홈</span>→<span class="dg">상품</span>→'
+                 '<span class="dg">결제</span>→<span class="dg" style="background:#e3f4ea;border-color:#8fc9ac;color:#17603f">완료</span></div>',
+    'journey': '<svg viewBox="0 0 204 74" width="204" height="74" aria-hidden="true">'
+               '<polyline points="25,20 78,40 128,30 178,10" fill="none" stroke="#9fb0cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+               '<circle cx="25" cy="20" r="6" fill="#0b376d"/><circle cx="78" cy="40" r="6" fill="#c7381f"/><circle cx="128" cy="30" r="6" fill="#0b376d"/>'
+               '<circle cx="178" cy="10" r="6" fill="#228b5e"/>'
+               '<text x="25" y="68" font-size="12.5" font-weight="800" fill="#172033" text-anchor="middle">알게 됨</text>'
+               '<text x="78" y="68" font-size="12.5" font-weight="800" fill="#b02a14" text-anchor="middle">비교 ☹</text>'
+               '<text x="128" y="68" font-size="12.5" font-weight="800" fill="#172033" text-anchor="middle">주문</text>'
+               '<text x="178" y="68" font-size="12.5" font-weight="800" fill="#17603f" text-anchor="middle">재방문 ☺</text></svg>',
+    'persona': '<div class="row" style="gap:10px"><i class="av" style="background:#0b376d;width:46px;height:46px;font-size:22px;flex:none">☺</i>'
+               '<div class="col" style="gap:1px;font-size:13px;align-items:flex-start"><b style="color:var(--navy);font-size:14px">김영희 (가상) · 58세</b>'
+               '<span>목표: 가게 홍보글 쓰기</span><span>걱정: 어려운 용어</span></div></div>',
+    'prototype': '<div class="row" style="gap:6px;font-weight:900"><div class="col" style="width:72px;border:2px solid #061b3a;border-radius:8px;padding:5px;gap:4px;'
+                 'background:#fff;align-items:center">' + bx('height:8px;align-self:stretch') + bx('height:8px;align-self:stretch') +
+                 '<button type="button" class="pb" style="padding:3px 10px;font-size:12.5px" data-say="다음 화면으로 넘어갑니다">예약</button></div>→'
+                 '<div class="col" style="width:72px;border:2px solid #061b3a;border-radius:8px;padding:5px;gap:4px;background:#fff;align-items:center">'
+                 '<i class="st on" style="width:24px;height:24px;font-size:13px">✓</i><small style="font-size:12.5px;font-weight:800">예약 완료</small></div></div>',
+    'onboarding': '<div class="col" style="width:160px;background:#fff;border:1px solid #cfd6e4;border-radius:10px;padding:8px;gap:5px">' +
+                  bx('height:24px;background:#dfe6f3') + '<b style="font-size:13px;color:var(--navy);text-align:center">1. 사진을 올리세요</b>'
+                  '<div class="row" style="gap:5px"><i style="width:8px;height:8px;border-radius:50%;background:#0b376d"></i>' +
+                  '<i style="width:8px;height:8px;border-radius:50%;background:#cfd6e4"></i>' * 2 +
+                  '<span class="sp"></span><small style="font-size:12.5px;font-weight:800;color:#475467">건너뛰기</small></div></div>',
+    'microcopy': '<div class="row" style="gap:6px;font-weight:900"><span class="pb line" style="padding:7px 12px;color:#475467"><s>확인</s></span>→'
+                 '<button type="button" class="pb" style="padding:7px 12px" data-say="누르면 일어날 일을 그대로 썼습니다">예약 확정하기</button></div>',
+    'cognitive-load': '<div class="row w" style="gap:14px;align-items:flex-end"><div class="col" style="flex:1;gap:5px;align-items:center">'
+                      '<div class="g3 w" style="gap:3px">' + bx('height:9px;background:#e0a79c') * 12 + '</div>'
+                      '<small style="font-size:12.5px;font-weight:800;color:#b02a14">많으면 힘듦</small></div>'
+                      '<div class="col" style="flex:1;gap:5px;align-items:center">' + bx('height:12px;align-self:stretch;background:#8fc9ac') * 3 +
+                      '<small style="font-size:12.5px;font-weight:800;color:#17603f">묶으면 쉬움</small></div></div>',
+    'design-system': '<div class="col" style="align-items:center;gap:7px"><div class="row" style="gap:10px"><div class="row" style="gap:3px">' +
+                     ''.join('<i style="width:20px;height:20px;border-radius:6px;background:%s"></i>' % c for c in ('#061b3a', '#0b376d', '#c9922e')) +
+                     '</div><b style="font-size:21px;color:var(--navy);line-height:1">가<span style="font-size:14px">가</span></b>'
+                     '<span class="pb" style="padding:5px 12px;font-size:13px">버튼</span></div>'
+                     '<small style="font-size:12.5px;font-weight:800;color:#475467">색 · 글자 · 부품 규칙 한 벌</small></div>',
+    'ab-test': '<div class="col w" style="gap:6px;font-size:13px;font-weight:800"><div class="row"><span class="pb line" style="padding:4px 0;font-size:13px;'
+               'width:88px;justify-content:center;flex:none">A 신청</span><i style="height:10px;width:20%;background:#9fb0cc;border-radius:5px"></i>3%</div>'
+               '<div class="row"><span class="pb" style="padding:4px 0;font-size:13px;width:88px;justify-content:center;flex:none">B 무료 신청</span>'
+               '<i style="height:10px;width:34%;background:#228b5e;border-radius:5px"></i><span style="color:#17603f">5% ✓</span></div></div>',
+    'conversion': '<div class="col w" style="gap:3px;align-items:center;font-size:12.5px;font-weight:800;text-align:center">'
+                  '<i style="width:100%;padding:3px 0;border-radius:5px;background:#0b376d;color:#fff">방문 100명</i>'
+                  '<i style="width:64%;padding:3px 0;border-radius:5px;background:#33507f;color:#fff">살펴봄 30명</i>'
+                  '<i style="width:36%;padding:3px 0;border-radius:5px;background:#f3cf7d;color:#061b3a">신청 3명</i></div>',
+    'heuristic': '<div class="col" style="gap:5px;font-size:13.5px;font-weight:700;align-items:flex-start">'
+                 '<span><b class="bdg" style="background:#e3f4ea;color:#17603f">통과</b> 상태 보여 주기</span>'
+                 '<span><b class="bdg" style="background:#fdebd3;color:#8a4b08">주의</b> 일관성</span>'
+                 '<span><b class="bdg" style="background:#fbe1dc;color:#b02a14">문제</b> 실수 막기</span></div>',
+    'token': '<div class="col" style="gap:6px;font-size:13px;align-items:flex-start">' + ''.join(
+        '<span class="row" style="gap:6px"><i style="width:18px;height:18px;border-radius:5px;background:%s;flex:none"></i>'
+        '<code style="font-size:13px;font-weight:700;color:#061b3a">%s</code><small style="font-size:12.5px;color:#475467">= %s</small></span>' % (c, n, c.upper())
+        for c, n in (('#0b376d', '--color-primary'), ('#c9922e', '--color-accent'))) + '</div>',
+    'icon': '<div class="row" style="gap:18px;text-align:center">' + ''.join(
+        '<span class="col" style="gap:0;align-items:center"><i style="font-size:24px;line-height:1.2;color:#0b376d">%s</i>'
+        '<small style="font-size:12.5px;font-weight:800">%s</small></span>' % p for p in (('⌂', '홈'), ('⌕', '검색'), ('☰', '메뉴'))) + '</div>',
+    'breakpoint': '<div class="col" style="align-items:center;gap:5px"><div class="row" style="align-items:flex-end;gap:8px">' +
+                  '<i style="align-self:stretch;border-left:2px dashed #c7381f"></i>'.join(
+                      '<div class="col" style="gap:3px;align-items:center"><div class="row" style="width:%dpx;height:34px;gap:2px;border:2px solid #061b3a;'
+                      'border-radius:5px;padding:3px;background:#fff">%s</div><small style="font-size:12.5px;font-weight:800">%s</small></div>'
+                      % (w, bx('flex:1;height:100%') * n, t) for w, n, t in ((24, 1, '폰'), (46, 2, '태블릿'), (70, 3, 'PC'))) +
+                  '</div><small style="font-size:12.5px;font-weight:800;color:#b02a14">┆ 경계선 640px · 1024px</small></div>',
+    'above-fold': '<div class="row" style="gap:8px"><div class="col" style="width:80px;height:86px;border:3px solid #061b3a;border-radius:10px;padding:5px;gap:3px;'
+                  'background:#fff;overflow:hidden">' + bx('height:9px;background:#0b376d') + bx('height:6px;width:70%') +
+                  '<i class="pill" style="padding:1px 8px">신청</i><i style="border-top:2px dashed #c7381f;margin:2px -5px"></i>' + bx('height:6px') * 2 +
+                  '</div><small style="font-size:12.5px;font-weight:800;color:#b02a14;text-align:left;align-self:flex-end;margin-bottom:4px">← 여기까지<br />첫 화면</small></div>',
+    'mega-menu': '<div class="col w" style="gap:0"><div class="row bar" style="border-radius:10px 10px 0 0;padding:5px 10px;gap:12px">'
+                 '<span class="mi" style="color:#0b376d;border-bottom:2px solid #c9922e">강의 ▾</span><span class="mi">자료</span><span class="mi">소개</span></div>'
+                 '<div class="g3" style="background:#fff;border:1px solid #cfd6e4;border-top:0;border-radius:0 0 10px 10px;padding:7px 10px;font-size:12.5px;'
+                 'box-shadow:0 8px 16px rgba(6,27,58,.12)">' + ''.join(
+                     '<div class="col" style="gap:1px"><b style="color:var(--navy)">%s</b><span>%s</span></div>' % p
+                     for p in (('입문', '기초·실습'), ('업종', '가게·사무'), ('도구', '문서·영상'))) + '</div></div>',
+    'anchor': '<div class="row w" style="align-items:flex-start;gap:12px"><div class="col" style="gap:3px;font-size:13px;font-weight:800;color:#0b376d;flex:none">'
+              '<u>1. 소개</u><u style="background:#fdf3dc">2. 일정 ↓</u><u>3. 신청</u></div><div class="col" style="flex:1;gap:5px">' + bx('height:8px') +
+              '<b style="font-size:13px;color:var(--navy);border-left:3px solid #c9922e;padding-left:6px">2. 일정</b>' + bx('height:8px') + bx('height:8px;width:70%') +
+              '</div></div>',
+    'back-to-top': '<div class="w col" style="position:relative;height:66px;background:#eef2f8;border-radius:10px;padding:9px;gap:6px">' +
+                   bx('height:8px;width:70%') + bx('height:8px;width:60%') + bx('height:8px;width:66%') +
+                   '<button type="button" aria-label="맨 위로 견본" data-say="페이지 맨 위로 올라갑니다" style="position:absolute;right:8px;bottom:8px;width:40px;'
+                   'height:40px;border-radius:50%;border:0;background:#0b376d;color:#fff;font-weight:900;font-size:18px;box-shadow:0 6px 14px rgba(6,27,58,.3)">↑</button></div>',
+    'parallax': '<div class="w" style="position:relative;height:72px;border-radius:10px;overflow:hidden;background:linear-gradient(#b9d3f0,#e6edf7)">'
+                '<span style="position:absolute;left:9px;top:7px;font-size:12.5px;font-weight:800;color:#0b376d">배경 ↑ 천천히</span>'
+                '<div style="position:absolute;left:30%;right:8px;bottom:7px;background:#fff;border-radius:8px;padding:5px 9px;font-size:12.5px;font-weight:800;'
+                'box-shadow:0 6px 14px rgba(6,27,58,.2)">앞 내용 ⇈ 빨리</div></div>',
+    'infinite-scroll': '<div class="w col" tabindex="0" aria-label="아래로 내려 보는 견본" style="height:78px;overflow:auto;gap:4px;font-size:12.5px;font-weight:800">' +
+                       ''.join('<span class="dg" style="flex:none">글 %d</span>' % n for n in range(1, 7)) +
+                       '<span style="flex:none;text-align:center;color:#475467">⟳ 다음 글 불러오는 중…</span></div>',
+    'lazy-load': '<div class="col" style="align-items:center;gap:6px"><div class="row">' +
+                 '<i style="width:60px;height:40px;border-radius:8px;background:linear-gradient(135deg,#5f86c9,#7fd1ae)"></i>' * 2 +
+                 '<i style="width:60px;height:40px;border-radius:8px;border:2px dashed #9fb0cc;display:grid;place-items:center;font-size:12.5px;font-weight:800;'
+                 'color:#475467">자리만</i></div><small style="font-size:12.5px;font-weight:800;color:#475467">보일 때가 되면 불러옵니다</small></div>',
+    'reduced-motion': '<div class="col" style="align-items:center;gap:6px"><label class="row" style="font-weight:800;font-size:15px;cursor:pointer">'
+                      '<input type="checkbox" class="tg" checked />동작 줄이기</label>'
+                      '<small style="font-size:12.5px;font-weight:800;color:#475467">켜면 움직이는 효과를 멈춥니다</small></div>',
+    'pull-refresh': '<div class="col" style="width:150px;height:86px;border:3px solid #061b3a;border-radius:12px;background:#fff;overflow:hidden;gap:5px;padding:0 6px">'
+                    '<span style="text-align:center;font-size:12.5px;font-weight:800;color:#0b376d;background:#eef2f8;margin:0 -6px;padding:6px 0">↓ 놓으면 새로고침</span>' +
+                    bx('height:10px') * 3 + '</div>',
+    'swipe': '<div class="w" style="position:relative;height:42px;max-width:220px;border-radius:8px;overflow:hidden;background:#c7381f">'
+             '<span style="position:absolute;right:11px;top:11px;color:#fff;font-size:13px;font-weight:900">삭제</span>'
+             '<span class="dg" style="position:absolute;inset:0 54px 0 0;display:flex;align-items:center;font-size:13.5px;font-weight:700;border-radius:8px 0 0 8px">'
+             '← 밀어서 지우기</span></div>',
+    'pwa': '<div class="row" style="gap:12px"><div style="display:grid;grid-template-columns:repeat(2,30px);gap:6px">' + bx('height:30px;border-radius:8px') * 3 +
+           '<i style="height:30px;border-radius:8px;background:#0b376d;color:#fff;display:grid;place-items:center;font-size:12.5px;font-weight:900">앱</i></div>'
+           '<span class="pb" style="padding:7px 12px;font-size:13px">＋ 홈 화면에 추가</span></div>',
 }

@@ -121,6 +121,53 @@ DEMOS = {
     'html-video': sg('<div class="rw" style="gap:3px">' + ''.join('<i class="fr" style="width:24px;height:18px;%s"></i>' % an('mvkar', '2.5s', '%.1fs' % (i * .5)) for i in range(5)) +
                      '</div><small>한 장씩 찍어 이어 붙이기</small>'),
     'preview': sg('<i class="ic" style="border-radius:50%;background:#fff;color:#061b3a">▶</i><small>굽기 전에 먼저 재생</small>'),
+    'alpha': sg('<div style="width:136px;height:60px;border-radius:8px;display:grid;place-items:center;'
+                'background:repeating-conic-gradient(#fff 0 25%,#b9c7dd 0 50%) 0 0/16px 16px">'
+                '<b style="background:#f3cf7d;color:#061b3a;border-radius:8px;padding:4px 12px;' + an('mvpop', '3s') + '">LOGO</b></div>'
+                '<small>배경이 뚫려 있어 영상 위에 얹음</small>'),
+    'brief': sg('<div class="cl" style="background:#fff;color:#061b3a;border-radius:8px;padding:7px 16px;gap:1px;align-items:flex-start;font-size:13.5px;'
+                'font-weight:700;text-align:left">' + ''.join(
+                    '<span style="' + an('mvup', '3.6s', '%.1fs both' % (i * .3)) + '"><b>' + k + '</b> ' + v + '</span>'
+                    for i, (k, v) in enumerate((('목적', '강의 홍보'), ('대상', '소상공인'), ('길이', '15초 · 9:16')))) + '</div>'),
+    'composition': sg('<div class="rw" style="gap:0">' + ''.join(
+        '<i class="fr" style="width:58px;height:38px;font-size:12.5px;' + an('mvkar', '3s', '%ds' % i) + '">장면 ' + str(i + 1) + '</i>' for i in range(3)) +
+                      '</div><small>장면별로 만들어 이어 붙이기</small>'),
+    'duration': sg('<span class="cap">한 줄 자막</span><div class="trk">' + dot(an('mvrun', '2s', 'linear')) + '</div><small>0초 ——— 2초 · 읽을 시간 주기</small>'),
+    'render': sg('<div class="rw"><i style="display:block;width:116px;height:10px;border-radius:5px;background:#33507f;overflow:hidden">'
+                 '<i style="display:block;height:100%;width:0;background:#f3cf7d;' + an('mvprog', '3s', 'linear') + '"></i></i><b>→</b>'
+                 '<i class="fr" style="width:42px;height:48px;font-size:12.5px;border-radius:4px 12px 4px 4px;background:#fff;color:#061b3a;border-color:#fff">MP4</i></div>'
+                 '<small>한 장씩 그려 파일로 굽기</small>'),
+    'resolution': sg('<div class="rw" style="align-items:flex-end"><i class="fr" style="width:100px;height:56px;font-size:12.5px">1920×1080</i>'
+                     '<i class="fr" style="width:72px;height:40px;font-size:12.5px">1280×720</i></div><small>점이 많을수록 선명</small>'),
+    'reformat': sg('<div class="rw"><i class="fr" style="width:76px;height:43px;font-size:12.5px">16:9</i><b>→</b>'
+                   '<i class="fr" style="width:36px;height:64px;font-size:12.5px;border-color:#f3cf7d;color:#f3cf7d;' + an('mvpop', '3s') + '">9:16</i></div>'
+                   '<small>자르지 말고 다시 배치</small>'),
+    'rights': sg('<div class="rw" style="gap:14px">' + ''.join(
+        '<span class="cl" style="gap:2px"><i class="ic" style="width:36px;height:36px;font-size:18px;background:#33507f">' + s +
+        '</i><small style="color:' + c + '">' + t + '</small></span>'
+        for s, c, t in (('♪', '#7fd1ae', '✓ 음악'), ('Aa', '#7fd1ae', '✓ 글꼴'), ('▣', '#f3cf7d', '? 사진'))) + '</div><small>써도 되는지 출처 확인</small>'),
+    'script': sg('<div class="cl" style="background:#fff;color:#061b3a;border-radius:8px;padding:5px 12px;gap:0;align-items:flex-start;font-size:13px;'
+                 'font-weight:700;text-align:left"><small style="color:#475467">내레이션 대본</small><span>“홍보글, 아직도 어렵나요?”</span>'
+                 '<span>“세 줄이면 됩니다.”</span></div><small>15초 = 65자 안팎</small>'),
+    'voiceover': sg('<b>“안녕하세요”</b><div class="brs wv">' + BARS + '</div><small>글을 목소리로 · 화면 밖 설명</small>'),
+    'sfx': sg('<div class="rw" style="gap:12px"><b style="display:inline-block;font-size:26px;color:#f3cf7d;' + an('mvpop', '1.6s') + '">뿅!</b>'
+              '<div class="brs wv" style="height:30px">' + ''.join(
+                  '<i style="height:' + str(h) + 'px;' + an('mvbeat', '.4s', 'ease-in-out alternate') + '"></i>' for h in (10, 26, 16, 8)) +
+              '</div></div><small>움직임에 맞춘 짧은 소리</small>'),
+    'style-guide': sg('<div class="rw" style="gap:6px">' + ''.join(
+        '<i style="display:block;width:28px;height:28px;border-radius:8px;border:2px solid #fff;background:' + c + '"></i>' for c in ('#0b376d', '#c9922e', '#7fd1ae')) +
+                      '<b style="font-size:26px;line-height:1;margin-left:8px">Aa</b><b style="font-size:18px">가</b></div><small>색 3 · 글꼴 2 · 움직임 규칙 한 벌</small>'),
+    'hyperframes': sg('<div class="rw"><code style="background:#1b2b4d;border-radius:6px;padding:5px 8px;font-size:13.5px;color:#7fd1ae">&lt;div&gt;</code><b>→</b>'
+                      '<i class="fr" style="width:64px;height:40px;font-size:16px;' + an('mvanti', '2.4s') + '">▶</i></div><small>HTML로 쓰고 MP4로 뽑기</small>'),
+    'remotion': sg('<div class="rw"><code style="background:#1b2b4d;border-radius:6px;padding:5px 8px;font-size:13.5px;color:#f3cf7d">&lt;Scene /&gt;</code><b>→</b>'
+                   '<i class="fr" style="width:64px;height:40px;font-size:16px;' + an('mvanti', '2.4s') + '">▶</i></div><small>리액트 코드로 장면 짜기</small>'),
+    'orchestration': sg('<div class="rw" style="gap:6px"><span class="bb" style="align-self:center;border-radius:10px">계획 담당</span>'
+                        '<b style="display:inline-block;' + an('mvanti', '2.4s') + '">⇄</b>'
+                        '<span class="bb r" style="align-self:center;border-radius:10px">실행 담당</span></div><small>계획·검수 ↔ 장면 제작</small>'),
+    'plan-first': sg('<div class="rw" style="gap:12px"><div class="cl" style="align-items:flex-start;gap:4px">' + ''.join(
+        '<span class="ck"><i style="' + an('mvpop', '3.6s', '%.1fs both' % (i * .4)) + '">✓</i>' + t + '</span>' for i, t in enumerate(('장면 구성', '쓸 효과'))) +
+                     '</div><b>→</b><i class="ic" style="border-radius:50%;background:#fff;color:#061b3a;' + an('mvpop', '3.6s', '1s both') + '">▶</i></div>'
+                     '<small>계획을 승인한 뒤 실행</small>'),
 }
 
 EXTRA_CSS = r'''
