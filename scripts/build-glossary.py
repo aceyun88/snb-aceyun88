@@ -5,8 +5,8 @@
     python scripts/build-glossary.py
 
 원본
-    scripts/uxui_data.py   용어(쉬운 말·정식 이름·설명·요청 문장·헷갈리는 말)
-    scripts/uxui_demos.py  미니 견본(HTML 조각)
+    scripts/uxui_data.py · motion_data.py    용어(쉬운 말·정식 이름·설명·요청 문장·헷갈리는 말)
+    scripts/uxui_demos.py · motion_demos.py  미니 견본(HTML 조각, 모션은 CSS 애니메이션)
 
 원칙
     · 스크립트가 꺼져 있어도 모든 용어·요청 문장이 보인다(펼침은 스크립트가 켜질 때만 접는다).
@@ -50,6 +50,61 @@ PAGES = [
         inspired=('UI 디자인 주문 사전', 'https://nondev-thinking.web.app/ui/',
                   '일상어로 찾고 요청 문장을 복사하는 구성을 참고했습니다. 용어 풀이·견본·요청 문장은 이 페이지에서 새로 썼고, '
                   'UX 기본 개념·디자인 기초·헷갈리는 말 구분·접근성 기준을 더했습니다.'),
+    ),
+    dict(
+        data='motion_data', demos='motion_demos', path='/motion/', crumb='모션 그래픽',
+        eyebrow='AI 자료실 · 용어 사전',
+        h1='모션 그래픽 용어 — 편집 프로그램 없이, 말로 주문하는 움직이는 영상',
+        dek='"글자가 타닥타닥 찍히는 것", "숫자가 올라가는 것"… 움직임의 <b>정식 이름</b>을 알면 AI가 영상으로 만들어 줍니다. '
+            '실제로 움직이는 견본을 보고, 요청 문장을 복사해 클로드 코드·코덱스 같은 AI 작업 도구에 붙여 넣으세요.',
+        title='모션 그래픽 용어 사전 — 움직이는 견본과 AI 요청 문장 | 소셜앤비즈',
+        desc='키프레임·이징·하단 자막 바·키네틱 타이포·카운트 업·로고 스팅까지 모션 그래픽 용어를 쉬운 말로 찾고, 실제로 움직이는 견본과 '
+             'AI에게 바로 붙여 넣는 요청 문장, 말로 영상을 만드는 6단계를 함께 제공합니다. 로그인 없이 무료.',
+        keywords='모션 그래픽 용어, 모션그래픽, 키프레임, 이징, 키네틱 타이포, 하이퍼프레임, 리모션, AI 영상 만들기, 클로드 코드 영상',
+        examples=['글자가 타닥타닥 찍히는', '숫자가 올라가는', '이름 자막', '통통 튀는', '화면이 넘어가는'],
+        step2='움직이는 견본 보기',
+        role='모션 그래픽 디자이너',
+        ref_label='내 자료', ref_value='{대본·로고·사진 파일 또는 참고 영상 설명}',
+        ctx='만드는 도구: {하이퍼프레임 / 리모션 / 캡컷}, 화면 비율: {16:9 / 9:16}, 길이: {15초}, 보는 사람: {주 시청자}',
+        fmt='장면 계획표(초·화면·움직임·소리) 먼저 → 확인받은 뒤 미리보기',
+        guard='글자는 읽을 시간(한 줄 2초 이상)을 주고, 번쩍임·과한 흔들림은 넣지 말 것. 음악·글꼴·사진은 사용 허락된 것만 쓸 것',
+        sources=[
+            ('HyperFrames 공식 저장소 (HeyGen)', 'https://github.com/heygen-com/hyperframes', 'HTML·CSS로 쓴 화면을 영상 파일로 굽는 오픈소스 도구(Apache 2.0). 2026-12-13 확인'),
+            ('Remotion 공식 문서', 'https://www.remotion.dev/docs/', '리액트 코드로 영상을 만드는 도구. 회사 규모에 따라 유료 라이선스가 필요하니 원문 확인'),
+            ('MDN — CSS 애니메이션', 'https://developer.mozilla.org/ko/docs/Web/CSS/CSS_animations/Using_CSS_animations', '키프레임·반복·지연 같은 움직임의 표준 용어'),
+            ('MDN — easing-function', 'https://developer.mozilla.org/ko/docs/Web/CSS/easing-function', '이징(가속·감속) 곡선의 정의'),
+            ('Material Design 3 — Motion', 'https://m3.material.io/styles/motion/overview', '움직임의 길이와 이징 권장값'),
+            ('WCAG 2.2 — 2.3.3 Animation from Interactions', 'https://www.w3.org/TR/WCAG22/#animation-from-interactions', '움직임 줄이기 설정을 존중하는 기준'),
+        ],
+        videos=[
+            ('G-CREATOR', '편집 프로그램 없이 말 한마디로 만든 모션그래픽 (클로드 코드 + 하이퍼프레임)', 'https://youtu.be/KTTFfbI5sEQ'),
+            ('달비의 작업실', '2026 하이퍼프레임 올인원 무료 강의', 'https://youtu.be/PcY0oV2sx1k'),
+            ('G-CREATOR', '오케스트레이션으로 모션그래픽 만들기 (계획 담당·실행 담당 나누기)', 'https://www.youtube.com/watch?v=AaowXC6bPzQ'),
+        ],
+        inspired=('모션그래픽 주문 사전', 'https://nondev-thinking.web.app/motion/',
+                  '일상어로 찾고 요청 문장을 복사하는 구성을 참고했습니다. 용어 풀이·움직이는 견본·요청 문장은 이 페이지에서 새로 썼고, '
+                  '만드는 6단계·브리프 예시·헷갈리는 말 구분·저작권과 움직임 줄이기 기준을 더했습니다.'),
+        intro='''        <section class="gl-b" id="order">
+          <h2>말로 영상을 만드는 순서 — 6단계</h2>
+          <p>AI 작업 도구(클로드 코드·코덱스 등)에 영상 도구를 붙이면, 편집 프로그램을 몰라도 <b>글로 주문해 영상 파일</b>을 받습니다. 용어는 아래 사전에서 고르면 됩니다.</p>
+          <ol class="gl-how">
+            <li><b>준비</b> — 대본·로고·사진을 한 폴더에 모으고 화면 비율과 길이를 정합니다.</li>
+            <li><b>브리프 쓰기</b> — 목적·보는 사람·장면 수·분위기를 한 장으로 적습니다.</li>
+            <li><b>계획 확인</b> — AI가 낸 장면 계획표(초·화면·움직임)를 먼저 보고 고칩니다.</li>
+            <li><b>미리보기</b> — 굽기 전에 재생해 박자와 글자 크기를 봅니다.</li>
+            <li><b>짚어서 고치기</b> — “3~5초 구간의 제목만”처럼 구간과 대상을 찍어 말합니다.</li>
+            <li><b>렌더링·자산화</b> — 영상 파일로 굽고, 잘된 브리프는 다음에 다시 쓰게 저장합니다.</li>
+          </ol>
+          <p><b>브리프 예시</b> — { } 안만 내 상황으로 바꿔 붙여 넣으세요.</p>
+          <pre id="glBrief"><b>[R·참조]</b> 내 자료: {대본 파일, 로고 파일, 사진 3장}
+<b>[R·역할]</b> 모션 그래픽 디자이너
+<b>[T·지시]</b> {우리 강좌 모집 안내}를 {15}초 모션 그래픽 영상으로 만들어 줘. 만들기 전에 장면 계획표부터 보여 주고 내 확인을 받아.
+<b>[C·맥락]</b> 만드는 도구: {하이퍼프레임}, 화면 비율: {9:16}, 보는 사람: {40~60대 소상공인}, 분위기: {밝고 또렷하게}
+<b>[F·형식]</b> 장면 3개(문제 → 해결 → 신청 안내), 장면마다 큰 글자 한 줄 + 아이콘 하나. 계획표 칸은 초·화면·움직임·소리
+<b>[E·예외]</b> 한 줄 자막은 2초 이상, 번쩍임·과한 흔들림 금지, 음악·글꼴·사진은 사용 허락된 것만. 모르는 정보는 지어내지 말고 [확인 필요]로 표시</pre>
+          <button type="button" data-copy="glBrief">브리프 예시 복사</button>
+        </section>
+''',
     ),
 ]
 
@@ -267,8 +322,9 @@ JS = r'''
 
 
 def b_template(pg, term='{{term}}', ask='{{ask}}'):
-    return ('[R·참조] %s: %s\n[R·역할] %s\n[T·지시] 「%s」을(를) 적용해 줘. %s\n[C·맥락] 쓰는 사람: {주 사용자}, 주로 쓰는 기기: {휴대폰 / PC}\n'
-            '[F·형식] %s\n[E·예외] %s' % (pg['ref_label'], pg['ref_value'], pg['role'], term, ask, pg['fmt'], pg['guard']))
+    return ('[R·참조] %s: %s\n[R·역할] %s\n[T·지시] 「%s」을(를) 적용해 줘. %s\n[C·맥락] %s\n'
+            '[F·형식] %s\n[E·예외] %s' % (pg['ref_label'], pg['ref_value'], pg['role'], term, ask,
+                                      pg.get('ctx', '쓰는 사람: {주 사용자}, 주로 쓰는 기기: {휴대폰 / PC}'), pg['fmt'], pg['guard']))
 
 
 def card(t, pg, demos, tone, cat_name, starters):
@@ -300,7 +356,8 @@ def card(t, pg, demos, tone, cat_name, starters):
 
 def build(pg):
     data = importlib.import_module(pg['data'])
-    demos = importlib.import_module(pg['demos']).DEMOS if pg.get('demos') else {}
+    dmod = importlib.import_module(pg['demos']) if pg.get('demos') else None
+    demos = dmod.DEMOS if dmod else {}
     terms = data.terms()
     unknown = set(demos) - {t['slug'] for t in terms}
     if unknown:
@@ -315,8 +372,8 @@ def build(pg):
             {'@type': 'ListItem', 'position': 1, 'name': '홈', 'item': BASE + '/'},
             {'@type': 'ListItem', 'position': 2, 'name': pg['crumb'], 'item': url}]}]}
 
-    steps = ('<ol class="gl-steps"><li><b>1</b>쉬운 말로 찾기</li><li><b>2</b>견본 눌러 보기</li>'
-             '<li><b>3</b>요청 문장 복사해 내 AI에 붙여 넣기</li><li class="free">무료 · 로그인 없음</li></ol>')
+    steps = ('<ol class="gl-steps"><li><b>1</b>쉬운 말로 찾기</li><li><b>2</b>%s</li>'
+             '<li><b>3</b>요청 문장 복사해 내 AI에 붙여 넣기</li><li class="free">무료 · 로그인 없음</li></ol>' % pg.get('step2', '견본 눌러 보기'))
     body = sp.phead(pg['eyebrow'], esc(pg['h1']), pg['dek'], [(pg['crumb'], pg['path'])], extra=steps)
 
     chips = ['<button type="button" data-cat="all" aria-pressed="true">전체<small>%d</small></button>' % len(terms),
@@ -339,6 +396,7 @@ def build(pg):
         <p class="gl-ex">이렇게 찾아보세요 {exs}</p>
         <p class="gl-none" id="glnone">찾는 말이 없습니다. <b>모양이나 움직임을 그대로</b> 써 보세요(예: “{esc(pg['examples'][1])}”). 분류 칩 “전체”를 누르면 처음으로 돌아갑니다.</p>
 '''
+    body += pg.get('intro', '')
     for i, (key, name, sub) in enumerate(data.CATS):
         tone = TONES[i % len(TONES)]
         items = [t for t in terms if t['cat'] == key]
@@ -351,6 +409,10 @@ def build(pg):
     for slot in ('[R·참조]', '[R·역할]', '[T·지시]', '[C·맥락]', '[F·형식]', '[E·예외]'):
         b_html = b_html.replace(slot, '<b>%s</b>' % slot)
     src = ''.join('<li><a href="%s" target="_blank" rel="noopener">%s ↗</a> — %s</li>' % (u, esc(n), esc(d)) for n, u, d in pg['sources'])
+    vids = ''
+    if pg.get('videos'):
+        vids = ('<p style="margin-top:12px"><b>참고한 영상</b> — 만드는 과정을 직접 보고 싶다면 원본 영상을 보세요. 아래 설명은 영상을 옮긴 것이 아니라 이 페이지에서 새로 쓴 것입니다.</p><ul>'
+                + ''.join('<li><a href="%s" target="_blank" rel="noopener">%s ↗</a> — %s</li>' % (u, esc(t), esc(ch)) for ch, t, u in pg['videos']) + '</ul>')
     body += f'''        <section class="gl-b" id="how">
           <h2>요청 문장, 두 가지로 씁니다</h2>
           <p><b>A. 쉽게 말하기</b>는 카드의 문장을 그대로 붙여 넣는 방법이고, <b>B. 구조화해서 요청하기</b>는 참조·역할·지시·맥락·형식·예외 여섯 칸을 채워 한 번에 원하는 결과를 받는 방법입니다. 칸 이름은 [대괄호], 내 상황으로 바꿀 값은 {{중괄호}}입니다.</p>
@@ -362,7 +424,7 @@ def build(pg):
         <section class="gl-b gl-src" id="sources">
           <h2>출처와 기준 시점</h2>
           <p>용어의 뜻은 아래 공식 자료를 따랐습니다. 기준 시점 {data.ASOF}. 도구와 지침은 바뀔 수 있으니 중요한 결정 전에는 원문을 확인해 주세요.</p>
-          <ul>{src}</ul>
+          <ul>{src}</ul>{vids}
           <p style="margin-top:12px"><b>참고한 자료</b> — <a href="{pg['inspired'][1]}" target="_blank" rel="noopener">{esc(pg['inspired'][0])} ↗</a>. {esc(pg['inspired'][2])}</p>
           <p style="margin:10px 0 0;color:var(--gray);font-size:14px">ⓒ 소셜앤비즈 윤성임 박사 · {esc(pg['crumb'])} · {data.ASOF}</p>
         </section>
@@ -376,7 +438,7 @@ def build(pg):
     <div class="gl-toast" id="gltoast" role="status" aria-live="polite"></div>
 '''
     html = sp.head(pg['title'], pg['desc'], pg['path'], ld, keywords=pg['keywords'])
-    html = html.replace('</head>', CSS + '</head>', 1)
+    html = html.replace('</head>', CSS + getattr(dmod, 'EXTRA_CSS', '') + '</head>', 1)
     html += body + sp.FOOT.replace('</body>', JS + '</body>', 1)
     return sp.write(pg['path'], html), len(terms), len(demos)
 

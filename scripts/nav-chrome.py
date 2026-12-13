@@ -52,6 +52,7 @@ LIBRARY = [
     (BRIDGE_START, '3분 실습 체크리스트', '', True),
     (BRIDGE_RES, '가이드·워크북·피클 사례', '', True),
     ('/ux-ui/', 'UX/UI 디자인 용어', 'ux-ui', False),
+    ('/motion/', '모션 그래픽', 'motion', False),
     ('/#free', '무료 자료 받기 — 이메일 한 칸', ''),
 ]
 REQUEST = [
@@ -73,7 +74,7 @@ INTRO = [
     (BRIDGE, '무료 AI 도구(PK-PDCA)', '', True),
 ]
 
-CURRENT_KEYS = {'institutions', 'books', 'columns', 'clients', 'articles', 'practice', 'newsletter', 'thanks', 'ux-ui'}
+CURRENT_KEYS = {'institutions', 'books', 'columns', 'clients', 'articles', 'practice', 'newsletter', 'thanks', 'ux-ui', 'motion'}
 
 
 def _link(href, label, cur=False, cls='', ident='', extra=''):

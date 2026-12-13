@@ -35,6 +35,7 @@ PAGES = [
     ('practice/index.html', 'practice'),
     ('thanks/index.html', 'thanks'),
     ('ux-ui/index.html', 'ux-ui'),
+    ('motion/index.html', 'motion'),
 ]
 
 # AI 뉴스레터(/newsletter/) — build-blog.py 가 만드는 목록·호수·상세 페이지도 같은 메뉴를 쓴다
