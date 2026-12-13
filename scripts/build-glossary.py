@@ -72,7 +72,7 @@ PAGES = [
             ('HyperFrames 공식 저장소 (HeyGen)', 'https://github.com/heygen-com/hyperframes', 'HTML·CSS로 쓴 화면을 영상 파일로 굽는 오픈소스 도구(Apache 2.0). 2026-12-13 확인'),
             ('Remotion 공식 문서', 'https://www.remotion.dev/docs/', '리액트 코드로 영상을 만드는 도구. 회사 규모에 따라 유료 라이선스가 필요하니 원문 확인'),
             ('MDN — CSS 애니메이션', 'https://developer.mozilla.org/ko/docs/Web/CSS/CSS_animations/Using_CSS_animations', '키프레임·반복·지연 같은 움직임의 표준 용어'),
-            ('MDN — easing-function', 'https://developer.mozilla.org/ko/docs/Web/CSS/easing-function', '이징(가속·감속) 곡선의 정의'),
+            ('MDN — easing-function', 'https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function', '이징(가속·감속) 곡선의 정의'),
             ('Material Design 3 — Motion', 'https://m3.material.io/styles/motion/overview', '움직임의 길이와 이징 권장값'),
             ('WCAG 2.2 — 2.3.3 Animation from Interactions', 'https://www.w3.org/TR/WCAG22/#animation-from-interactions', '움직임 줄이기 설정을 존중하는 기준'),
         ],
@@ -106,6 +106,92 @@ PAGES = [
         </section>
 ''',
     ),
+]
+
+REF_SITE = ('모두의 AI 교실 주문 사전', 'https://nondev-thinking.web.app/')
+REF_NOTE = '일상어로 찾고 요청 문장을 복사하는 구성을 참고했습니다. 용어 선정·풀이·견본·요청 문장은 이 페이지에서 새로 썼습니다.'
+
+
+def mk(data, path, crumb, h1, dek, desc, keywords, examples, role, ref_label, ref_value, ctx, fmt, guard, sources, step2='견본으로 뜻 확인하기'):
+    """사전 한 쪽의 설정 묶음 — 공통 값(머리말·참고 표기)을 채워 준다."""
+    return dict(data=data + '_data', demos=data + '_demos', path=path, crumb=crumb, eyebrow='AI 자료실 · 용어 사전', h1=h1, dek=dek,
+                title='%s 사전 — 쉬운 말로 찾고 AI 요청 문장 복사 | 소셜앤비즈' % crumb, desc=desc + ' 로그인 없이 무료.', keywords=keywords,
+                examples=examples, role=role, ref_label=ref_label, ref_value=ref_value, ctx=ctx, fmt=fmt, guard=guard, sources=sources,
+                step2=step2, inspired=(REF_SITE[0], REF_SITE[1], REF_NOTE))
+
+
+PAGES += [
+    mk('video', '/video-edit/', '영상 편집 용어', '영상 편집 용어 — 편집 앱과 AI에게 정확히 시키는 말',
+       '"말 사이 빈 곳을 잘라 줘", "뒤 배경을 지워 줘"… 편집의 <b>정식 이름</b>을 알면 앱 메뉴도, AI 지시도 쉬워집니다.',
+       '컷 편집·점프 컷·B롤·색 보정·크로마키·자막·내보내기까지 영상 편집 용어를 쉬운 말로 찾고 AI 요청 문장을 복사합니다.',
+       '영상 편집 용어, 컷 편집, 점프 컷, 색 보정, 크로마키, 쇼츠 편집, 캡컷 용어',
+       ['말 사이 빈 곳', '배경을 지우는', '화면 안에 작은 화면', '색이 칙칙해요', '파일이 너무 커요'],
+       '영상 편집자', '내 영상', '{촬영본 설명 또는 파일}', '편집 도구: {캡컷 / 브루 / 프리미어}, 올릴 곳: {유튜브 / 쇼츠 / 릴스}, 길이: {1분}',
+       '편집 순서(단계별) + 각 단계에서 누를 메뉴 이름', '원본 파일은 지우지 말고 사본으로 작업할 것. 음악·글꼴·영상은 사용 허락된 것만 쓸 것',
+       [('YouTube 고객센터 — 업로드 권장 인코딩 설정', 'https://support.google.com/youtube/answer/1722171?hl=ko', '해상도·프레임 레이트·코덱 권장값'),
+        ('MDN — 웹 동영상 코덱 안내', 'https://developer.mozilla.org/ko/docs/Web/Media/Guides/Formats/Video_codecs', '코덱·컨테이너의 정의')]),
+    mk('work', '/work-tools/', '업무 도구 용어', '업무 도구 용어 — 엑셀·문서·메일 기능의 이름을 알면 AI가 대신 합니다',
+       '"첫 줄이 따라오게", "같은 이름끼리 합계"… 기능의 <b>정식 이름</b>을 알면 AI가 수식과 순서를 바로 알려 줍니다.',
+       '조건부 서식·피벗 테이블·XLOOKUP·메일 머지·변경 내용 추적까지 엑셀·문서·메일·협업 도구의 기능 이름을 쉬운 말로 찾고 AI 요청 문장을 복사합니다.',
+       '엑셀 용어, 구글 시트 기능, 피벗 테이블, 조건부 서식, 메일 머지, 업무 자동화 용어',
+       ['첫 줄이 따라오게', '같은 이름끼리 합계', '값에 따라 색칠', '이름만 바꿔 여러 장', '누가 고쳤는지'],
+       '사무 자동화에 밝은 업무 도우미', '내 파일', '{표·문서 설명 또는 첨부}', '쓰는 도구: {엑셀 / 구글 시트 / 한글 / 워드}, 내 수준: {초보}',
+       '따라 할 순서(메뉴 이름 포함) + 수식이 있으면 수식과 뜻풀이', '원본은 사본을 만든 뒤 작업할 것. 개인정보가 든 열은 가리고 예시 값으로 설명할 것',
+       [('Microsoft 지원 — Excel 도움말', 'https://support.microsoft.com/ko-kr/excel', '엑셀 기능과 함수의 공식 설명'),
+        ('Google 문서 편집기 고객센터', 'https://support.google.com/docs/?hl=ko', '구글 시트·문서·프레젠테이션 기능'),
+        ('Microsoft 지원 — Word 도움말', 'https://support.microsoft.com/ko-kr/word', '스타일·목차·메일 머지 등 문서 기능')]),
+    mk('vibe', '/vibe-coding/', '바이브 코딩 용어', '바이브 코딩 용어 — 코딩을 몰라도 AI와 대화로 만들 때 만나는 말',
+       '"올리다", "되돌리다", "빨간 글씨가 떴어요"… 개발 현장의 <b>정식 이름</b>을 알면 AI와 말이 통합니다.',
+       '프런트엔드·백엔드·API·깃·커밋·배포·환경 변수·에이전트·MCP까지 바이브 코딩에 필요한 용어를 쉬운 말로 찾고 AI 요청 문장을 복사합니다.',
+       '바이브 코딩 용어, 코딩 용어 사전, 깃 용어, 배포 뜻, API 뜻, AI 코딩 도구 용어, 클로드 코드 용어',
+       ['인터넷에 올리는', '이전으로 되돌리는', '빨간 글씨 오류', '비밀번호 같은 키', 'AI가 기억하는 범위'],
+       '비개발자를 돕는 시니어 개발자', '내 프로젝트', '{폴더 구조·오류 메시지·화면 캡처}', '쓰는 도구: {클로드 코드 / 코덱스 / 커서}, 내 수준: {코딩 처음}',
+       '쉬운 말 설명 → 바꾼 내용 → 내가 확인할 방법 3줄', '비밀값(키·비밀번호)은 화면에 적지 말 것. 지우거나 되돌리기 어려운 작업은 먼저 물어볼 것',
+       [('MDN Web Docs 용어 사전', 'https://developer.mozilla.org/ko/docs/Glossary', '웹 개발 용어의 표준 정의'),
+        ('Git 공식 문서 (Pro Git)', 'https://git-scm.com/book/ko/v2', '저장소·커밋·브랜치 등 깃 개념'),
+        ('GitHub Docs', 'https://docs.github.com/ko', '풀 리퀘스트·협업 용어'),
+        ('Model Context Protocol 소개', 'https://modelcontextprotocol.io/introduction', 'AI 도구 연결 규격(MCP)의 정의')]),
+    mk('app', '/app-features/', '프로그램 기능 용어', '프로그램 기능 용어 — "이런 기능 넣어 줘"를 정확한 이름으로',
+       '"지운 걸 되살리는 것", "문자로 본인 확인"… 기능의 <b>정식 이름</b>을 알면 앱 주문이 한 번에 통합니다.',
+       '회원 가입·소셜 로그인·임시 저장·검색 필터·푸시 알림·결제 연동·예약 달력·관리자 화면까지 앱·웹 서비스의 기능 이름을 쉬운 말로 찾고 AI 요청 문장을 복사합니다.',
+       '앱 기능 용어, 프로그램 기능 이름, CRUD 뜻, 소셜 로그인, 푸시 알림, 관리자 화면, 앱 기획 용어',
+       ['지운 걸 되살리는', '문자로 본인 확인', '쓰다 만 걸 저장', '조건으로 골라 보기', '관리자만 보는 화면'],
+       '서비스 기획자 겸 개발자', '내 서비스', '{만들려는 앱 설명 또는 화면 캡처}', '만드는 것: {예약 앱}, 쓰는 사람: {주 사용자}, 만드는 도구: {AI 코딩 도구}',
+       '기능 동작 순서(사용자 입장) → 필요한 화면 → 정해야 할 것 목록', '실제 결제·개인정보는 전문가 확인 전까지 테스트 데이터로만 다룰 것',
+       [('MDN — 웹 애플리케이션 학습', 'https://developer.mozilla.org/ko/docs/Learn', '웹 서비스 기능의 기본 개념'),
+        ('OWASP 치트 시트 — 인증', 'https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html', '로그인·비밀번호 기능의 안전 기준'),
+        ('개인정보보호위원회 개인정보 포털', 'https://www.privacy.go.kr/', '회원 정보 수집·보관 시 지킬 기준')]),
+    mk('style', '/design-styles/', '디자인 스타일', '디자인 스타일 — "이런 느낌"을 정확한 스타일 이름으로',
+       '"유리처럼 비치는", "옛날 잡지 같은"… 느낌의 <b>정식 이름</b>을 알면 AI가 원하는 분위기로 만들어 줍니다. 웹·PPT·카드뉴스·썸네일에 모두 씁니다.',
+       '미니멀·글래스모피즘·뉴브루탈리즘·레트로·벤토 그리드·아이소메트릭·파스텔까지 디자인 스타일 이름을 견본과 함께 찾고 AI 요청 문장을 복사합니다.',
+       '디자인 스타일 종류, 글래스모피즘, 뉴모피즘, 미니멀 디자인, 레트로 디자인, 벤토 그리드, 디자인 느낌 용어',
+       ['유리처럼 비치는', '옛날 느낌', '깔끔하고 여백 많은', '굵은 테두리와 원색', '입체처럼 보이는 그림'],
+       '아트 디렉터', '내 자료', '{로고·사진·참고 이미지}', '만드는 것: {카드뉴스 / PPT / 웹페이지}, 보는 사람: {주 독자}',
+       '색 3가지(코드 포함)·글꼴·모양 규칙을 먼저 제안 → 확인 뒤 적용', '글자와 배경의 명도 대비를 지키고, 본문 글자는 작게 하지 말 것',
+       [('Material Design 3', 'https://m3.material.io/', '공개 디자인 체계의 색·모양·움직임 규칙'),
+        ('Nielsen Norman Group — 디자인 유행 해설', 'https://www.nngroup.com/topic/visual-design/', '스타일별 사용성 장단점'),
+        ('WCAG 2.2', 'https://www.w3.org/TR/WCAG22/', '명도 대비 등 접근성 기준')], step2='견본으로 느낌 보기'),
+    mk('auto', '/automation/', '업무 자동화 패턴', '업무 자동화 패턴 — 반복 일을 "이 패턴으로 바꿔 줘"라고 말하기',
+       '"답이 오면 표에 쌓이게", "아침마다 알려 주게"… 자동화의 <b>패턴 이름</b>을 알면 AI가 순서와 도구를 설계해 줍니다.',
+       '트리거·액션·예약 실행·폼 응답 쌓기·맞춤 메일 발송·보고서 초안·사람 승인 단계까지 업무 자동화 패턴과 업종별 예시를 쉬운 말로 찾고 AI 요청 문장을 복사합니다.',
+       '업무 자동화 패턴, 자동화 용어, 트리거 액션, 노코드 자동화, 반복 업무 줄이기, 소상공인 자동화',
+       ['답이 오면 표에 쌓이게', '아침마다 알려 주게', '이름만 바꿔 보내기', '사진을 표로', '보내기 전 확인'],
+       '업무 자동화 설계자', '내 업무', '{지금 손으로 하는 순서 설명}', '쓰는 도구: {구글 시트 / 메일 / 메신저}, 빈도: {매일}, 내 수준: {초보}',
+       '흐름 그림(시작 조건 → 단계 → 결과) + 사람이 확인할 지점 + 시험해 볼 방법', '외부 발송·삭제·결제 전에는 반드시 사람 확인을 넣고, 개인정보는 가릴 것',
+       [('Google Apps Script 문서', 'https://developers.google.com/apps-script?hl=ko', '시트·메일·폼 자동화의 공식 안내'),
+        ('Microsoft Power Automate 문서', 'https://learn.microsoft.com/ko-kr/power-automate/', '트리거·액션·흐름의 정의'),
+        ('개인정보보호위원회 개인정보 포털', 'https://www.privacy.go.kr/', '자동 처리 시 개인정보 기준')], step2='패턴 그림으로 흐름 보기'),
+    mk('web3d', '/web-animation/', '웹 애니메이션·3D 용어', '웹 애니메이션·3D 용어 — 움직이고 입체적인 웹페이지를 주문하는 말',
+       '"스크롤하면 스르륵 올라오는", "마우스를 따라 기우는"… 효과의 <b>정식 이름</b>을 알면 AI가 코드로 만들어 줍니다.',
+       '스크롤 등장 효과·패럴랙스·호버·틸트 카드·마키·파티클 배경·로티·3D 모델·텍스처까지 웹 애니메이션과 3D 용어를 쉬운 말로 찾고 AI 요청 문장을 복사합니다.',
+       '웹 애니메이션 용어, 스크롤 애니메이션, 패럴랙스, 호버 효과, 로티, 3D 웹, WebGL 용어',
+       ['스크롤하면 올라오는', '마우스를 따라 기우는', '글자가 옆으로 흐르는', '반짝이는 배경', '돌려 보는 제품'],
+       '인터랙션 디자이너 겸 프런트엔드 개발자', '내 화면', '{지금 페이지 설명 또는 캡처}', '넣을 곳: {첫 화면}, 주로 쓰는 기기: {휴대폰 / PC}',
+       '바꾼 코드 + 효과가 보이는 조건 설명 2줄', '움직임 줄이기 설정에서는 효과를 끄고, 휴대폰에서 느려지지 않게 할 것',
+       [('MDN — CSS 애니메이션', 'https://developer.mozilla.org/ko/docs/Web/CSS/CSS_animations/Using_CSS_animations', '키프레임·전환의 표준 용어'),
+        ('MDN — WebGL', 'https://developer.mozilla.org/ko/docs/Web/API/WebGL_API', '웹 3D 그래픽의 기본 개념'),
+        ('web.dev — 애니메이션 성능', 'https://web.dev/articles/animations-guide?hl=ko', '부드러운 움직임을 위한 성능 기준'),
+        ('WCAG 2.2 — 2.3.3 Animation from Interactions', 'https://www.w3.org/TR/WCAG22/#animation-from-interactions', '움직임 줄이기 설정을 존중하는 기준')], step2='움직이는 견본 보기'),
 ]
 
 # 분류 칩 색 — 같은 분류는 같은 색(연한 바탕 + 진한 글자). 네 가지를 돌려 쓴다.
@@ -356,7 +442,10 @@ def card(t, pg, demos, tone, cat_name, starters):
 
 def build(pg):
     data = importlib.import_module(pg['data'])
-    dmod = importlib.import_module(pg['demos']) if pg.get('demos') else None
+    try:
+        dmod = importlib.import_module(pg['demos']) if pg.get('demos') else None
+    except ModuleNotFoundError:
+        dmod = None
     demos = dmod.DEMOS if dmod else {}
     terms = data.terms()
     unknown = set(demos) - {t['slug'] for t in terms}
@@ -374,7 +463,7 @@ def build(pg):
 
     steps = ('<ol class="gl-steps"><li><b>1</b>쉬운 말로 찾기</li><li><b>2</b>%s</li>'
              '<li><b>3</b>요청 문장 복사해 내 AI에 붙여 넣기</li><li class="free">무료 · 로그인 없음</li></ol>' % pg.get('step2', '견본 눌러 보기'))
-    body = sp.phead(pg['eyebrow'], esc(pg['h1']), pg['dek'], [(pg['crumb'], pg['path'])], extra=steps)
+    body = sp.phead(pg['eyebrow'], esc(pg['h1']), pg['dek'], [('AI 자료실', '/library/'), (pg['crumb'], pg['path'])], extra=steps)
 
     chips = ['<button type="button" data-cat="all" aria-pressed="true">전체<small>%d</small></button>' % len(terms),
              '<button type="button" data-cat="star" aria-pressed="false">처음이라면 이것부터<small>%d</small></button>' % len(data.STARTERS)]
@@ -433,7 +522,7 @@ def build(pg):
     <div class="endcap">
       <h2>용어를 알았다면, 이제 프롬프트로 만들어 볼 차례입니다</h2>
       <p>업무별로 바로 복사해 쓰는 AI 프롬프트 173장과, 문제 정의부터 자산화까지 이어 주는 PK-PDCA 가이드·워크북이 준비돼 있습니다.</p>
-      <p class="alt"><a class="btn btn-gold" href="https://prompt.socialnbiz.com/" target="_blank" rel="noopener">AI 프롬프트 173장 보기</a> &nbsp; <a href="https://bridge.socialnbiz.com/resources" target="_blank" rel="noopener">가이드·워크북 자료실 ↗</a> &nbsp; <a href="/institutions/">기관 교육 의뢰</a></p>
+      <p class="alt"><a class="btn btn-gold" href="https://prompt.socialnbiz.com/" target="_blank" rel="noopener">AI 프롬프트 173장 보기</a> &nbsp; <a href="/library/">다른 용어 사전 보기</a> &nbsp; <a href="/prompt-builder/">프롬프트 조립기</a> &nbsp; <a href="/institutions/">기관 교육 의뢰</a></p>
     </div>
     <div class="gl-toast" id="gltoast" role="status" aria-live="polite"></div>
 '''
@@ -445,5 +534,9 @@ def build(pg):
 
 if __name__ == '__main__':
     for pg in PAGES:
-        (path, size), n, d = build(pg)
+        try:
+            (path, size), n, d = build(pg)
+        except ModuleNotFoundError as e:
+            print('건너뜀(데이터 없음):', pg['path'], e.name)
+            continue
         print(f'{path:32s} {size/1024:7.1f} KB  용어 {n} · 견본 {d}')

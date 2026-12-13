@@ -51,8 +51,10 @@ LIBRARY = [
     ('/practice/', '수강생 실습 자료 (잠금)', 'practice', False),
     (BRIDGE_START, '3분 실습 체크리스트', '', True),
     (BRIDGE_RES, '가이드·워크북·피클 사례', '', True),
+    ('/library/', '용어 사전 9종 — 전체 보기', 'library', False),
     ('/ux-ui/', 'UX/UI 디자인 용어', 'ux-ui', False),
     ('/motion/', '모션 그래픽', 'motion', False),
+    ('/prompt-builder/', '프롬프트 조립기 10종', 'prompt-builder', False),
     ('/#free', '무료 자료 받기 — 이메일 한 칸', ''),
 ]
 REQUEST = [
@@ -74,7 +76,7 @@ INTRO = [
     (BRIDGE, '무료 AI 도구(PK-PDCA)', '', True),
 ]
 
-CURRENT_KEYS = {'institutions', 'books', 'columns', 'clients', 'articles', 'practice', 'newsletter', 'thanks', 'ux-ui', 'motion'}
+CURRENT_KEYS = {'institutions', 'books', 'columns', 'clients', 'articles', 'practice', 'newsletter', 'thanks', 'ux-ui', 'motion', 'library', 'prompt-builder', 'video-edit', 'work-tools', 'vibe-coding', 'app-features', 'design-styles', 'automation', 'web-animation'}
 
 
 def _link(href, label, cur=False, cls='', ident='', extra=''):

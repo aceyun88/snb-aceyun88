@@ -36,6 +36,15 @@ PAGES = [
     ('thanks/index.html', 'thanks'),
     ('ux-ui/index.html', 'ux-ui'),
     ('motion/index.html', 'motion'),
+    ('library/index.html', 'library'),
+    ('prompt-builder/index.html', 'prompt-builder'),
+    ('video-edit/index.html', 'video-edit'),
+    ('work-tools/index.html', 'work-tools'),
+    ('vibe-coding/index.html', 'vibe-coding'),
+    ('app-features/index.html', 'app-features'),
+    ('design-styles/index.html', 'design-styles'),
+    ('automation/index.html', 'automation'),
+    ('web-animation/index.html', 'web-animation'),
 ]
 
 # AI 뉴스레터(/newsletter/) — build-blog.py 가 만드는 목록·호수·상세 페이지도 같은 메뉴를 쓴다
