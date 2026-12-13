@@ -49,6 +49,9 @@ def check(path):
         errs.append(f'중복 id: {dups}')
     # 금지 표기
     for bad in ['30여 년', '30년', '60여 종', 'ICT 16년', '운성임', 'navr.com', 'CTA']:
+        # 용어 사전(/ux-ui/)은 'CTA'라는 말 자체를 풀이하는 페이지라 예외
+        if bad == 'CTA' and path.replace(os.sep, '/').endswith('ux-ui/index.html'):
+            continue
         if bad in src:
             errs.append(f'금지 표기 발견: {bad}')
     # 참조 파일

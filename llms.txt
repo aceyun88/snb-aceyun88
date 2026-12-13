@@ -12,6 +12,7 @@
   - [AI 질문법 — 같은 AI인데 결과가 다른 이유, 메타인지 4칸과 질문 3문장](https://socialnbiz.com/articles/ai-question-method/)
 - [PK-PDCA 브릿지](https://bridge.socialnbiz.com/): AI 문제 해결 워크북·가이드·프롬프트 모음집 플랫폼.
 - [AI 프롬프트 173장](https://prompt.socialnbiz.com/): 복사해서 쓰는 업무별 프롬프트 173장. 웹에서 바로 쓰고, 한 파일(PDF·TXT)로는 [무료 자료 받기](https://socialnbiz.com/#free)에서 이메일 한 칸으로 받습니다.
+- [UX/UI 디자인 용어 사전](https://socialnbiz.com/ux-ui/): 히어로 섹션·CTA·모달·토스트·아코디언·반응형 등 UX/UI 용어를 쉬운 말로 찾고, 눌러 보는 견본과 AI에게 붙여 넣는 요청 문장(쉽게 말하기·구조화해서 요청하기)을 함께 제공. 무료, 로그인 없음.
 - [강의 신청](https://socialnbiz.com/#apply): 출강 요청 양식, 전화 010-2777-5004, 이메일 aceyun88@gmail.com.
 
 ## 정적 페이지 (검색 봇용)
