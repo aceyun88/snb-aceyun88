@@ -1,10 +1,323 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "items": [
+  {
+   "title": "[윤성임 AI 리터러시] EBS AI이솦 , 무료 AI 교실은 열렸는데, 왜 아직 아무도 앉지 않는가",
+   "date": "2026-12-14",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406121",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/406121_328257_043.png"
+  },
+  {
+   "title": "[SVAIFF KOREA 2026] 두 반쪽이 하나의 달이 될 때, AI 창작 시대의 좌표",
+   "date": "2026-12-14",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406634",
+   "source": "파이낸스투데이",
+   "series": "SVAIFF KOREA 2026",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/406634_328537_2928.jpg"
+  },
+  {
+   "title": "[AI융합비즈마케팅] 소셜앤비즈 윤성임 대표, 공주시 평생학습관 공주시민대학 AI 활용 교육 5차시까지 순항, 동네 가게 전단부터 홍보 영상까지 시민이 직접",
+   "date": "2026-12-14",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02030000&gisa_idx=82284&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "메가라이브 콘솔 하나로 강의실이 방송이 되다, 국립목포대 6차산업홍보매니저 과정",
+   "date": "2026-12-14",
+   "url": "https://koreaiin.com/news/1000776",
+   "source": "한국IT산업뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "[한국IT산업뉴스 인물인터뷰] 윤성임 국립목포대 담양캠퍼스 교수, 장흥 고향과 서울-담양 오가며 AI로 농수산업 인재 키운다",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/1000133",
+   "source": "한국IT산업뉴스",
+   "series": "현장 인터뷰"
+  },
+  {
+   "title": "[윤성임 AI활용법] 전화·카카오톡·TV로 갈라진 무료 AI, 모두의 AI 3종 접점 비교 - 에이닷올은 전화, 톡톡박사는 카톡, 이음큐브는 TV",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/1000075",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 제미나이 받아쓰기, 8시간 녹음을 한 번에 읽는다 - 일괄·실시간·제품 내장 세 층과 37% 내린 값",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/1000007",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 홈택스 AI 검색은 답까지 만든다, 키워드 검색과 무엇이 다른가 - 의도 파악·음성 질문·요약 답변·개인 맞춤 네 층",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/999937",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 글쓰기 AI 직원, 트렌드부터 임시저장까지 잇는다 - 발행은 열쇠와 화면 두 갈래, 국내 세 플랫폼은 아직 닫혀 있다",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/999879",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 컴퓨터 유즈는 화면을 읽고 손을 쓴다, 스마트폰 유즈는 연결 조건이 절반 - 접근성 트리부터 아이폰 미러링과 휴대폰 화면까지",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/999859",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] GPT-6.3 아스트라, 영상과 소리를 한 번에 읽는다 - 받아쓰기·요약·편집 3단계가 한 번으로",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/999830",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 뮤즈·닷츠·피클 국내 연동 대조, 연결되는 앱과 막힌 문이 실력을 가른다",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/999785",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 메타 뮤즈, KTX 예매는 왜 막혔나 … 코레일·쿠팡·네이버 세 겹 빗장",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/999724",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 구글 나노바나나3 실무 활용, 그림을 레이어로 쪼개 투명 배경과 SVG로 다시 쓴다",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/999567",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] AI 비서 3종 비교, 클로드 듀엣·메타 뮤즈·피클 잘하는 일과 가격 한눈에",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/999476",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] EBS AI 사피엔스 5부 정리, AGI·공부·일자리·관계·통제 「지금 할 일은 세 가지」",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/999381",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 소셜앤비즈 윤성임 대표, 농업 AI 실증 12건 정리 「기술보다 현장 연결이 관건」",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/999380",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 로컬 PC 중심 vs 클라우드 가상컴퓨터 에이전트, AI 비서 구조의 전환점",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/998881",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 소셜앤비즈 윤성임 대표, 클로드 듀엣과 제미나이 에이전트 시대, 1인 사업자가 챙길 세 가지",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/998879",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] EBS AI이솦 400편, DDP 축제, AI디지털배움터 - 시니어 무료 AI 교육 3갈래 열려",
+   "date": "2026-12-13",
+   "url": "https://koreaiin.com/news/998877",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "실행형 AI의 조건 — 비철금속협회 특강의 3단 구조, AI강사코치 윤성임",
+   "date": "2026-12-13",
+   "url": "https://aceyun88.tistory.com/35",
+   "source": "티스토리",
+   "series": "강의 후기"
+  },
+  {
+   "title": "한국평생교육진흥원, '명강사 리더십 캠프' 에서 피클로 강의안 만들기 8단계, 시니어 강사 AI활용 PPT 실전, AI융합강사코치 윤성임",
+   "date": "2026-12-13",
+   "url": "https://aceyun88.tistory.com/33",
+   "source": "티스토리",
+   "series": "강의 후기"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 월 200달러 시대 AI 비서 4강 전쟁, 어디에 구독 투자해야 하나, 구독 판단은 '남는 자산이 있는가'이다",
+   "date": "2026-12-12",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406133",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/406133_328262_637_v150.jpg"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 3년 뒤 세상, 소상공인은 무엇을 준비할까 · EBS AI 사피엔스 5부가 남긴 세 가지",
+   "date": "2026-12-12",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82064&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI리터러시 칼럼] 채팅창을 나온 AI, 1인 지식 사업자에게 남는 것",
+   "date": "2026-12-11",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406128",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/406128_328258_321_v150.jpg"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 맥미니 대신 월 40달러 AI 비서 조합 · 소상공인·1인 기업 실속 선택법",
+   "date": "2026-12-11",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82054&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 클로드 듀엣과 제미나이 에이전트, 1인 사업자는 요금제보다 이 세 줄을 챙기세요",
+   "date": "2026-12-11",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82044&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 무료 AI 교육 세 갈래 열렸다 · 시니어도 ChatGPT·클로드 배운다",
+   "date": "2026-12-11",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82034&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 농사도 장사입니다, 시세 조사 387시간 줄인 AI 실증 3건",
+   "date": "2026-12-11",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82024&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "소셜앤비즈 윤성임 대표, AI 티 없애는 클로드 디자인 스킬 3가지, 가게 홈페이지에 무료로 붙이는 법",
+   "date": "2026-12-11",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82014&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "소셜앤비즈 윤성임, 국립목포대 'AI활용 6차산업홍보실무' 한학기 수업 진행",
+   "date": "2026-12-10",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=403909",
+   "source": "파이낸스투데이",
+   "series": "기사",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/403909_327032_3850_v150.jpg"
+  },
+  {
+   "title": "소셜앤비즈 윤성임 대표, AI 티 없애는 클로드 디자인 스킬 3가지 정리",
+   "date": "2026-12-10",
+   "url": "https://koreaiin.com/news/997919",
+   "source": "한국IT산업뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "작은도서관 홍보를 시스템으로 만드는 5단계: 도구보다 순서가 먼저인 이유",
+   "date": "2026-12-10",
+   "url": "https://aceyun88.tistory.com/29",
+   "source": "티스토리",
+   "series": "강의 후기"
+  },
+  {
+   "title": "소셜앤비즈 윤성임, 동북아공동체ICT포럼 AI 에이전트 특강 성료",
+   "date": "2026-12-09",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=403027",
+   "source": "파이낸스투데이",
+   "series": "기사",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/403027_326659_5957_v150.jpg"
+  },
+  {
+   "title": "[윤성임 AI 리터러시] AI 비서끼리 통화해 약속을 잡는 시대, 기업이 먼저 정할 것",
+   "date": "2026-12-08",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=403110",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/403110_326712_5042_v150.jpg"
+  },
+  {
+   "title": "소셜앤비즈 윤성임 대표, 가톨릭관동대학교 AI 활용 특강 성료",
+   "date": "2026-12-08",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=403024",
+   "source": "파이낸스투데이",
+   "series": "기사",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/403024_326662_5540_v150.jpg"
+  },
   {
    "title": "가톨릭관동대학교, 윤성임 박사 초청 AI 활용 특강… 생성형 AI부터 영상·음악 기획까지",
    "date": "2026-12-07",
    "url": "https://koreaiin.com/news/989358",
+   "source": "한국IT산업뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "[윤성임 AI 리터러시] 말로 만든 앱이 내 컴퓨터에 설치되는 시대, 클로드 앱스의 조건",
+   "date": "2026-12-07",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=403550",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/403550_326926_333_v150.jpg"
+  },
+  {
+   "title": "소셜앤비즈 윤성임 대표, 원주시농업기술센터에서 원주농업대학 총동문회 AI 농산물 홍보 6시간 특강 성료",
+   "date": "2026-12-07",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=403036",
+   "source": "파이낸스투데이",
+   "series": "기사",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/403036_326663_2157_v150.jpg"
+  },
+  {
+   "title": "소셜앤비즈 윤성임, 한국평생교육진흥원 주최 명강사 리더십 캠프서 'AI로 강의안 만드는 8단계' 시연",
+   "date": "2026-12-07",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=403908",
+   "source": "파이낸스투데이",
+   "series": "기사",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/403908_327127_465_v150.jpg"
+  },
+  {
+   "title": "소셜앤비즈 윤성임, 한국비철금속협회 회원사 대상 「AI에이전트로 바꾸는 업무 현장 '생성형AI를 넘어 실행형 AI로'」특강 성료",
+   "date": "2026-12-07",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=403910",
+   "source": "파이낸스투데이",
+   "series": "기사",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/403910_327033_4544_v150.jpg"
+  },
+  {
+   "title": "소셜앤비즈 윤성임 대표, 한국비철금속협회 특강, LME 시세부터 바이어 견적까지…AI에 맡기는 법",
+   "date": "2026-12-07",
+   "url": "https://koreaiin.com/news/993491",
+   "source": "한국IT산업뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "소셜앤비즈 윤성임 대표, 국립목포대학교 「AI활용 6차산업홍보실무」수업 사례, 농산물 홍보, AI로 문장부터 30초 영상까지…",
+   "date": "2026-12-07",
+   "url": "https://koreaiin.com/news/993488",
+   "source": "한국IT산업뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "소셜앤비즈 윤성임 대표, 한국평생교육진흥원 [명강사 리더십 캠프] 특강 성료, 1인 강사도 AI로 강의안 완성…'PPT 만드는 밤' 줄이는 8단계",
+   "date": "2026-12-07",
+   "url": "https://koreaiin.com/news/993486",
    "source": "한국IT산업뉴스",
    "series": "기사"
   },
@@ -30,11 +343,32 @@
    "series": "강의 후기"
   },
   {
+   "title": "소셜앤비즈 윤성임 대표, 한국비철금속협회 특강, LME 시세부터 바이어 견적까지…AI에 맡기는 법",
+   "date": "2026-12-06",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=01010000&gisa_idx=81724&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "기사"
+  },
+  {
    "title": "농사는 그대로, 홍보는 AI로 — 원주농업대학 6시간 수업 성료, AI강사 윤성임",
    "date": "2026-12-05",
    "url": "https://blog.naver.com/aceyun88/224505468244",
    "source": "네이버 블로그",
    "series": "강의 후기"
+  },
+  {
+   "title": "소셜앤비즈 윤성임 대표, 국립목포대학교 「AI활용 6차산업홍보실무」수업 사례, 농산물 홍보, AI로 문장부터 30초 영상까지…",
+   "date": "2026-12-05",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=01010000&gisa_idx=81714&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "소셜앤비즈 윤성임 대표, 한국평생교육진흥원 [명강사 리더십 캠프] 특강 성료, 1인 강사도 AI로 강의안 완성…'PPT 만드는 밤' 줄이는 8단계",
+   "date": "2026-12-05",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=01010000&gisa_idx=81704&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "기사"
   },
   {
    "title": "[윤성임 AI융합비즈마케팅] 앱스토어 없이 내 가게 앱을 만드는 시대, 사장이 먼저 정할 세 가지",
@@ -87,21 +421,21 @@
    "series": "AI융합비즈마케팅 칼럼"
   },
   {
-   "title": "소셜앤비즈 윤성임, 동북아공동체ICT포럼에서 'AI 비서에게 일 맡기는 법' 특강",
+   "title": "소셜앤비즈 윤성임 대표, 동북아공동체ICT포럼에서 'AI 비서에게 일 맡기는 법' 특강",
    "date": "2026-12-03",
    "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=01010000&gisa_idx=81484&date_y=0&date_m=0",
    "source": "소상공인뉴스",
    "series": "기사"
   },
   {
-   "title": "소셜앤비즈 윤성임, 가톨릭관동대학교에서 'AI로 문서·이미지·영상 만들기' 특강",
+   "title": "소셜앤비즈 윤성임 대표, 가톨릭관동대학교에서 'AI로 문서·이미지·영상 만들기' 특강",
    "date": "2026-12-03",
    "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=01010000&gisa_idx=81474&date_y=0&date_m=0",
    "source": "소상공인뉴스",
    "series": "기사"
   },
   {
-   "title": "소셜앤비즈 윤성임, '휴대폰 하나로 행사 홍보' AI 실습 교육 성료",
+   "title": "소셜앤비즈 윤성임 대표, '휴대폰 하나로 행사 홍보' AI 실습 교육 성료",
    "date": "2026-12-03",
    "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=01010000&gisa_idx=81464&date_y=0&date_m=0",
    "source": "소상공인뉴스",
@@ -122,7 +456,7 @@
    "series": "AI 리터러시 칼럼"
   },
   {
-   "title": "원주농업대학 총동문회, 스마트폰 AI로 농산물 홍보 배우다…6시간 특강 성료",
+   "title": "소셜앤비즈 윤성임 대표, 원주농업대학 총동문회, 스마트폰 AI로 농산물 홍보 배우다…6시간 특강 성료",
    "date": "2026-12-03",
    "url": "https://koreaiin.com/news/989429",
    "source": "한국IT산업뉴스",

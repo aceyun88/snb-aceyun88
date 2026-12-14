@@ -1,6 +1,846 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "posts": [
+  {
+   "date": "2026-12-14",
+   "label": "2026년 12월 2주",
+   "title": "이스트소프트, '알비서' 베타 출시...AI 비서 경쟁 가세",
+   "count": 39,
+   "topics": [
+    {
+     "key": "agent",
+     "name": "AI 에이전트·자동화",
+     "count": 16,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "이스트소프트, '알비서' 베타 출시...AI 비서 경쟁 가세",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218404",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-14",
+       "desc": "이스트소프트가 AI 비서 출시대열에 합류했다. 이스트소프트(대표 정상원)는 설치형 AI 에이전트 '알비서' 베타 버전을 출시했다고 14일 밝혔다.주요 기능은 ▲자료 조사·문서 작성 ▲내장 브라우저 기반 웹 검색·쇼핑·여행 예약 ▲화면 캡처 기반 작업 ▲대화 맥락 기반 후속 작업 ▲첨부파일 지식백과 정리 ▲반복 업무 자동화 등이다.PC와 웹을 오가며, 업무와",
+       "desc_en": ""
+      },
+      {
+       "platform": "구글 · 제미나이",
+       "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MODFXWmZ3Y2RhQlJJdmJZVzNibW9TSmFQS3dQZTc2Z0VCaWQ3dm9uWjlRZE9EZ2VkbTZRLUdtQ2RVcTc4emxvU0dHTmZvRG1UWV9HV05KbHU0dDJEZ2U1ZkozNGsxOGVXamc?oc=5",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-10",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "구글 · 제미나이",
+       "title": "구글도 AI에이전트 본격화…'제미나이 에이전트'·'미니' 출시",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzQmZEVlRpRGNUaVRNUjhzQ2FiLVpBUXFaaUFobERGMXBrMDhDT1lGUlcyd3piT1ZvR2R3amlKdmRFT3hEbVJMTVFMRzhjOFdIVGQxTVJrVVJZRDjSAWBBVV95cUxOOVYxQlBGUkZhVUNtWXVBQXo1cUJiaWJIaFJadnR5cVZaeHBfYTZiNVlPNnVUMkV2X3ZXcmpHSGZVTlZSYU5UYkRKTC1EbEtrdjRWc0ZfNFJTTnhLYThJUTU?oc=5",
+       "source": "연합뉴스",
+       "note": "",
+       "at": "2026-12-10",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "hindsightai/hindsight",
+       "url": "https://github.com/hindsightai/hindsight",
+       "source": "Python",
+       "note": "7,709 stars (이번 주)",
+       "at": "",
+       "desc": "Hindsight: 학습하는 상담원 메모리",
+       "desc_en": "Hindsight: Agent Memory That Learns"
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "tt-a1i/archify",
+       "url": "https://github.com/tt-a1i/archify",
+       "source": "JavaScript",
+       "note": "5,253 stars (이번 주)",
+       "at": "",
+       "desc": "어떤 아이디어, 계획 또는 코드베이스든 대화형 다이어그램이나 한 페이지 분량의 답변으로 전환하세요. 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 단계별 안내를 제공합니다. Claude Code, Codex, Cursor 등을 위한 에이전트 스킬.",
+       "desc_en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "RinDig/icm-architect",
+       "url": "https://github.com/RinDig/icm-architect",
+       "source": "Python",
+       "note": "5,251 stars (이번 주)",
+       "at": "",
+       "desc": "에이전트 스킬: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 ICM 작업 공간으로 재구성합니다.",
+       "desc_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "langbot-app/LangBot",
+       "url": "https://github.com/langbot-app/LangBot",
+       "source": "Python",
+       "note": "4,981 stars (이번 주)",
+       "at": "",
+       "desc": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇, 예: ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, Silicon과 통합",
+       "desc_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "VoltAgent/awesome-design-md",
+       "url": "https://github.com/VoltAgent/awesome-design-md",
+       "source": "GitHub",
+       "note": "4,664 stars (이번 주)",
+       "at": "",
+       "desc": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
+       "desc_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "AI로 진짜 픽셀 아트 게임을 만드는 방법",
+       "url": "https://news.hada.io/topic?id=38818",
+       "source": "GeekNews",
+       "note": "28 points",
+       "at": "2026-12-12",
+       "desc": "AI 픽셀 게임의 품질을 높이려면 ‘픽셀 아트풍’이라는 주문보다 격자, 색상, 조명, 움직임의 일관된 규칙 이 필요함. 다만 규칙만으로 아름다운 게임이 보장되지는 않으며, 구도와 소재, 안목도 중요함 이미지 모델은 실제 격자 없이 픽셀 모양만 흉내 내고, 코딩 에이전트는 비정수 확대와 회전, 투명도 효과로 픽셀 크기와 팔레트의 일관성 을 깨뜨리기 쉬움 하나의 논리 해상도에서 그린 뒤…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+       "url": "https://news.hada.io/topic?id=38837",
+       "source": "GeekNews",
+       "note": "19 points",
+       "at": "2026-12-12",
+       "desc": "모바일 앱, 웹앱, 웹사이트 에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬 Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 지원 실행 중인 앱을 열 수 있으면 화면과 동작을 먼저 확인하고, 코드에서 발견한 문제는 파일과 줄 번호를 표시 앱이 이미 쓰고 있는 디자인 기준을 유지 하며 수정.…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "작게 잡은 목표가 에이전트의 병목이다",
+       "url": "https://news.hada.io/topic?id=38781",
+       "source": "GeekNews",
+       "note": "15 points",
+       "at": "2026-12-11",
+       "desc": "에이전트에 작은 일만 맡기면 어디까지 해낼 수 있는지 알기 어려움 . 사람과 모델 모두의 능력 추정을 넘어, 검증 가능한 더 큰 목표를 시도 할 필요가 있음 목표는 단순한 생산량 10배가 아니라 검증된 생산량 10배 로 늘리 는 것. 제대로 동작하는지 확인하고, 출시할 가치가 있는지 판단해, 기준에 못 미치는 결과는 버릴수 있어야 함 구현 비용이 낮아지면 같은 계획을 빠르게 실행하는 데…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
+       "url": "https://news.hada.io/topic?id=38955",
+       "source": "GeekNews",
+       "note": "13 points",
+       "at": "2026-12-14",
+       "desc": "AI 코딩 에이전트를 적극 활용하는 Thoughtworks 개발자 26명을 인터뷰한 결과, 전원이 기존 테스트를 그다지 신뢰하지 않는다 고 답함 AI가 새 기능을 추가하면서 기존 코드와 테스트를 함께 수정하면, 처음에 사람이 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워짐 AI가 구현을 맡을수록 개발자는 원하는 동작을 정의하는 고객에 가까워지므로, 인수 테스트를 사람과…",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "RSCode - AI 에이전트가 Rust로 재구현한 VS Code",
+       "url": "https://news.hada.io/topic?id=38917",
+       "source": "GeekNews",
+       "note": "10 points",
+       "at": "2026-12-14",
+       "desc": "VS Code의 워크벤치, 편집기, 서비스를 Rust와 GPUI 기반 네이티브 앱 으로 재구현하고 기존 UI, 단축키, 설정과 확장 API를 유지함 기존 VS Code 확장 프로그램은 Bun에서 구동하는 VS Code 자체 확장 호스트 를 통해 수정 없이 실행할 수 있으며, Open VSX에서 설치 가능 자체 벤치마크에서 파일 21,627개가 포함된 VS Code 소스 폴더를 열었을 때…",
+       "desc_en": ""
+      },
+      {
+       "platform": "네이버 · 국내 AI",
+       "title": "네이버 AI 에이전트 이름은 '버드'…이르면 다음 주 출격",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFVl9JV1dHU1htazNKOF9FWFlqY2JOTjdWOHFRWEdFbTdQRkxpVldyMXhldmZTUC1tV0tEcjRTcEcxNXlZeTRwOVc2VXY5QQ?oc=5",
+       "source": "전자신문",
+       "note": "",
+       "at": "2026-12-11",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI 에이전트·자동화",
+       "title": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLOWVaWXVfcnN0YW1fVzRLbEo2QXZPT2dzUmVZX0piUkN0a0pUQ2ZSTVQ2WmFPeUpMOHZLeHBRNmNkOXJ5cHlaVmlUTHBTUQ?oc=5",
+       "source": "전자신문",
+       "note": "",
+       "at": "2026-12-13",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI 에이전트·자동화",
+       "title": "오픈AI·MS·엔비디아, AI에이전트간 데이터 호환 연합",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYZWNYTjhLeDZOa2VoQ25zU2VjRmx0SnhMUW1Nd3dka2kwWkNxb2R1M0l2ZGpuRDhHV09tbXotbDZlN0QzdWVCMkhJa2hSN2RKLThzZS1pMnYwdEnSAWBBVV95cUxNVm9xNl9qX291QzRxRUkxajBoRXkxdjlTTG0xQkFKejVSZjJmSHI3a1pDSjd2VURpdjhieEdad2tHdGtySTRkZWN0anROUXFEM0x1NFpMc1R4d01ZMk5PNi0?oc=5",
+       "source": "연합뉴스",
+       "note": "",
+       "at": "2026-12-08",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "image",
+     "name": "이미지·영상·음성 생성",
+     "count": 3,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "블랙 포레스트 랩스, '플럭스 3.1 비디오' 공개...영상 합성 평가 1위",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218438",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-15",
+       "desc": "이미지 생성 AI로 주목받은 블랙 포레스트 랩스가 여러 장의 이미지와 동영상, 오디오를 조합해 영상을 제작하는 AI 모델을 공개했다. 인물과 제품의 특징을 유지하는 능력을 강화해 다중 참조 영상 생성 평가에서 1위를 차지했으며, 생성 속도를 높이고 가격도 낮췄다.블랙 포레스트 랩스는 9일(현지시간) 공식 블로그를 통해 동영상 생성 모델 '플럭스 3.1 비디",
+       "desc_en": ""
+      },
+      {
+       "platform": "이미지·영상 생성",
+       "title": "구글, 이미지 AI '나노 바나나3' 공개…생성 넘어 전문 편집까지",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CbjJRQ25QRW8yX0p4b2dxS1VtU08zNjhrdGRkN0diLWpvWWdzSm1xTE9vSFNidHp1MjRRXzUtYlJNR0hYR25RNHQwUklmdVBYNTV6YmRxdjg3NG_SAWBBVV95cUxPOUNkVHFIYXlWdTdyeEpYa0o5UnU2SVRUSHB3Y01nWDUtd1VDTG9HRWczSmttYWJ1X1dhWjBMQi1EQjBaX0ppOVk5UXN4Z2FQV3pZbllHQzA1bFZPM0ZQRG4?oc=5",
+       "source": "연합뉴스",
+       "note": "",
+       "at": "2026-12-09",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "이미지·영상 생성",
+       "title": "이미지 속 원하는 부분만 바꾸고 나머지는 그대로…구글, 차세대 이미지 AI ‘나노 바나나 3’ 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YUzAxUGNqbFVkZUNiOE5vem92X3doVVhkcld0cURjTHNsSzBlMHFRZGFGLU9sNG9vajZNdHgxVlJmSDRoSTFlN1hYNFdXSGlaelV0TVV2MUcyQmZMRTlBX1NtVjdteTQ?oc=5",
+       "source": "인공지능신문",
+       "note": "",
+       "at": "2026-12-09",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "claude",
+     "name": "클로드·앤트로픽",
+     "count": 3,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218442",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-15",
+       "desc": "다리오 아모데이 앤트로픽 CEO가 지금까지 개발한 AI 모델 중 출시하기에 너무 위험하다고 판단한 모델은 없다고 밝혔다. 또 엔비디아와 메타 등 주요 기술 기업의 경영진들이 AI의 예측 불가능성과 위험성을 제대로 이해하지 못하고 있다고 비판했다.아모데이 CEO는 13일(현지시간) 방송된 미국 CBS의 시사 프로그램 '60분(60 Minutes)'에 출연해 ",
+       "desc_en": ""
+      },
+      {
+       "platform": "앤트로픽 · 클로드",
+       "title": "앤트로픽, 업무용 AI '클로드 듀엣' 한국 출시",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbzIwZWwtRHhGYmR0YVg3RnR2bEl6SDROazljT0hrQi1XbUhreGo5MFJCSmhEY0w3U1YzSUxKZFhOWWVPT0J0NEQwc0RuZ1haNWg5YjFYOGZuSk3SAWBBVV95cUxQTC1nYU9CYkw4Z0ZUZjEtaXFaR2RMQWVMb25FeTA4Tks5TW1wZUw3SWx4WGk4ZlFjV3F3QlVDN3dEYURZQVJPS25LR215d1lsLUFBNTZHeFpJZERNR0RCejE?oc=5",
+       "source": "연합뉴스",
+       "note": "",
+       "at": "2026-12-11",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "앤트로픽 · 클로드",
+       "title": "카르파시, '클로드'로 7시간 만에 미국 데이터 지도 제작",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pZzVodkxXeTladzhtWmF1Xy1mY1JMQVBZT2NETWlxcVd2X20zUUJ1N3V4UHJYMWR0ZzZJeXV3YXRsdmFEdy1fUzMtOWl4eW50UW5GMXo1STJNWGNCS2EyN2I3STBiUVNLY2c?oc=5",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-08",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "search",
+     "name": "AI 검색·퍼플렉시티",
+     "count": 3,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "보편적 AI 서비스의 시대, '모두의 AI' 15일 정식 출격",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218421",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-15",
+       "desc": "보편적 대국민 AI 서비스를 표방하며 정부와 민간사업자가 함께 추진하는 '모두의 AI'(약칭 모두아이) 서비스가 15일 공식 출범한다.이날부터 스마트폰 애플리케이션, PC웹은 물론이고 전화와 문자, 메신저, TV 등 다양한 채널을 통해 AI를 활용하고, 각종 공공 서비스에서 생활 서비스의 정보검색, 예약, 신청 등 다양한 기능을 이용할 수 있게 된다.과학기",
+       "desc_en": ""
+      },
+      {
+       "platform": "퍼플렉시티 · AI 검색",
+       "title": "AI 검색 광고 시장 내년 229억달러 전망…1년 만에 2.3배 성장",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sMWVfbEF0bkRzTlpzTXVHdkJ2Z1o1Q1ZBN2pEcmFrQjNBc0NsU3lLRHQyRng3NjBhWXh6RkUtYmIta3BhQVl6ZjBhQy0zRUNqeFhlTkpvanRaRXZ0MHBMTC0yYTNKSjNMNmc?oc=5",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-08",
+       "desc": "",
+       "desc_en": ""
+      },
+      {
+       "platform": "퍼플렉시티 · AI 검색",
+       "title": "이노션, AI 검색 최적화 조직 신설…매출에 본격 반영",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fSWZ6bV9sN3Q5Sl9kd2IxNHpOQzM3ekowdVo2Y2NEZFFLc0ZwNzJjYVFiRDd3RnE1cTNGUDcyLVlRMDhlZk15Vjc0VTFfWHA0dV95Yk41blhsTXfSAWBBVV95cUxQNmlrWnRLdVJSN0VkRVl1VEdITTA5eHpZZ1RCako5Si1TeUpiVnJPNnhwWTlPMzIwQXBrbnhRLWJXSVkyMHRlV05yR0dMcFFha3ByREgwa244QXdwWDlzZnY?oc=5",
+       "source": "연합뉴스",
+       "note": "",
+       "at": "2026-12-08",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "oss",
+     "name": "오픈소스 모델·도구",
+     "count": 3,
+     "items": [
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "알리바바, 그림·애니메이션·음향을 코드 하나로 생성하는 '큐원-SVG' 공개",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218441",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-15",
+       "desc": "알리바바가 그림과 애니메이션, 텍스트, 음향을 하나의 코드로 구현하는 멀티모달 인공지능(AI) 시스템 '큐원-SVG(Qwen-SVG)'를 공개했다. 결과물 전체를 다시 생성하지 않고도 코드를 수정해 특정 요소를 바꿀 수 있다는 것이 특징이다.알리바바는 10일(현지시간) 공식 블로그를 통해 시각·언어·음향 정보를 벡터 그래픽 형식인 SVG로 통합하는 실험적 ",
+       "desc_en": ""
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "magnitudedev/magnitude",
+       "url": "https://github.com/magnitudedev/magnitude",
+       "source": "Rust",
+       "note": "8,800 stars (이번 주)",
+       "at": "",
+       "desc": "모델을 GPU, RAM, SSD에 분산하여 일반적인 Mac 및 PC에서 실행할 수 있도록 하는 오픈 소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다.",
+       "desc_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "로컬 LLM으로 개발할 시대가 왔나?",
+       "url": "https://news.hada.io/topic?id=38628",
+       "source": "GeekNews",
+       "note": "15 points",
+       "at": "2026-12-09",
+       "desc": "실제 프런트엔드/백엔드 작업에서 로컬 Qwen4 35B A3B와 GPT Terra 6.1의 응답 속도는 비슷했지만 , Qwen4는 수정 요청이 더 많이 필요해 구현에 시간이 더 걸렸음 GPT는 프롬프트에 명시하지 않은 요구사항을 더 잘 채웠음. Qwen4로 비슷한 결과를 내려면 당연하다고 여긴 조건까지 먼저 적어야 했음 Qwen4는 계획을 더 빨리 만들었지만 일부 보안 검사를 빠뜨렸음.…",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "coding",
+     "name": "바이브 코딩·개발 도구",
+     "count": 2,
+     "items": [
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "stablyai/orca",
+       "url": "https://github.com/stablyai/orca",
+       "source": "TypeScript",
+       "note": "19,830 stars (이번 주)",
+       "at": "",
+       "desc": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 봇 플릿을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+       "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      },
+      {
+       "platform": "GitHub 이번 주 인기 저장소",
+       "title": "Niko1221/Strata",
+       "url": "https://github.com/Niko1221/Strata",
+       "source": "C++",
+       "note": "9,653 stars (이번 주)",
+       "at": "",
+       "desc": "모든 소비자 하드웨어에서 실행되는 대규모 AI 모델: Windows/Linux/Mac에서 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다.",
+       "desc_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+      }
+     ]
+    },
+    {
+     "key": "chatgpt",
+     "name": "챗GPT·OpenAI",
+     "count": 1,
+     "items": [
+      {
+       "platform": "OpenAI · 챗GPT",
+       "title": "오픈AI, 챗GPT 유해대화 때 조기개입…경고·대화종료·계정정지",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TblJqQmNWV1F5b1ktNWx4cW1GZEpaWDdfY1FJTmtjdTFqQTM5TEg0SVZIQnRRWnpKTzFoejQzTmlLbUVRb1Z0Sk5GNkRnaFItQ1NwTHlfYl9DbUHSAWBBVV95cUxQd2lxY2ZUVmxIUUtRSFRkMnNHSE51amdHbUZ5b2VxeVZaazQ2U3pIbXVTUnJyRU9SdzJnQk95dWgtLUs2aFRDTmcxckFwNmhvaFN2NzI4akRMLVY0SmZfQ2c?oc=5",
+       "source": "연합뉴스",
+       "note": "",
+       "at": "2026-12-10",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "copilot",
+     "name": "코파일럿·마이크로소프트",
+     "count": 1,
+     "items": [
+      {
+       "platform": "마이크로소프트 · 코파일럿",
+       "title": "\"AI·클라우드 생태계 수익화 가속\"…MS, 목표가 710달러로 상향-티그레스",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkctUEozdE5qWnE2UmgzaFZHUWRSVzZzMTNoSVdobF8wT3dEWmpkTmxpaHVuSVZUZmloRHFHVHQwZzZKUGUzRW9mTG5CcFFoaTl3WHVGdjhTa1VpaGlKZkJ2aXNrSC1qWS02b2kyMUE4NHItMlg4ZkI0cDEwbklFWg?oc=5",
+       "source": "이데일리",
+       "note": "",
+       "at": "2026-12-09",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "korea",
+     "name": "국내 AI·네이버",
+     "count": 1,
+     "items": [
+      {
+       "platform": "네이버 · 국내 AI",
+       "title": "네이버, '피클' 막고 자체 AI 비서 '버드' 띄운다",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YWFU4anZBeEtTVnQyU0psVTNiRF9jWGlZNlBOdVZ6UjV4R1AtUDFaRUhKRFoyMWE3Y3FiUGp3dUxVN1NRYW5VRmdGd2xOLVFaVlRpUDVIbHRQbmxpdk10amVGeURyQQ?oc=5",
+       "source": "디일렉",
+       "note": "",
+       "at": "2026-12-11",
+       "desc": "",
+       "desc_en": ""
+      }
+     ]
+    },
+    {
+     "key": "other",
+     "name": "그 밖의 AI 소식",
+     "count": 4,
+     "items": [
+      {
+       "platform": "조코딩 IT뉴스 라이브 (유튜브)",
+       "title": "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등",
+       "url": "https://www.youtube.com/watch?v=kEWVKWukX-I",
+       "source": "조코딩",
+       "note": "4.6만 · 스트리밍 시간: 22시간 전",
+       "at": "",
+       "desc": "한 주의 AI·IT 소식을 라이브로 짚어 주는 방송. 제목의 항목이 그 주 다룬 주제다.",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "인티큐브, 공식 IP 기반 AI 캐릭터 대화 서비스 '후츄' 출시",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218429",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-15",
+       "desc": "인티큐브(대표 조형석)는 '로보트태권V' 등 애니메이션 및 웹툰의 등장인물이 적용된 AI 캐릭터 대화 서비스 '후츄(WhoChu)'를 출시했다고 14일 밝혔다.인티큐브는 출시에 앞서 '묘한량', '그림왕양치기' 작가, 그리고 '로보트태권V'의 IP 권리자와 공식 계약을 맺었다. 이용자는 '깜팀장' '일하기 싫어증' 등 웹툰 캐릭터는 물론이고 애니메이션 로보",
+       "desc_en": ""
+      },
+      {
+       "platform": "AI타임스 주요 기사",
+       "title": "해남, 논 필지별 기상재해·병해충 예측 관제시스템 구축…AI 상담도 도입",
+       "url": "https://www.aitimes.com/news/articleView.html?idxno=218399",
+       "source": "AI타임스",
+       "note": "",
+       "at": "2026-12-15",
+       "desc": "해남군이 노지 벼 재배 농가를 대상으로 필지별 기상재해와 병해충 발생 위험을 예측하는 통합관제시스템 구축을 추진한다. 농경지에서 수집한 기상·영농 데이터를 농촌진흥청의 기존 예측 서비스와 연계하고, 병해충 진단과 영농 상담을 지원하는 AI 챗봇도 도입할 계획이다.14일 조달 공고에 따르면 해남군은 지난 13일 1억9864만원 규모의 기후변화 대응 과학영농 ",
+       "desc_en": ""
+      },
+      {
+       "platform": "긱뉴스(GeekNews) 화제 글",
+       "title": "존 카맥: AI에 반대하는 동기가 궁금하다",
+       "url": "https://news.hada.io/topic?id=38669",
+       "source": "GeekNews",
+       "note": "13 points",
+       "at": "2026-12-09",
+       "desc": "“창작에 생성형 AI를 쓰면 어떤 점이 좋은가요?” 라는 질문에 존 카맥은 AI에 반대하는 이유도 궁금하다고 답함. 생계에 대한 우려 만으로는 반대 움직임을 다 설명하기 어렵고, 같은 입장을 가진 사람들 사이의 연대가 반대를 더 강하게 만들 수 있음 도구의 발전은 늘 창작의 일부 였음. 새 도구가 기존 숙련의 가치를 떨어뜨려 일부가 손해를 보더라도, 사회 전체로 보면 얻는 이익이 그…",
+       "desc_en": ""
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "platform": "조코딩 IT뉴스 라이브 (유튜브)",
+     "title": "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등",
+     "url": "https://www.youtube.com/watch?v=kEWVKWukX-I",
+     "source": "조코딩",
+     "note": "4.6만 · 스트리밍 시간: 22시간 전",
+     "at": "",
+     "desc": "한 주의 AI·IT 소식을 라이브로 짚어 주는 방송. 제목의 항목이 그 주 다룬 주제다.",
+     "topic": "other"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "stablyai/orca",
+     "url": "https://github.com/stablyai/orca",
+     "source": "TypeScript",
+     "note": "19,830 stars (이번 주)",
+     "at": "",
+     "desc": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 봇 플릿을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+     "topic": "coding"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "Niko1221/Strata",
+     "url": "https://github.com/Niko1221/Strata",
+     "source": "C++",
+     "note": "9,653 stars (이번 주)",
+     "at": "",
+     "desc": "모든 소비자 하드웨어에서 실행되는 대규모 AI 모델: Windows/Linux/Mac에서 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다.",
+     "topic": "coding"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "magnitudedev/magnitude",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "source": "Rust",
+     "note": "8,800 stars (이번 주)",
+     "at": "",
+     "desc": "모델을 GPU, RAM, SSD에 분산하여 일반적인 Mac 및 PC에서 실행할 수 있도록 하는 오픈 소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다.",
+     "topic": "oss"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "hindsightai/hindsight",
+     "url": "https://github.com/hindsightai/hindsight",
+     "source": "Python",
+     "note": "7,709 stars (이번 주)",
+     "at": "",
+     "desc": "Hindsight: 학습하는 상담원 메모리",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "tt-a1i/archify",
+     "url": "https://github.com/tt-a1i/archify",
+     "source": "JavaScript",
+     "note": "5,253 stars (이번 주)",
+     "at": "",
+     "desc": "어떤 아이디어, 계획 또는 코드베이스든 대화형 다이어그램이나 한 페이지 분량의 답변으로 전환하세요. 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 단계별 안내를 제공합니다. Claude Code, Codex, Cursor 등을 위한 에이전트 스킬.",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "RinDig/icm-architect",
+     "url": "https://github.com/RinDig/icm-architect",
+     "source": "Python",
+     "note": "5,251 stars (이번 주)",
+     "at": "",
+     "desc": "에이전트 스킬: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 ICM 작업 공간으로 재구성합니다.",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "langbot-app/LangBot",
+     "url": "https://github.com/langbot-app/LangBot",
+     "source": "Python",
+     "note": "4,981 stars (이번 주)",
+     "at": "",
+     "desc": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇, 예: ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, Silicon과 통합",
+     "topic": "agent"
+    },
+    {
+     "platform": "GitHub 이번 주 인기 저장소",
+     "title": "VoltAgent/awesome-design-md",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "source": "GitHub",
+     "note": "4,664 stars (이번 주)",
+     "at": "",
+     "desc": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "Ask HN: AI를 공부하기 좋은 기술 서적은 무엇인가요?",
+     "url": "https://news.hada.io/topic?id=38849",
+     "source": "GeekNews",
+     "note": "47 points",
+     "at": "2026-12-12",
+     "desc": "AI를 공부할 만한 책이나 논문 을 찾고 있습니다. 특히 수학적 원리까지 깊이 다루는 자료라면 좋겠습니다. Hacker News에서 추천한 학습 자료 딥러닝 입문과 수학적 원리 Deep Learning for Coders - Jeremy Howard 실제로 동작하는 모델을 먼저 만들고 내부 원리를 하나씩 익히는 하향식 학습 방식 Understanding Deep Learning -…",
+     "topic": "edu"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "AI로 진짜 픽셀 아트 게임을 만드는 방법",
+     "url": "https://news.hada.io/topic?id=38818",
+     "source": "GeekNews",
+     "note": "28 points",
+     "at": "2026-12-12",
+     "desc": "AI 픽셀 게임의 품질을 높이려면 ‘픽셀 아트풍’이라는 주문보다 격자, 색상, 조명, 움직임의 일관된 규칙 이 필요함. 다만 규칙만으로 아름다운 게임이 보장되지는 않으며, 구도와 소재, 안목도 중요함 이미지 모델은 실제 격자 없이 픽셀 모양만 흉내 내고, 코딩 에이전트는 비정수 확대와 회전, 투명도 효과로 픽셀 크기와 팔레트의 일관성 을 깨뜨리기 쉬움 하나의 논리 해상도에서 그린 뒤…",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+     "url": "https://news.hada.io/topic?id=38837",
+     "source": "GeekNews",
+     "note": "19 points",
+     "at": "2026-12-12",
+     "desc": "모바일 앱, 웹앱, 웹사이트 에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬 Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 지원 실행 중인 앱을 열 수 있으면 화면과 동작을 먼저 확인하고, 코드에서 발견한 문제는 파일과 줄 번호를 표시 앱이 이미 쓰고 있는 디자인 기준을 유지 하며 수정.…",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "작게 잡은 목표가 에이전트의 병목이다",
+     "url": "https://news.hada.io/topic?id=38781",
+     "source": "GeekNews",
+     "note": "15 points",
+     "at": "2026-12-11",
+     "desc": "에이전트에 작은 일만 맡기면 어디까지 해낼 수 있는지 알기 어려움 . 사람과 모델 모두의 능력 추정을 넘어, 검증 가능한 더 큰 목표를 시도 할 필요가 있음 목표는 단순한 생산량 10배가 아니라 검증된 생산량 10배 로 늘리 는 것. 제대로 동작하는지 확인하고, 출시할 가치가 있는지 판단해, 기준에 못 미치는 결과는 버릴수 있어야 함 구현 비용이 낮아지면 같은 계획을 빠르게 실행하는 데…",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "로컬 LLM으로 개발할 시대가 왔나?",
+     "url": "https://news.hada.io/topic?id=38628",
+     "source": "GeekNews",
+     "note": "15 points",
+     "at": "2026-12-09",
+     "desc": "실제 프런트엔드/백엔드 작업에서 로컬 Qwen4 35B A3B와 GPT Terra 6.1의 응답 속도는 비슷했지만 , Qwen4는 수정 요청이 더 많이 필요해 구현에 시간이 더 걸렸음 GPT는 프롬프트에 명시하지 않은 요구사항을 더 잘 채웠음. Qwen4로 비슷한 결과를 내려면 당연하다고 여긴 조건까지 먼저 적어야 했음 Qwen4는 계획을 더 빨리 만들었지만 일부 보안 검사를 빠뜨렸음.…",
+     "topic": "oss"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
+     "url": "https://news.hada.io/topic?id=38955",
+     "source": "GeekNews",
+     "note": "13 points",
+     "at": "2026-12-14",
+     "desc": "AI 코딩 에이전트를 적극 활용하는 Thoughtworks 개발자 26명을 인터뷰한 결과, 전원이 기존 테스트를 그다지 신뢰하지 않는다 고 답함 AI가 새 기능을 추가하면서 기존 코드와 테스트를 함께 수정하면, 처음에 사람이 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워짐 AI가 구현을 맡을수록 개발자는 원하는 동작을 정의하는 고객에 가까워지므로, 인수 테스트를 사람과…",
+     "topic": "agent"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "존 카맥: AI에 반대하는 동기가 궁금하다",
+     "url": "https://news.hada.io/topic?id=38669",
+     "source": "GeekNews",
+     "note": "13 points",
+     "at": "2026-12-09",
+     "desc": "“창작에 생성형 AI를 쓰면 어떤 점이 좋은가요?” 라는 질문에 존 카맥은 AI에 반대하는 이유도 궁금하다고 답함. 생계에 대한 우려 만으로는 반대 움직임을 다 설명하기 어렵고, 같은 입장을 가진 사람들 사이의 연대가 반대를 더 강하게 만들 수 있음 도구의 발전은 늘 창작의 일부 였음. 새 도구가 기존 숙련의 가치를 떨어뜨려 일부가 손해를 보더라도, 사회 전체로 보면 얻는 이익이 그…",
+     "topic": "other"
+    },
+    {
+     "platform": "긱뉴스(GeekNews) 화제 글",
+     "title": "RSCode - AI 에이전트가 Rust로 재구현한 VS Code",
+     "url": "https://news.hada.io/topic?id=38917",
+     "source": "GeekNews",
+     "note": "10 points",
+     "at": "2026-12-14",
+     "desc": "VS Code의 워크벤치, 편집기, 서비스를 Rust와 GPUI 기반 네이티브 앱 으로 재구현하고 기존 UI, 단축키, 설정과 확장 API를 유지함 기존 VS Code 확장 프로그램은 Bun에서 구동하는 VS Code 자체 확장 호스트 를 통해 수정 없이 실행할 수 있으며, Open VSX에서 설치 가능 자체 벤치마크에서 파일 21,627개가 포함된 VS Code 소스 폴더를 열었을 때…",
+     "topic": "agent"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218442",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-15",
+     "desc": "다리오 아모데이 앤트로픽 CEO가 지금까지 개발한 AI 모델 중 출시하기에 너무 위험하다고 판단한 모델은 없다고 밝혔다. 또 엔비디아와 메타 등 주요 기술 기업의 경영진들이 AI의 예측 불가능성과 위험성을 제대로 이해하지 못하고 있다고 비판했다.아모데이 CEO는 13일(현지시간) 방송된 미국 CBS의 시사 프로그램 '60분(60 Minutes)'에 출연해 ",
+     "topic": "claude"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "알리바바, 그림·애니메이션·음향을 코드 하나로 생성하는 '큐원-SVG' 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218441",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-15",
+     "desc": "알리바바가 그림과 애니메이션, 텍스트, 음향을 하나의 코드로 구현하는 멀티모달 인공지능(AI) 시스템 '큐원-SVG(Qwen-SVG)'를 공개했다. 결과물 전체를 다시 생성하지 않고도 코드를 수정해 특정 요소를 바꿀 수 있다는 것이 특징이다.알리바바는 10일(현지시간) 공식 블로그를 통해 시각·언어·음향 정보를 벡터 그래픽 형식인 SVG로 통합하는 실험적 ",
+     "topic": "oss"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "블랙 포레스트 랩스, '플럭스 3.1 비디오' 공개...영상 합성 평가 1위",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218438",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-15",
+     "desc": "이미지 생성 AI로 주목받은 블랙 포레스트 랩스가 여러 장의 이미지와 동영상, 오디오를 조합해 영상을 제작하는 AI 모델을 공개했다. 인물과 제품의 특징을 유지하는 능력을 강화해 다중 참조 영상 생성 평가에서 1위를 차지했으며, 생성 속도를 높이고 가격도 낮췄다.블랙 포레스트 랩스는 9일(현지시간) 공식 블로그를 통해 동영상 생성 모델 '플럭스 3.1 비디",
+     "topic": "image"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "인티큐브, 공식 IP 기반 AI 캐릭터 대화 서비스 '후츄' 출시",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218429",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-15",
+     "desc": "인티큐브(대표 조형석)는 '로보트태권V' 등 애니메이션 및 웹툰의 등장인물이 적용된 AI 캐릭터 대화 서비스 '후츄(WhoChu)'를 출시했다고 14일 밝혔다.인티큐브는 출시에 앞서 '묘한량', '그림왕양치기' 작가, 그리고 '로보트태권V'의 IP 권리자와 공식 계약을 맺었다. 이용자는 '깜팀장' '일하기 싫어증' 등 웹툰 캐릭터는 물론이고 애니메이션 로보",
+     "topic": "other"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "해남, 논 필지별 기상재해·병해충 예측 관제시스템 구축…AI 상담도 도입",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218399",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-15",
+     "desc": "해남군이 노지 벼 재배 농가를 대상으로 필지별 기상재해와 병해충 발생 위험을 예측하는 통합관제시스템 구축을 추진한다. 농경지에서 수집한 기상·영농 데이터를 농촌진흥청의 기존 예측 서비스와 연계하고, 병해충 진단과 영농 상담을 지원하는 AI 챗봇도 도입할 계획이다.14일 조달 공고에 따르면 해남군은 지난 13일 1억9864만원 규모의 기후변화 대응 과학영농 ",
+     "topic": "other"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "보편적 AI 서비스의 시대, '모두의 AI' 15일 정식 출격",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218421",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-15",
+     "desc": "보편적 대국민 AI 서비스를 표방하며 정부와 민간사업자가 함께 추진하는 '모두의 AI'(약칭 모두아이) 서비스가 15일 공식 출범한다.이날부터 스마트폰 애플리케이션, PC웹은 물론이고 전화와 문자, 메신저, TV 등 다양한 채널을 통해 AI를 활용하고, 각종 공공 서비스에서 생활 서비스의 정보검색, 예약, 신청 등 다양한 기능을 이용할 수 있게 된다.과학기",
+     "topic": "search"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "AI, 15일마다 전 세계 공개 웹에 맞먹는 분량의 글 생성",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218414",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-14",
+     "desc": "AI가 15일마다 전 세계 공개 웹에 축적된 텍스트 전체에 맞먹는 분량의 글을 생성하고 있다는 연구 결과가 나왔다. 올해 AI의 텍스트 생성량만으로도 인간이 지금까지 작성한 전체 디지털 텍스트의 약 1.7배에 달할 것으로 추산됐다.AI 연구기업 SID AI는 지난달 14일 공개한 연구 보고서에서 올해 전 세계 대형언어모델(LLM)이 생성하는 출력 토큰이 약",
+     "topic": "work"
+    },
+    {
+     "platform": "AI타임스 주요 기사",
+     "title": "이스트소프트, '알비서' 베타 출시...AI 비서 경쟁 가세",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218404",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-14",
+     "desc": "이스트소프트가 AI 비서 출시대열에 합류했다. 이스트소프트(대표 정상원)는 설치형 AI 에이전트 '알비서' 베타 버전을 출시했다고 14일 밝혔다.주요 기능은 ▲자료 조사·문서 작성 ▲내장 브라우저 기반 웹 검색·쇼핑·여행 예약 ▲화면 캡처 기반 작업 ▲대화 맥락 기반 후속 작업 ▲첨부파일 지식백과 정리 ▲반복 업무 자동화 등이다.PC와 웹을 오가며, 업무와",
+     "topic": "agent"
+    },
+    {
+     "platform": "OpenAI · 챗GPT",
+     "title": "오픈AI, 챗GPT 유해대화 때 조기개입…경고·대화종료·계정정지",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TblJqQmNWV1F5b1ktNWx4cW1GZEpaWDdfY1FJTmtjdTFqQTM5TEg0SVZIQnRRWnpKTzFoejQzTmlLbUVRb1Z0Sk5GNkRnaFItQ1NwTHlfYl9DbUHSAWBBVV95cUxQd2lxY2ZUVmxIUUtRSFRkMnNHSE51amdHbUZ5b2VxeVZaazQ2U3pIbXVTUnJyRU9SdzJnQk95dWgtLUs2aFRDTmcxckFwNmhvaFN2NzI4akRMLVY0SmZfQ2c?oc=5",
+     "source": "연합뉴스",
+     "note": "",
+     "at": "2026-12-10",
+     "desc": "",
+     "topic": "chatgpt"
+    },
+    {
+     "platform": "앤트로픽 · 클로드",
+     "title": "앤트로픽, 업무용 AI '클로드 듀엣' 한국 출시",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbzIwZWwtRHhGYmR0YVg3RnR2bEl6SDROazljT0hrQi1XbUhreGo5MFJCSmhEY0w3U1YzSUxKZFhOWWVPT0J0NEQwc0RuZ1haNWg5YjFYOGZuSk3SAWBBVV95cUxQTC1nYU9CYkw4Z0ZUZjEtaXFaR2RMQWVMb25FeTA4Tks5TW1wZUw3SWx4WGk4ZlFjV3F3QlVDN3dEYURZQVJPS25LR215d1lsLUFBNTZHeFpJZERNR0RCejE?oc=5",
+     "source": "연합뉴스",
+     "note": "",
+     "at": "2026-12-11",
+     "desc": "",
+     "topic": "claude"
+    },
+    {
+     "platform": "앤트로픽 · 클로드",
+     "title": "카르파시, '클로드'로 7시간 만에 미국 데이터 지도 제작",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pZzVodkxXeTladzhtWmF1Xy1mY1JMQVBZT2NETWlxcVd2X20zUUJ1N3V4UHJYMWR0ZzZJeXV3YXRsdmFEdy1fUzMtOWl4eW50UW5GMXo1STJNWGNCS2EyN2I3STBiUVNLY2c?oc=5",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-08",
+     "desc": "",
+     "topic": "claude"
+    },
+    {
+     "platform": "구글 · 제미나이",
+     "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MODFXWmZ3Y2RhQlJJdmJZVzNibW9TSmFQS3dQZTc2Z0VCaWQ3dm9uWjlRZE9EZ2VkbTZRLUdtQ2RVcTc4emxvU0dHTmZvRG1UWV9HV05KbHU0dDJEZ2U1ZkozNGsxOGVXamc?oc=5",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-10",
+     "desc": "",
+     "topic": "agent"
+    },
+    {
+     "platform": "구글 · 제미나이",
+     "title": "구글도 AI에이전트 본격화…'제미나이 에이전트'·'미니' 출시",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzQmZEVlRpRGNUaVRNUjhzQ2FiLVpBUXFaaUFobERGMXBrMDhDT1lGUlcyd3piT1ZvR2R3amlKdmRFT3hEbVJMTVFMRzhjOFdIVGQxTVJrVVJZRDjSAWBBVV95cUxOOVYxQlBGUkZhVUNtWXVBQXo1cUJiaWJIaFJadnR5cVZaeHBfYTZiNVlPNnVUMkV2X3ZXcmpHSGZVTlZSYU5UYkRKTC1EbEtrdjRWc0ZfNFJTTnhLYThJUTU?oc=5",
+     "source": "연합뉴스",
+     "note": "",
+     "at": "2026-12-10",
+     "desc": "",
+     "topic": "agent"
+    },
+    {
+     "platform": "마이크로소프트 · 코파일럿",
+     "title": "\"AI·클라우드 생태계 수익화 가속\"…MS, 목표가 710달러로 상향-티그레스",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkctUEozdE5qWnE2UmgzaFZHUWRSVzZzMTNoSVdobF8wT3dEWmpkTmxpaHVuSVZUZmloRHFHVHQwZzZKUGUzRW9mTG5CcFFoaTl3WHVGdjhTa1VpaGlKZkJ2aXNrSC1qWS02b2kyMUE4NHItMlg4ZkI0cDEwbklFWg?oc=5",
+     "source": "이데일리",
+     "note": "",
+     "at": "2026-12-09",
+     "desc": "",
+     "topic": "copilot"
+    },
+    {
+     "platform": "퍼플렉시티 · AI 검색",
+     "title": "AI 검색 광고 시장 내년 229억달러 전망…1년 만에 2.3배 성장",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sMWVfbEF0bkRzTlpzTXVHdkJ2Z1o1Q1ZBN2pEcmFrQjNBc0NsU3lLRHQyRng3NjBhWXh6RkUtYmIta3BhQVl6ZjBhQy0zRUNqeFhlTkpvanRaRXZ0MHBMTC0yYTNKSjNMNmc?oc=5",
+     "source": "AI타임스",
+     "note": "",
+     "at": "2026-12-08",
+     "desc": "",
+     "topic": "search"
+    },
+    {
+     "platform": "퍼플렉시티 · AI 검색",
+     "title": "이노션, AI 검색 최적화 조직 신설…매출에 본격 반영",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fSWZ6bV9sN3Q5Sl9kd2IxNHpOQzM3ekowdVo2Y2NEZFFLc0ZwNzJjYVFiRDd3RnE1cTNGUDcyLVlRMDhlZk15Vjc0VTFfWHA0dV95Yk41blhsTXfSAWBBVV95cUxQNmlrWnRLdVJSN0VkRVl1VEdITTA5eHpZZ1RCako5Si1TeUpiVnJPNnhwWTlPMzIwQXBrbnhRLWJXSVkyMHRlV05yR0dMcFFha3ByREgwa244QXdwWDlzZnY?oc=5",
+     "source": "연합뉴스",
+     "note": "",
+     "at": "2026-12-08",
+     "desc": "",
+     "topic": "search"
+    },
+    {
+     "platform": "네이버 · 국내 AI",
+     "title": "네이버, '피클' 막고 자체 AI 비서 '버드' 띄운다",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YWFU4anZBeEtTVnQyU0psVTNiRF9jWGlZNlBOdVZ6UjV4R1AtUDFaRUhKRFoyMWE3Y3FiUGp3dUxVN1NRYW5VRmdGd2xOLVFaVlRpUDVIbHRQbmxpdk10amVGeURyQQ?oc=5",
+     "source": "디일렉",
+     "note": "",
+     "at": "2026-12-11",
+     "desc": "",
+     "topic": "korea"
+    },
+    {
+     "platform": "네이버 · 국내 AI",
+     "title": "네이버 AI 에이전트 이름은 '버드'…이르면 다음 주 출격",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFVl9JV1dHU1htazNKOF9FWFlqY2JOTjdWOHFRWEdFbTdQRkxpVldyMXhldmZTUC1tV0tEcjRTcEcxNXlZeTRwOVc2VXY5QQ?oc=5",
+     "source": "전자신문",
+     "note": "",
+     "at": "2026-12-11",
+     "desc": "",
+     "topic": "agent"
+    },
+    {
+     "platform": "이미지·영상 생성",
+     "title": "구글, 이미지 AI '나노 바나나3' 공개…생성 넘어 전문 편집까지",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CbjJRQ25QRW8yX0p4b2dxS1VtU08zNjhrdGRkN0diLWpvWWdzSm1xTE9vSFNidHp1MjRRXzUtYlJNR0hYR25RNHQwUklmdVBYNTV6YmRxdjg3NG_SAWBBVV95cUxPOUNkVHFIYXlWdTdyeEpYa0o5UnU2SVRUSHB3Y01nWDUtd1VDTG9HRWczSmttYWJ1X1dhWjBMQi1EQjBaX0ppOVk5UXN4Z2FQV3pZbllHQzA1bFZPM0ZQRG4?oc=5",
+     "source": "연합뉴스",
+     "note": "",
+     "at": "2026-12-09",
+     "desc": "",
+     "topic": "image"
+    },
+    {
+     "platform": "이미지·영상 생성",
+     "title": "이미지 속 원하는 부분만 바꾸고 나머지는 그대로…구글, 차세대 이미지 AI ‘나노 바나나 3’ 공개",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YUzAxUGNqbFVkZUNiOE5vem92X3doVVhkcld0cURjTHNsSzBlMHFRZGFGLU9sNG9vajZNdHgxVlJmSDRoSTFlN1hYNFdXSGlaelV0TVV2MUcyQmZMRTlBX1NtVjdteTQ?oc=5",
+     "source": "인공지능신문",
+     "note": "",
+     "at": "2026-12-09",
+     "desc": "",
+     "topic": "image"
+    },
+    {
+     "platform": "AI 에이전트·자동화",
+     "title": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLOWVaWXVfcnN0YW1fVzRLbEo2QXZPT2dzUmVZX0piUkN0a0pUQ2ZSTVQ2WmFPeUpMOHZLeHBRNmNkOXJ5cHlaVmlUTHBTUQ?oc=5",
+     "source": "전자신문",
+     "note": "",
+     "at": "2026-12-13",
+     "desc": "",
+     "topic": "agent"
+    },
+    {
+     "platform": "AI 에이전트·자동화",
+     "title": "오픈AI·MS·엔비디아, AI에이전트간 데이터 호환 연합",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYZWNYTjhLeDZOa2VoQ25zU2VjRmx0SnhMUW1Nd3dka2kwWkNxb2R1M0l2ZGpuRDhHV09tbXotbDZlN0QzdWVCMkhJa2hSN2RKLThzZS1pMnYwdEnSAWBBVV95cUxNVm9xNl9qX291QzRxRUkxajBoRXkxdjlTTG0xQkFKejVSZjJmSHI3a1pDSjd2VURpdjhieEdad2tHdGtySTRkZWN0anROUXFEM0x1NFpMc1R4d01ZMk5PNi0?oc=5",
+     "source": "연합뉴스",
+     "note": "",
+     "at": "2026-12-08",
+     "desc": "",
+     "topic": "agent"
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "label": "2026년 12월 1주",
