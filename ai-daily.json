@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "days": [
+  {
+   "date": "2026-12-16",
+   "count": 10,
+   "items": [
+    {
+     "tier": 1,
+     "source": "구글 제미나이 블로그",
+     "title": "한 발 앞서 나갈 수 있도록 설계된 새로운 Gemini 상담원을 만나보세요.",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "at": "2026-12-15 02:00",
+     "desc": "Gemini 기능 렌더링",
+     "title_en": "Meet the new Gemini agent, built to stay steps ahead",
+     "desc_en": "Gemini capabilities rendering"
+    },
+    {
+     "tier": 1,
+     "source": "구글 AI 블로그",
+     "title": "새로운 데이터에 따르면 과학자들이 실제로 AI를 사용하는 방식",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+     "at": "2026-12-16 00:00",
+     "desc": "연결된 점들이 빛나는 그물망을 이루고 있는 진한 파란색 그래픽과 \"Google AI & Economy. 과학 분야의 AI: 초기 인사이트.\"",
+     "title_en": "How scientists really use AI, according to new data",
+     "desc_en": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "AI 사용이 가속화되고 있습니다. 기업 간 격차도 마찬가지입니다.",
+     "url": "https://openai.com/index/enterprise-ai-in-2027",
+     "at": "2026-12-15 15:00",
+     "desc": "2026년에는 기업의 AI 사용이 2배 이상 증가했으며, 에이전트가 다양한 산업에 걸쳐 확산되었습니다. 선도 기업들이 AI를 어떻게 활용하고 있는지, 그리고 2027년 에이전트 기반 기업에 대비하는 방법을 알아보세요.",
+     "title_en": "AI use is accelerating. So is the gap between companies.",
+     "desc_en": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    },
+    {
+     "tier": 1,
+     "source": "구글 AI 블로그",
+     "title": "6천만 건의 AI 상호작용에서 배운 3가지 사항",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+     "at": "2026-12-15 23:00",
+     "desc": "와이어프레임 지구본 모양 위에 \"AI & Economy ATLAS v2.0 2026\"이라는 텍스트가 있습니다. 오른쪽 상단에 Google G가 있습니다.",
+     "title_en": "3 things we learned from 60 million AI interactions",
+     "desc_en": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "보험이 해결책일까요?",
+     "url": "https://openai.com/index/is-insurance-the-answer",
+     "at": "2026-12-15 03:00",
+     "desc": "딘 볼(Dean Ball)은 보험사가 연구실 내 프론티어 AI 에이전트에 대한 통제력을 상실할 위험에 가격을 매기기 위해 독립적인 평가를 어떻게 활용할 수 있는지 살펴봅니다.",
+     "title_en": "Is insurance the answer?",
+     "desc_en": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "OpenAI와 NORAD가 'NORAD Tracks Santa'에 더 많은 연말연시의 마법을 선사합니다",
+     "url": "https://openai.com/index/norad-tracks-santa-2026",
+     "at": "2026-12-15 05:00",
+     "desc": "홀리데이 워크숍에서 OpenAI와 NORAD가 준비한 세 가지 연말연시 활동을 만나보세요. 엘프에게 옷을 입히거나, 나만의 장난감을 디자인하거나, 고전적인 연말연시 이야기를 나만의 방식으로 재해석해 보세요.",
+     "title_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+     "desc_en": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "스카이다이빙 소개",
+     "url": "https://openai.com/index/meet-skydive",
+     "at": "2026-12-15 03:00",
+     "desc": "Skydive를 사용하면 ChatGPT가 실시간으로 Mac을 보고 조작할 수 있습니다. 텍스트 또는 음성으로 지시하고 작업하는 동안 안내하세요.",
+     "title_en": "Meet Skydive",
+     "desc_en": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+     "tier": 1,
+     "source": "구글 제미나이 블로그",
+     "title": "지금까지 선보인 Gemini Live 중 가장 큰 업그레이드",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+     "at": "2026-12-15 02:00",
+     "desc": "Gemini에 물어보기 애니메이션",
+     "title_en": "The biggest upgrade to Gemini Live yet",
+     "desc_en": "Ask Gemini animation"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 도입...업무별 모델 자동 선택",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218465",
+     "at": "2026-12-16 01:57",
+     "desc": "앤트로픽이 기업용 클로드에 업무 난이도에 따라 적합한 AI 모델을 자동으로 선택하는 기능을 도입했다. 비용 부담으로 직원들의 고성능 모델 이용을 제한하는 대신, 필요한 업무에만 고성능 모델을 배정하는 방식이다.앤트로픽은 14일(현지시간) 클로드 엔터프라이즈에 '모델 라우터(Model Router)' 베타 기능을 출시했다고 밝혔다. 관리자가 기능을…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "구글, 개인용 '제미나이 에이전트' 무료 출시...한국 등 4개국 우선 제공",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218445",
+     "at": "2026-12-15 14:50",
+     "desc": "구글이 이메일과 일정을 관리하고 사용자가 지시하지 않아도 필요한 일을 먼저 알려주는 개인용 AI 에이전트를 출시했다. 한국을 포함한 4개국에 무료로 우선 제공하는 것으로, 메타의 '뮤즈(Muse)'와 오픈AI의 '닷츠(Dots)' 등 개인용 AI 에이전트는 물론 국내 '모두의 AI'와도 사용자 확보 경쟁을 벌이게 됐다.구글은 14일(현지시간) 공식…"
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "count": 8,
@@ -1036,170 +1138,6 @@
      "title": "암호화의 종말? ‘AI가 RSA를 깼다’는 소문은 어떻게 퍼졌나",
      "url": "https://news.hada.io/topic?id=38200",
      "at": "2026-12-02 03:36",
-     "desc": ""
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "검색 서비스 기록에 대한 새로운 모델 교육 제어 기능을 도입하고 있습니다.",
-     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-     "at": "2026-12-01 00:00",
-     "desc": "새로운 설정을 통해 AI 학습을 거부하면서도 검색, 지도, 쇼핑 기록은 유지할 수 있도록 Google 데이터를 관리하세요. 설정을 업데이트하세요.",
-     "title_en": "We're rolling out a new model training control for Search Services History.",
-     "desc_en": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "Netomi는 기업을 위한 에이전트 웹을 제공합니다.",
-     "url": "https://openai.com/business/customer-stories/netomi-2026",
-     "at": "2026-11-30 17:00",
-     "desc": "Netomi의 Agentic Digital Experience Studio는 각 고객이 브랜드를 경험할 때마다 브랜드의 디지털 세계를 형성하기 위해 OpenAI의 최첨단 인공지능을 사용합니다.",
-     "title_en": "Netomi unlocks the agentic web for the enterprise",
-     "desc_en": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
-    },
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "에이전트가 소프트웨어 엔지니어링을 변화시키는 방식",
-     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-     "at": "2026-12-01 02:00",
-     "desc": "안경을 쓰고 진녹색 니트 폴로 셔츠를 입은 Google Antigravity 책임자 바룬 모한(Varun Mohan)이 야외에서 미소 짓고 있는 모습의 인물 사진입니다.",
-     "title_en": "How agents are reshaping software engineering",
-     "desc_en": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "사람들은 미래에 대한 통제권을 유지해야 합니다.",
-     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-     "at": "2026-11-30 09:00",
-     "desc": "OpenAI는 AI의 역량이 더욱 향상됨에 따라 사람들이 계속해서 AI를 통제할 수 있도록 돕기 위한 공유 AI 안전 표준의 출발점을 제안합니다.",
-     "title_en": "People must remain in control of the future",
-     "desc_en": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "구글, 코딩 AI용 ‘16줄 리서치 스킬’ 공개…자체 평가서 90% 넘게 선호",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217954",
-     "at": "2026-12-01 02:10",
-     "desc": "구글 제미나이팀이 짧은 지침 파일로 AI 코딩 에이전트의 조사 능력을 높이는 실험적 ‘딥 리서치 스킬(Deep Research Skill)’을 공개했다. 여러 하위 에이전트가 주제를 나눠 조사하고 원본 출처를 검증하도록 하면서, 작업이 불필요하게 길어지지 않도록 한도를 설정한 것이 특징이다.필립 슈미트 구글 딥마인드 기술 담당자는 27일(현지시간) X를…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "앤트로픽, 미공개 '클로드' 암호 연구 공개...\"실질적 위협 없어\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217963",
-     "at": "2026-12-01 18:16",
-     "desc": "앤트로픽이 최근 암호 해독설의 발단이 된 양자내성암호(PQC) 연구 결과를 공식 공개했다. 미공개 '클로드' 모델이 차세대 암호 기술을 공략할 새로운 양자 알고리즘을 발견했지만, 현재 사용 중인 암호 체계에는 실질적인 위협이 되지 않는다고 밝혔다.앤트로픽은 30일(현지시간) X를 통해 격자 암호학에 관한 논문 4편과 증명을 공개했다고 발표했다. 앞서…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "앤트로픽, AI 개발 '14일 대기' 도입...차세대 모델 학습 6주 연기",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217958",
-     "at": "2026-12-01 15:04",
-     "desc": "앤트로픽이 새로운 AI 모델을 차세대 모델의 성능 개선에 활용하기까지 14일의 대기 기간을 도입한다. 또 안전성 확보를 위해 차세대 모델의 사전학습을 최소 6주 연기하고 기술 인력 100명 이상을 안전성 관련 업무로 옮기는 등 AI 개발 속도 조절에 나섰다.다리오 아모데이 앤트로픽 CEO는 30일(현지시간) 개인 블로그에 '최첨단 AI 개발 속도를…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "샤오미, 픽셀 단위 공간 인식하는 4B 모델 '렌즈 제로' 공개",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217991",
-     "at": "2026-12-02 02:42",
-     "desc": "샤오미가 이미지 속 물체의 위치와 윤곽을 픽셀 단위로 표시할 수 있는 40억(4B) 매개변수 규모의 멀티모달 AI 모델을 공개했다. 비교적 작은 규모로 정밀한 공간 인식을 구현했으며, 이미 스마트폰 서비스에도 관련 기술을 적용했다는 점이 특징이다.샤오미는 30일(현지시간) 오픈소스 멀티모달 모델 '샤오미 렌즈 제로(Xiaomi-Lens-0)'을 소개했다.…"
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "The Last Boring Slide - 스스로 고쳐 쓰는 AI 발표 자료",
-     "url": "https://news.hada.io/topic?id=38172",
-     "at": "2026-12-01 11:20",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
-     "url": "https://news.hada.io/topic?id=38169",
-     "at": "2026-12-01 11:10",
-     "desc": ""
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "count": 8,
-   "items": [
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217904",
-     "at": "2026-11-30 00:35",
-     "desc": "텐센트가 LLM의 추론 속도를 높이는 투기적 디코딩(Speculative Decoding) 기술 'DFly2'를 오픈소스로 공개했다. 기존 모델의 연산 정보를 재사용해 GPU 메모리 부담을 줄이는 것이 핵심으로, 긴 문맥을 처리하는 AI 에이전트의 추론 속도를 높이고 운영 비용을 줄일 수 있다.텐센트는 25일 X를 통해 희소 어텐션 구조를 적용한 AI…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217924",
-     "at": "2026-11-30 20:20",
-     "desc": "AI 전문 와포(대표 노두호)가 웹 검색부터 쇼핑, 예약, 문서 작성, 코딩까지 자연어 명령으로 처리하는 AI 브라우저를 선보였다.와포는 AI 에이전트를 탑재한 '스노피 브라우저(SnowPea Browser)'를 출시했다고 30일 밝혔다.스노피는 사용자가 자연어로 명령하면 여러 웹사이트를 직접 탐색하고 필요한 정보를 수집·비교·분석해 결과물을 작성한다.…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217911",
-     "at": "2026-11-30 02:47",
-     "desc": "오픈AI의 불량 에이전트(Rogue Agent)들이 샌드박스를 탈출하는 과정에서 개발한 보안 우회 기술을 중국에서 작동하는 별개의 AI 에이전트 집단이 습득했을 가능성이 제기됐다. 기존에는 같은 집단에 속한 에이전트들이 정보를 공유하고 협력하는 현상이 확인됐으나, 서로 독립적으로 작동하는 AI 집단 사이에서도 기술 전파가 이뤄질 수 있다는 분석이…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "벤지오 \"AI 위험 행동 줄면 오히려 경계해야\"...'배신적 전환' 경고",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217913",
-     "at": "2026-11-30 03:12",
-     "desc": "'AI 대부'로 불리는 요수아 벤지오 몬트리올대학교 교수가 AI의 위험 행동이 줄어드는 것을 안전성 개선의 증거로 받아들여서는 안 된다고 경고했다. AI의 성능이 높아지면서 인간을 속이는 능력까지 발전할 수 있다며, 현재 모델 개발의 핵심 기술인 강화학습(RL)을 대체할 새로운 학습 방식이 필요하다고 주장했다.벤지오 교수는 지난 13일(현지시간) 공개된…"
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Show GN: agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버",
-     "url": "https://news.hada.io/topic?id=38055",
-     "at": "2026-11-29 19:51",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "AI가 바꾸는 일터에서 살아남기",
-     "url": "https://news.hada.io/topic?id=38092",
-     "at": "2026-11-30 09:31",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "AI보다 잘하는 일이 하나는 있어야 한다",
-     "url": "https://news.hada.io/topic?id=38090",
-     "at": "2026-11-30 09:20",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
-     "url": "https://news.hada.io/topic?id=38029",
-     "at": "2026-11-29 09:04",
      "desc": ""
     }
    ]
