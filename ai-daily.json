@@ -7,99 +7,83 @@
    "items": [
     {
      "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "한 발 앞서 나갈 수 있도록 설계된 새로운 Gemini 상담원을 만나보세요.",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-     "at": "2026-12-15 02:00",
-     "desc": "Gemini 기능 렌더링",
-     "title_en": "Meet the new Gemini agent, built to stay steps ahead",
-     "desc_en": "Gemini capabilities rendering"
-    },
-    {
-     "tier": 1,
      "source": "구글 AI 블로그",
-     "title": "새로운 데이터에 따르면 과학자들이 실제로 AI를 사용하는 방식",
+     "title": "How scientists really use AI, according to new data",
      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
      "at": "2026-12-16 00:00",
-     "desc": "연결된 점들이 빛나는 그물망을 이루고 있는 진한 파란색 그래픽과 \"Google AI & Economy. 과학 분야의 AI: 초기 인사이트.\"",
-     "title_en": "How scientists really use AI, according to new data",
-     "desc_en": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "AI 사용이 가속화되고 있습니다. 기업 간 격차도 마찬가지입니다.",
-     "url": "https://openai.com/index/enterprise-ai-in-2027",
-     "at": "2026-12-15 15:00",
-     "desc": "2026년에는 기업의 AI 사용이 2배 이상 증가했으며, 에이전트가 다양한 산업에 걸쳐 확산되었습니다. 선도 기업들이 AI를 어떻게 활용하고 있는지, 그리고 2027년 에이전트 기반 기업에 대비하는 방법을 알아보세요.",
-     "title_en": "AI use is accelerating. So is the gap between companies.",
-     "desc_en": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+     "desc": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
     },
     {
      "tier": 1,
      "source": "구글 AI 블로그",
-     "title": "6천만 건의 AI 상호작용에서 배운 3가지 사항",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-     "at": "2026-12-15 23:00",
-     "desc": "와이어프레임 지구본 모양 위에 \"AI & Economy ATLAS v2.0 2026\"이라는 텍스트가 있습니다. 오른쪽 상단에 Google G가 있습니다.",
-     "title_en": "3 things we learned from 60 million AI interactions",
-     "desc_en": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
+     "title": "A more helpful creative agent in Google Flow",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+     "at": "2026-12-16 03:00",
+     "desc": "a video showing the flow launch film"
     },
     {
      "tier": 1,
      "source": "OpenAI 공식",
-     "title": "보험이 해결책일까요?",
-     "url": "https://openai.com/index/is-insurance-the-answer",
-     "at": "2026-12-15 03:00",
-     "desc": "딘 볼(Dean Ball)은 보험사가 연구실 내 프론티어 AI 에이전트에 대한 통제력을 상실할 위험에 가격을 매기기 위해 독립적인 평가를 어떻게 활용할 수 있는지 살펴봅니다.",
-     "title_en": "Is insurance the answer?",
-     "desc_en": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "OpenAI와 NORAD가 'NORAD Tracks Santa'에 더 많은 연말연시의 마법을 선사합니다",
-     "url": "https://openai.com/index/norad-tracks-santa-2026",
-     "at": "2026-12-15 05:00",
-     "desc": "홀리데이 워크숍에서 OpenAI와 NORAD가 준비한 세 가지 연말연시 활동을 만나보세요. 엘프에게 옷을 입히거나, 나만의 장난감을 디자인하거나, 고전적인 연말연시 이야기를 나만의 방식으로 재해석해 보세요.",
-     "title_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-     "desc_en": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "스카이다이빙 소개",
-     "url": "https://openai.com/index/meet-skydive",
-     "at": "2026-12-15 03:00",
-     "desc": "Skydive를 사용하면 ChatGPT가 실시간으로 Mac을 보고 조작할 수 있습니다. 텍스트 또는 음성으로 지시하고 작업하는 동안 안내하세요.",
-     "title_en": "Meet Skydive",
-     "desc_en": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+     "title": "AI use is accelerating. So is the gap between companies.",
+     "url": "https://openai.com/index/enterprise-ai-in-2027",
+     "at": "2026-12-15 15:00",
+     "desc": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
     },
     {
      "tier": 1,
      "source": "구글 제미나이 블로그",
-     "title": "지금까지 선보인 Gemini Live 중 가장 큰 업그레이드",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-     "at": "2026-12-15 02:00",
-     "desc": "Gemini에 물어보기 애니메이션",
-     "title_en": "The biggest upgrade to Gemini Live yet",
-     "desc_en": "Ask Gemini animation"
+     "title": "Gemini Decision 2: A frontier decision model",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+     "at": "2026-12-16 06:00",
+     "desc": "A blue background with text reading: \"Gemini Decision 2\""
+    },
+    {
+     "tier": 1,
+     "source": "구글 AI 블로그",
+     "title": "3 things we learned from 60 million AI interactions",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+     "at": "2026-12-15 23:00",
+     "desc": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "How Meesho lets AI clear low-risk pull requests",
+     "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+     "at": "2026-12-15 17:00",
+     "desc": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "The judgement bubble",
+     "url": "https://openai.com/index/the-judgement-bubble",
+     "at": "2026-12-16 03:00",
+     "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "Dynamic Weird Machine Programming",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming",
+     "at": "2026-12-16 03:00",
+     "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    },
+    {
+     "tier": 1,
+     "source": "구글 AI 블로그",
+     "title": "How Gemini 4 is helping scientists accelerate their research",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+     "at": "2026-12-16 02:30",
+     "desc": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone…"
     },
     {
      "tier": 2,
      "source": "AI타임스",
-     "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 도입...업무별 모델 자동 선택",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218465",
-     "at": "2026-12-16 01:57",
-     "desc": "앤트로픽이 기업용 클로드에 업무 난이도에 따라 적합한 AI 모델을 자동으로 선택하는 기능을 도입했다. 비용 부담으로 직원들의 고성능 모델 이용을 제한하는 대신, 필요한 업무에만 고성능 모델을 배정하는 방식이다.앤트로픽은 14일(현지시간) 클로드 엔터프라이즈에 '모델 라우터(Model Router)' 베타 기능을 출시했다고 밝혔다. 관리자가 기능을…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "구글, 개인용 '제미나이 에이전트' 무료 출시...한국 등 4개국 우선 제공",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218445",
-     "at": "2026-12-15 14:50",
-     "desc": "구글이 이메일과 일정을 관리하고 사용자가 지시하지 않아도 필요한 일을 먼저 알려주는 개인용 AI 에이전트를 출시했다. 한국을 포함한 4개국에 무료로 우선 제공하는 것으로, 메타의 '뮤즈(Muse)'와 오픈AI의 '닷츠(Dots)' 등 개인용 AI 에이전트는 물론 국내 '모두의 AI'와도 사용자 확보 경쟁을 벌이게 됐다.구글은 14일(현지시간) 공식…"
+     "title": "엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218520",
+     "at": "2026-12-17 02:34",
+     "desc": "엔비디아가 AI 에이전트의 반복적인 의사결정을 약 0.018초 만에 처리하는 오픈 모델을 공개했다. 간단한 판단을 대형언어모델(LLM) 대신 전용 소형 모델에 맡겨 에이전트의 작업 속도를 높이고 운영 비용을 줄이는 것이 목적이다.엔비디아는 15일(현지시간) 80억개 매개변수의 의사결정 특화 모델 '네모트론 3.5 디시전(Nemotron 3.5…"
     }
    ]
   },
