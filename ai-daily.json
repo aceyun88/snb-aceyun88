@@ -1,6 +1,99 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "days": [
+  {
+   "date": "2026-12-17",
+   "count": 10,
+   "items": [
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "Deutsche Telekom이 대화를 연결로 전환하는 방법",
+     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+     "at": "2026-12-16 09:00",
+     "desc": "도이치 텔레콤이 OpenAI 모델과 Codex를 사용하여 전화 통화에 실시간 AI 번역을 구축하고 언어 장벽을 허물며 혁신을 가속화하는 방법을 알아보세요.",
+     "title_en": "How Deutsche Telekom turns conversation into connection",
+     "desc_en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+    },
+    {
+     "tier": 1,
+     "source": "구글 제미나이 블로그",
+     "title": "Gemini Live 1 및 Gemini Live Duplex 1로 자연스러운 대화의 한계를 뛰어넘다",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+     "at": "2026-12-17 05:00",
+     "desc": "'Gemini Live 1 & Gemini Live Duplex 1'이라고 적힌 텍스트 카드",
+     "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "desc_en": "a text card reading \"Gemini Live 1 & Gemini Live Duplex 1\""
+    },
+    {
+     "tier": 1,
+     "source": "구글 AI 블로그",
+     "title": "Gemini Titanium으로 최첨단 사이버 방어 강화",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "at": "2026-12-17 01:00",
+     "desc": "메탈릭 블루 배경의 제미나이 티타늄 로고",
+     "title_en": "Advancing frontier cyber defense with Gemini Titanium",
+     "desc_en": "Gemini Titanium logo on a metallic blue background"
+    },
+    {
+     "tier": 1,
+     "source": "구글 딥마인드 블로그",
+     "title": "Gemini 4가 과학자들의 연구 가속화에 어떻게 도움이 되는지",
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+     "at": "2026-12-16 02:53",
+     "desc": "",
+     "title_en": "How Gemini 4 is helping scientists accelerate their research"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 도입...업무별 모델 자동 선택",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218465",
+     "at": "2026-12-16 01:57",
+     "desc": "앤트로픽이 기업용 클로드에 업무 난이도에 따라 적합한 AI 모델을 자동으로 선택하는 기능을 도입했다. 비용 부담으로 직원들의 고성능 모델 이용을 제한하는 대신, 필요한 업무에만 고성능 모델을 배정하는 방식이다.앤트로픽은 14일(현지시간) 클로드 엔터프라이즈에 '모델 라우터(Model Router)' 베타 기능을 출시했다고 밝혔다. 관리자가 기능을…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+     "at": "2026-12-17 14:48",
+     "desc": "구글이 소프트웨어 취약점 발견부터 해킹 가능성 검증, 보안 패치 작성까지 자동으로 처리하는 사이버 보안 특화 AI 모델을 출시했다. 주요 평가에서 앤트로픽의 비공개 모델 '클로드 미소스'까지 앞섰으며, 악용 가능성을 고려해 검증된 파트너에게만 제공하기로 했다.구글 딥마인드는 16일(현지시간) 공식 블로그를 통해 사이버 보안 특화 모델 '제미나이…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시...PC 직접 조작",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218506",
+     "at": "2026-12-17 02:44",
+     "desc": "메타가 PC를 직접 조작하고 사용자의 업무를 대신 수행하는 개인용 AI 에이전트 '뮤즈(Muse)'의 윈도우용 앱을 출시했다. 오픈AI와 구글도 최근 컴퓨터 조작 기능을 강화하며 개인용 AI 에이전트 시장의 경쟁이 치열해지고 있다.메타는 15일(현지시간) 뮤즈의 윈도우용 앱 출시를 발표했다. 지난 9월 맥용 앱을 선보인 데 이어 윈도우까지 지원 대상을…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "카카오, 사업자용 AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218508",
+     "at": "2026-12-16 23:46",
+     "desc": "카카오가 사업자들이 별도의 AX 없이도 카카오 AI 에이전트로 상품 판매부터 결제까지 처리할 수 있도록 지원한다.카카오(대표 정신아)는 16일 서울 그랜드 인터컨티넨탈 서울 파르나스에서 '카나나 비즈니스 커넥트 출범식'을 열고, AI 에이전트 연동 플랫폼 '카나나 비즈니스 커넥트'를 공개했다.카나나 비즈니스 커넥트는 한 번의 연동으로 카카오의 여러 AI…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Google, 사이버 방어 특화 모델 Gemini Titanium 공개",
+     "url": "https://news.hada.io/topic?id=39125",
+     "at": "2026-12-17 02:38",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트",
+     "url": "https://news.hada.io/topic?id=39146",
+     "at": "2026-12-17 09:34",
+     "desc": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "count": 10,
