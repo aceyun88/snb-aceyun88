@@ -1,6 +1,104 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "days": [
+  {
+   "date": "2026-12-18",
+   "count": 10,
+   "items": [
+    {
+     "tier": 1,
+     "source": "구글 AI 블로그",
+     "title": "생물의학용 EmbeddingGemma 소개",
+     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+     "at": "2026-12-18 02:00",
+     "desc": "생물의학을 위한 EmbeddingGemma",
+     "title_en": "Introducing EmbeddingGemma for Biomedicine",
+     "desc_en": "EmbeddingGemma for Biomedicine"
+    },
+    {
+     "tier": 1,
+     "source": "구글 AI 블로그",
+     "title": "iOS용 새로운 Google Finance 앱을 사용해 실시간 시장 데이터와 즉각적인 인사이트를 확인해 보세요.",
+     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+     "at": "2026-12-18 02:00",
+     "desc": "새로운 Google Finance 앱이 이제 iOS에서 제공됩니다. 실시간 데이터로 포트폴리오를 추적하고 즉각적인 AI 인사이트를 얻으세요. 지금 앱을 다운로드하세요.",
+     "title_en": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+     "desc_en": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+    },
+    {
+     "tier": 1,
+     "source": "구글 제미나이 블로그",
+     "title": "과학자들이 AI가 생성한 아이디어를 검증할 수 있도록 지원하는 새로운 기금",
+     "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+     "at": "2026-12-18 02:00",
+     "desc": "실험복을 입은 두 사람이 실험실 작업대 앞에 서서 실험 장비를 들고 있습니다.",
+     "title_en": "A new fund to help scientists validate AI-generated ideas",
+     "desc_en": "Two people in lab coats standing at a lab bench holding lab equipment"
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "PerfectTed는 AI를 모두에게 유용한 기술로 만들고 있습니다.",
+     "url": "https://openai.com/business/customer-stories/perfectted",
+     "at": "2026-12-17 09:00",
+     "desc": "PerfectTed가 ChatGPT, Codex 및 OpenAI API를 사용하여 창의성을 발휘하고, 워크플로를 자동화하고, 팀이 글로벌 말차 브랜드를 확장할 수 있도록 지원하는 방법을 알아보세요.",
+     "title_en": "PerfectTed is making AI everyone’s advantage",
+     "desc_en": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+    },
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "글로벌 선거 후 보고서",
+     "url": "https://openai.com/index/global-post-election-report",
+     "at": "2026-12-18 02:00",
+     "desc": "OpenAI는 2026년에 ChatGPT가 유권자들이 신뢰할 수 있는 정보를 찾는 데 어떻게 도움이 되었는지 살펴봅니다. 이 보고서는 AI 오용을 방지하고 선거 시스템을 보호하기 위한 노력을 다룹니다.",
+     "title_en": "Global post-election report",
+     "desc_en": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+    },
+    {
+     "tier": 1,
+     "source": "구글 딥마인드 블로그",
+     "title": "Gemini Live 1 및 Gemini Live Duplex 1로 자연스러운 대화의 한계를 뛰어넘다",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+     "at": "2026-12-17 05:03",
+     "desc": "",
+     "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+    },
+    {
+     "tier": 1,
+     "source": "구글 딥마인드 블로그",
+     "title": "Gemini Titanium으로 최첨단 사이버 방어를 강화합니다",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "at": "2026-12-17 01:00",
+     "desc": "",
+     "title_en": "Advancing frontier cyber defense with Gemini Titanium"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218579",
+     "at": "2026-12-18 02:42",
+     "desc": "바이트댄스가 동영상 생성 모델 '시댄스(Seedance) 2.6'을 공개했다. 최대 8K 텍스처를 지원하는 3D 생성 모델 '시드3D(Seed3D) 3.0'도 출시하며 전문 콘텐츠 제작 기능을 강화하고 있다.바이트댄스는 16일(현지시간) 중국 상하이에서 열린 볼케이노 엔진 콘퍼런스에서 시댄스 2.6을 공개했다.고품질 영상 제작을 위한 플래그십과 빠른 영상…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "구글, 판단 전용 AI '제미나이 디시전 2' 공개...성능 높이고 가격 유지",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218570",
+     "at": "2026-12-18 00:57",
+     "desc": "구글이 답변을 문장으로 생성하는 대신 정해진 질문에 대한 판단 결과를 확률이나 점수로 반환하는 AI 모델의 신제품을 공개했다. 지난달 첫 모델 출시 이후 구글 내부와 외부 개발자들의 누적 판단 요청이 300억건을 넘어선 가운데 성능과 속도를 높인 후속 모델을 내놓았다.구글은 15일(현지시간) 공식 블로그를 통해 멀티모달 판단 전용 모델 '제미나이 디시전…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "앤트로픽, 미공개 '페이블 넥스트' 포착...\"오퍼스 넥스트보다 뛰어나\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218545",
+     "at": "2026-12-17 20:51",
+     "desc": "앤트로픽의 차세대 AI 모델로 추정되는 '페이블 넥스트(Fable Next)'의 테스트 결과가 공개됐다. 지난달 포착된 미공개 모델 '오퍼스 넥스트(Opus Next)'를 능가한다는 평가와 함께 역대 최대 규모의 미공개 모델 테스트가 진행 중이라는 증언도 나왔다.AI 전문 매체 테스팅카탈로그는 16일(현지시간) 일부 클로드 코드 사용자가 '페이블…"
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "count": 10,
@@ -1125,97 +1223,6 @@
      "url": "https://www.aitimes.com/news/articleView.html?idxno=218109",
      "at": "2026-12-05 01:45",
      "desc": "AI 스타트업 서브쿼드래틱(Subquadratic)이 400만 토큰의 컨텍스트를 지원하는 저비용 추론 모델을 출시했다. 기존 트랜스포머의 구조적 한계로 꼽히는 장문 처리 연산량 문제에 대응한 것으로, 대규모 코드 저장소와 기업 문서를 처리하는 AI 에이전트의 비용 절감에 초점을 맞췄다.서브쿼드래틱은 2일(현지시간) 공식 블로그를 통해 독자적인 희소 어텐션…"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "더 많은 사람들에게 ChatGPT의 도츠를 제공합니다",
-     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-     "at": "2026-12-02 09:00",
-     "desc": "이제 전 세계에서 ChatGPT Plus로 Dots를 이용하실 수 있습니다. 일상적인 작업을 처리하고, 여러 앱에서 작동하며, 집과 직장에서 도움을 주는 선제적 지원 기능을 갖춘 어시스턴트를 만나보세요.",
-     "title_en": "Bringing dots to more people in ChatGPT",
-     "desc_en": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
-    },
-    {
-     "tier": 1,
-     "source": "구글 딥마인드 블로그",
-     "title": "CellGemma: 암 연구 가속화를 돕기 위한 세포 반응 예측",
-     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-     "at": "2026-12-02 02:01",
-     "desc": "",
-     "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research"
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "OpenAI와 AWS, re:Invent에서 파트너십 확대",
-     "url": "https://openai.com/index/openai-aws-reinvent-2026",
-     "at": "2026-12-02 01:30",
-     "desc": "OpenAI와 AWS는 기업이 사이버 방어를 강화하고 AI를 생산에 도입할 수 있도록 파트너십을 확대하고 있습니다.",
-     "title_en": "OpenAI and AWS expand partnership at re:Invent",
-     "desc_en": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "엔비디아, 차세대 오픈 모델 '네모트론 4' 발표...내년 초 출시",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218018",
-     "at": "2026-12-02 22:59",
-     "desc": "엔비디아가 코딩과 기업 지식 업무, AI 에이전트 작업에 특화한 차세대 오픈 모델 제품군 '네모트론 4(Nemotron 4)'를 발표했다. 최첨단 모델 수준의 정확도를 유지하면서 처리량을 최대 5배 높였다는 게 엔비디아의 설명으로, 내년 초 첫 모델을 출시할 예정이다.엔비디아는 1일(현지시간) 미국 워싱턴DC에서 열린 개발자 행사 'GTC'에서 네모트론…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "엠보, 350억 매개변수 휴머노이드 AI 공개…이동·조작 단일 모델로 통합",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218034",
-     "at": "2026-12-03 02:02",
-     "desc": "휴머노이드의 이동과 물체 조작을 하나의 모델로 제어하는 350억 매개변수 규모의 AI 모델이 등장했다. 특히 대형언어모델(LLM)의 발전을 이끌어온 '스케일링 법칙(Scaling Law)'이 로봇의 실제 작업 능력에도 적용될 가능성을 보여줬다는 점에서 주목된다.로봇 AI 스타트업 엠보(Embo)는 30일(현지시간) 휴머노이드 제어 AI 모델…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "메타, 299달러 AI 기기 '뮤즈 참' 출시…AI 에이전트로 주문",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218037",
-     "at": "2026-12-03 01:25",
-     "desc": "메타가 스마트폰 없이 AI 에이전트를 이용할 수 있는 소형 웨어러블 기기 '뮤즈 참(Muse Charm)'을 출시했다. 기존 AI 전용 기기와 달리 사용자를 대신해 다양한 업무를 처리하는 에이전트를 탑재했다는 점에서 새로운 AI 하드웨어 시장을 열 수 있을지 주목된다.메타는 1일(현지시간) 공식 제품 페이지를 통해 뮤즈 참의 가격을 299달러(약…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218025",
-     "at": "2026-12-03 03:15",
-     "desc": "구글 딥마인드가 약물이나 유전자 변화에 따른 인간 세포의 반응을 예측하는 AI 모델을 공개했다. 100만회 이상의 가상 실험을 통해 기존 면역치료에 반응하지 않던 암세포를 치료에 민감하게 만드는 약물 후보를 찾아냈으며, 실제 세포 실험에서도 효과를 확인했다.구글 딥마인드는 1일(현지시간) 생물학 특화 오픈 모델 '셀젬마(CellGemma)'를…"
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Claude 5분 프롬프트 캐시 vs GPT 30분 캐시: 잠시 멈추는 데 드는 비용",
-     "url": "https://news.hada.io/topic?id=38206",
-     "at": "2026-12-02 05:44",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Amazon Ergo: 빠르고 비용 효율적인 오픈 웨이트 모델",
-     "url": "https://news.hada.io/topic?id=38205",
-     "at": "2026-12-02 05:41",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "암호화의 종말? ‘AI가 RSA를 깼다’는 소문은 어떻게 퍼졌나",
-     "url": "https://news.hada.io/topic?id=38200",
-     "at": "2026-12-02 03:36",
-     "desc": ""
     }
    ]
   }
