@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "days": [
+  {
+   "date": "2026-12-20",
+   "count": 8,
+   "items": [
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+     "at": "2026-12-20 02:51",
+     "desc": "구글이 전문 엔지니어의 도움 없이도 대화 몇 차례로 AI 모델을 미세조정할 수 있는 에이전트를 공개했다. 의사나 과학자 등 AI 개발 경험이 부족한 전문가들도 자신이 보유한 데이터로 업무에 특화한 AI 모델을 직접 개발할 수 있도록 한 것이다.구글은 18일(현지시간) 공식 블로그를 통해 데이터 분석부터 모델 선정, 미세조정과 성능 평가까지 자동으로…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218637",
+     "at": "2026-12-19 20:46",
+     "desc": "오픈AI가 보고 듣고 말하는 작업을 동시에 수행할 수 있는 최신 AI 모델을 출시했다. 구글이 유사한 모델을 공개한 지 이틀만으로, 사용자의 주변 상황을 실시간으로 파악하고 필요한 순간 먼저 도움을 주는 AI 비서 경쟁이 가열되고 있다.오픈AI는 18일(현지시간) 공식 블로그를 통해 실시간 영상과 화면 공유를 지원하는 음성 모델 'GPT-라이브…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218638",
+     "at": "2026-12-19 21:10",
+     "desc": "메타가 노트북이나 개인용 PC에서 인터넷 연결 없이 구동할 수 있는 300억 매개변수 규모의 AI 모델을 상업적 활용까지 허용하는 오픈 웨이트 방식으로 공개했다. 전작과 동일한 크기를 유지하면서도 코딩과 AI 에이전트 성능을 대폭 끌어올려 매개변수가 30배 이상 많은 일부 모델까지 앞섰다.메타는 18일(현지시간) 공식 블로그를 통해 장시간 코딩과 복잡한…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218626",
+     "at": "2026-12-19 01:31",
+     "desc": "미라 무라티가 이끄는 싱킹머신즈가 사용자와 실시간으로 대화하면서 여러 작업을 동시에 처리하는 AI 모델을 공개했다. 사용자의 말과 행동을 파악해 언제 대화에 끼어들고 언제 기다려야 할지도 스스로 판단한다.싱킹머신즈는 17일(현지시간) 공식 블로그를 통해 지난 5월 연구용으로 선보인 실시간 상호작용 모델을 발전시킨 '잉클링 인터랙션(Inkling…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "OpenAI, 연구 에이전트가 내린 결정을 연구자가 얼마나 아는지 측정",
+     "url": "https://news.hada.io/topic?id=39303",
+     "at": "2026-12-19 21:59",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Dive Makeup - Go로 만든 OpenAI Skydive 오픈소스 대안, 메모리 약 30MB",
+     "url": "https://news.hada.io/topic?id=39246",
+     "at": "2026-12-19 02:47",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "AI 검색의 ‘새로운’ SEO 기법 7가지, 뿌리는 웹보다 오래됐다",
+     "url": "https://news.hada.io/topic?id=39278",
+     "at": "2026-12-19 10:40",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
+     "url": "https://news.hada.io/topic?id=39276",
+     "at": "2026-12-19 10:20",
+     "desc": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "count": 10,
@@ -1120,96 +1190,6 @@
      "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
      "url": "https://news.hada.io/topic?id=38391",
      "at": "2026-12-05 07:44",
-     "desc": ""
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "Sierra는 Codex를 사용하여 3개월 분량의 업무를 2일 만에 완료합니다.",
-     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-     "at": "2026-12-04 09:00",
-     "desc": "Sierra는 Codex를 사용하여 직원이 답변을 찾고, 회의를 준비하고, 코드를 배포하는 등의 작업을 수행할 수 있도록 지원하는 내부 AI 플랫폼을 구축하고 확장합니다.",
-     "title_en": "Sierra completes 3 months of work in 2 days with Codex",
-     "desc_en": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "캘리포니아 공무원의 AI 접근성 확대",
-     "url": "https://openai.com/index/expanding-ai-access-california-government",
-     "at": "2026-12-05 01:00",
-     "desc": "요건을 충족하는 캘리포니아주 및 지방 정부 기관은 사용자당 월간 플랫폼 수수료 없이 ChatGPT Enterprise를 이용하고 사용료 50% 할인 혜택을 받을 수 있습니다. 견적을 요청하는 방법을 알아보세요.",
-     "title_en": "Expanding AI access for California’s public servants",
-     "desc_en": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218127",
-     "at": "2026-12-05 19:59",
-     "desc": "알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 '큐원4-35B-A3B(Qwen4-35B-A3B)'를 공개했다. 전체 350억개 매개변수 중 실제 연산에는 약 30억개만 활성화하는 전문가 혼합(MoE) 구조를 적용해 기존 대형 모델에 근접한 성능을 제공하면서 추론 비용을 크게 낮췄다.알리바바는 4일(현지시간) 큐원4 시리즈의 첫 오픈웨이트…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218113",
-     "at": "2026-12-05 01:20",
-     "desc": "미스트랄 AI가 자동차 충돌 시 차량의 구조적 변형을 수초 만에 예측하는 모델을 선보였다. 특히 대형언어모델(LLM)에서 확인된 스케일링 법칙이 물리 시뮬레이션에도 적용된다는 연구 결과를 바탕으로 피지컬 AI 시장으로 사업 영역을 넓히고 있다.미스트랄은 3일(현지시간) 공식 블로그를 통해 물리 시뮬레이션 특화 모델 '미스트랄 크래시…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "노타, 아마존 '에르고' 공개 사흘 만에 최적화…\"필요 GPU 절반으로\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218116",
-     "at": "2026-12-04 23:34",
-     "desc": "AI 추론 솔루션 전문 노타(대표 채명수)가 아마존의 오픈웨이트 모델 '에르고(Ergo)'를 공개 사흘 만에 경량화했다. 이를 통해 100만 토큰 문맥 처리 환경에서 필요한 엔비디아 B200 GPU를 8장에서 4장으로 줄였다고 4일 밝혔다.에르고는 아마존이 직접 개발해 지난 1일(현지시간) 내놓은 오픈웨이트 모델이다. 전체 1조1000억개 매개변수 중…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "머스크도 주목한 1인 개발 게임 '슬롯바운드'의 개발 노하우 공개",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218112",
-     "at": "2026-12-04 23:37",
-     "desc": "일론 머스크 CEO가 X에 소식을 공유하며 해외에서도 화제가 된 인디게임 '슬롯바운드(Slotbound)'의 개발자가 AI로 혼자 게임을 만든 전 과정을 직접 공개한다.데브멘토(대표 이병희)는 오는 15일 스페이스쉐어 삼성역센터에서 'AI로 혼자 게임 만들어 성공하기: 슬롯바운드 개발자가 공개하는 1인 개발의 모든 것' 세미나를 연다고 4일 밝혔다.…"
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "AI 도입은 조직 설계의 문제다",
-     "url": "https://news.hada.io/topic?id=38312",
-     "at": "2026-12-04 00:35",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Qwen4-35B-A3B - 100만 토큰 컨텍스트를 지원하는 멀티모달 MoE 모델",
-     "url": "https://news.hada.io/topic?id=38350",
-     "at": "2026-12-04 12:40",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
-     "url": "https://news.hada.io/topic?id=38323",
-     "at": "2026-12-04 04:43",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "OpenAI 매출 목표 미달 우려에 기술주 매도세 확산",
-     "url": "https://news.hada.io/topic?id=38384",
-     "at": "2026-12-05 04:40",
      "desc": ""
     }
    ]
