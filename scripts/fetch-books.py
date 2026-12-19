@@ -59,9 +59,9 @@ for page in range(1, 15):
     if added == 0 and page > 1:
         break
 
-# 종이책·전자책·큰글자책이 따로 잡히므로 같은 제목은 하나로 합친다 (가장 최근 판을 대표로, 판 수만 기록)
+# 종이책·전자책·큰글자책이 따로 잡히므로 같은 제목은 하나로 합친다 (종이책(S0…)이 있으면 그중 가장 최근 판을, 없으면 가장 최근 판을 대표로, 판 수만 기록)
 merged = {}
-for b in sorted(books.values(), key=lambda x: x['date'], reverse=True):
+for b in sorted(books.values(), key=lambda x: ('/S0' in x['url'], x['date']), reverse=True):
     key = re.sub(r'\((큰글자[^)]*|[^)]*전자책[^)]*)\)|[^\w가-힣]', '', b['title'])
     if key in merged:
         merged[key]['editions'] += 1
