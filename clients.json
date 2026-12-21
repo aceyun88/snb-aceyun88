@@ -1,54 +1,76 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "_안내": "기사 본문에서 자동으로 뽑은 기관명 후보. show가 true인 것만 홈페이지에 나온다(처음 값은 3회 이상 언급). 사람이 검토해 show를 고치고, 로고 파일이 있으면 clients/영문이름.png 를 logo에 적는다. 이름·show·logo는 다음 수집 때도 보존된다. source가 calendar인 항목은 캘린더에서 사람이 확인해 넣은 것이라 다음 수집 때도 그대로 남는다.",
  "items": [
   {
    "name": "건양사이버대학교",
-   "count": 77,
-   "latest": "2026-12-14",
+   "count": 87,
+   "latest": "2026-12-21",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406121",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406133"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=408188",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=405891"
    ],
    "logo": "",
    "show": true
   },
   {
    "name": "한국AI융합비즈연구원",
-   "count": 60,
-   "latest": "2026-12-14",
+   "count": 78,
+   "latest": "2026-12-21",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406121",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406634"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=408188",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=405891"
    ],
    "logo": "",
    "show": false
   },
   {
    "name": "국립목포대학교",
-   "count": 53,
-   "latest": "2026-12-14",
+   "count": 64,
+   "latest": "2026-12-21",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406121",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406133"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=408188",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=405891"
    ],
    "logo": "",
    "show": true
   },
   {
    "name": "한국AI마케팅연구소",
-   "count": 50,
-   "latest": "2026-12-14",
+   "count": 47,
+   "latest": "2026-12-19",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406634",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=389194"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409434",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407551"
    ],
    "logo": "",
    "show": false
   },
   {
+   "name": "농업기술원",
+   "count": 29,
+   "latest": "2026-12-21",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=408188",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=405891"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "성균관대학교",
+   "count": 24,
+   "latest": "2026-12-15",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407060",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=394503"
+   ],
+   "logo": "",
+   "show": true
+  },
+  {
    "name": "한국인공지능데이터과학협회",
-   "count": 28,
+   "count": 22,
    "latest": "2026-10-03",
    "articles": [
     "https://www.fntoday.co.kr/news/articleView.html?idxno=394492",
@@ -58,30 +80,19 @@
    "show": true
   },
   {
-   "name": "기술벤처스타트업협회",
-   "count": 26,
-   "latest": "2026-07-29",
+   "name": "농협대학교",
+   "count": 21,
+   "latest": "2026-12-15",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=389211",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=386553"
-   ],
-   "logo": "",
-   "show": true
-  },
-  {
-   "name": "성균관대학교",
-   "count": 23,
-   "latest": "2026-10-03",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=394503",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=394492"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407060",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=387585"
    ],
    "logo": "",
    "show": true
   },
   {
    "name": "건국대학교",
-   "count": 22,
+   "count": 21,
    "latest": "2026-10-27",
    "articles": [
     "https://www.fntoday.co.kr/news/articleView.html?idxno=396309",
@@ -92,22 +103,44 @@
   },
   {
    "name": "한국평생교육진흥원",
-   "count": 21,
-   "latest": "2026-12-13",
+   "count": 20,
+   "latest": "2026-12-07",
    "articles": [
-    "https://aceyun88.tistory.com/33",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=403908"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=403908",
+    "https://koreaiin.com/news/993486"
    ],
    "logo": "",
    "show": true
   },
   {
-   "name": "한국치유농업학회",
-   "count": 21,
-   "latest": "2026-07-05",
+   "name": "기술벤처스타트업협회",
+   "count": 20,
+   "latest": "2026-07-29",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=387585",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=387019"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=389211",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=386553"
+   ],
+   "logo": "",
+   "show": true
+  },
+  {
+   "name": "공주시민대학",
+   "count": 19,
+   "latest": "2026-12-16",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407583",
+    "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=01000000&gisa_idx=82414&date_y=0&date_m=0"
+   ],
+   "logo": "",
+   "show": true
+  },
+  {
+   "name": "공주시",
+   "count": 18,
+   "latest": "2026-12-16",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407583",
+    "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=01000000&gisa_idx=82414&date_y=0&date_m=0"
    ],
    "logo": "",
    "show": true
@@ -124,18 +157,7 @@
    "show": true
   },
   {
-   "name": "미래지식교육원",
-   "count": 15,
-   "latest": "2026-10-27",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=396309",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=389194"
-   ],
-   "logo": "",
-   "show": true
-  },
-  {
-   "name": "농협대학교",
+   "name": "한국치유농업학회",
    "count": 15,
    "latest": "2026-07-05",
    "articles": [
@@ -146,34 +168,23 @@
    "show": true
   },
   {
-   "name": "가톨릭관동대학교",
+   "name": "미래지식교육원",
    "count": 14,
-   "latest": "2026-12-08",
+   "latest": "2026-10-27",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=403024",
-    "https://koreaiin.com/news/989358"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=396309",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=389194"
    ],
    "logo": "",
    "show": true
   },
   {
-   "name": "농업기술원",
+   "name": "가톨릭관동대학교",
    "count": 13,
-   "latest": "2026-12-14",
+   "latest": "2026-12-08",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406121",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406133"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "서울미디어대학원대학교",
-   "count": 10,
-   "latest": "2026-12-04",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=403059",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=388024"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=403024",
+    "https://koreaiin.com/news/989358"
    ],
    "logo": "",
    "show": true
@@ -201,23 +212,12 @@
    "show": true
   },
   {
-   "name": "한성대학교",
+   "name": "서울미디어대학원대학교",
    "count": 9,
-   "latest": "2026-10-12",
+   "latest": "2026-12-04",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=395103",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=393491"
-   ],
-   "logo": "",
-   "show": true
-  },
-  {
-   "name": "한국AI영상제작협회",
-   "count": 9,
-   "latest": "2026-07-29",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=389211",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=383827"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=403059",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=388024"
    ],
    "logo": "",
    "show": true
@@ -229,6 +229,17 @@
    "articles": [
     "https://www.fntoday.co.kr/news/articleView.html?idxno=403036",
     "https://blog.naver.com/aceyun88/224505468244"
+   ],
+   "logo": "",
+   "show": true
+  },
+  {
+   "name": "한성대학교",
+   "count": 8,
+   "latest": "2026-10-12",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=395103",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=393491"
    ],
    "logo": "",
    "show": true
@@ -300,23 +311,12 @@
    "show": true
   },
   {
-   "name": "공주시",
+   "name": "에이전시",
    "count": 6,
-   "latest": "2026-12-14",
+   "latest": "2026-12-16",
    "articles": [
-    "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02030000&gisa_idx=82284&date_y=0&date_m=0",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=403004"
-   ],
-   "logo": "",
-   "show": true
-  },
-  {
-   "name": "작은도서관",
-   "count": 6,
-   "latest": "2026-12-10",
-   "articles": [
-    "https://aceyun88.tistory.com/29",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=403004"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407556",
+    "https://www.koreaiin.com/news/1002322"
    ],
    "logo": "",
    "show": true
@@ -354,12 +354,12 @@
    "show": true
   },
   {
-   "name": "공주시민대학",
+   "name": "홍보위원",
    "count": 5,
-   "latest": "2026-12-14",
+   "latest": "2026-12-19",
    "articles": [
-    "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02030000&gisa_idx=82284&date_y=0&date_m=0",
-    "https://blog.naver.com/aceyun88/224502197866"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409442",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409434"
    ],
    "logo": "",
    "show": true
@@ -371,6 +371,17 @@
    "articles": [
     "https://koreaiin.com/news/989305",
     "https://www.fntoday.co.kr/news/articleView.html?idxno=403004"
+   ],
+   "logo": "",
+   "show": true
+  },
+  {
+   "name": "작은도서관",
+   "count": 5,
+   "latest": "2026-12-03",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=403004",
+    "https://blog.naver.com/aceyun88/224498798002"
    ],
    "logo": "",
    "show": true
@@ -408,26 +419,46 @@
    "show": true
   },
   {
-   "name": "농촌진흥청",
+   "name": "과기정통부",
    "count": 4,
-   "latest": "2026-06-04",
+   "latest": "2026-12-19",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=385583",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=385543"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409415",
+    "https://www.koreaiin.com/news/1000632"
    ],
    "logo": "",
    "show": true
   },
   {
-   "name": "국립식량과학원",
+   "name": "6차시",
    "count": 4,
-   "latest": "2026-06-04",
+   "latest": "2026-12-14",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=385583",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=385543"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=406970"
    ],
    "logo": "",
    "show": true
+  },
+  {
+   "name": "건강대학",
+   "count": 3,
+   "latest": "2026-12-21",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409455"
+   ],
+   "logo": "",
+   "show": true
+  },
+  {
+   "name": "하남시",
+   "count": 3,
+   "latest": "2026-12-19",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409442",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=385301"
+   ],
+   "logo": "",
+   "show": false
   },
   {
    "name": "한국힐링교육센터",
@@ -470,6 +501,17 @@
    ],
    "logo": "",
    "show": false
+  },
+  {
+   "name": "한국AI영상제작협회",
+   "count": 3,
+   "latest": "2026-07-29",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=389211",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=383827"
+   ],
+   "logo": "",
+   "show": true
   },
   {
    "name": "치유농업연구소",
@@ -516,14 +558,111 @@
    "show": true
   },
   {
-   "name": "장흥군청",
+   "name": "농촌진흥청",
    "count": 3,
-   "latest": "2026-01-21",
+   "latest": "2026-06-04",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375379"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=385583",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=385543"
    ],
    "logo": "",
    "show": true
+  },
+  {
+   "name": "국립식량과학원",
+   "count": 3,
+   "latest": "2026-06-04",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=385583",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=385543"
+   ],
+   "logo": "",
+   "show": true
+  },
+  {
+   "name": "국제나은병원",
+   "count": 2,
+   "latest": "2026-12-21",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409455"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "공동연구센터",
+   "count": 2,
+   "latest": "2026-12-21",
+   "articles": [
+    "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=83124&date_y=0&date_m=0",
+    "https://www.koreaiin.com/news/1007137"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "000원",
+   "count": 2,
+   "latest": "2026-12-20",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409449",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=408879"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "K컬처",
+   "count": 2,
+   "latest": "2026-12-19",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409442",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409434"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "공주시평생학습관",
+   "count": 2,
+   "latest": "2026-12-16",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407583",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=406970"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "한국지식재산보호원",
+   "count": 2,
+   "latest": "2026-12-15",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407274"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "농업혁신자문위원",
+   "count": 2,
+   "latest": "2026-12-15",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407060"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "10시",
+   "count": 2,
+   "latest": "2026-12-15",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407060",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=406997"
+   ],
+   "logo": "",
+   "show": false
   },
   {
    "name": "원주시농업기술센터",
@@ -686,28 +825,6 @@
    "show": false
   },
   {
-   "name": "한국지역난방공사",
-   "count": 2,
-   "latest": "2026-06-17",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=386390",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375660"
-   ],
-   "logo": "",
-   "show": true
-  },
-  {
-   "name": "군위농업기술센터",
-   "count": 2,
-   "latest": "2026-06-02",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=385444",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375379"
-   ],
-   "logo": "",
-   "show": true
-  },
-  {
    "name": "실버여가문화연구소",
    "count": 2,
    "latest": "2026-06-01",
@@ -718,11 +835,161 @@
    "show": false
   },
   {
-   "name": "하남시",
-   "count": 2,
-   "latest": "2026-05-31",
+   "name": "체험센터",
+   "count": 1,
+   "latest": "2026-12-21",
    "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=385301"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409455"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "에스원",
+   "count": 1,
+   "latest": "2026-12-21",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409455"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "복합지원센터",
+   "count": 1,
+   "latest": "2026-12-21",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409455"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "900원",
+   "count": 1,
+   "latest": "2026-12-20",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409449"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "500원",
+   "count": 1,
+   "latest": "2026-12-20",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409449"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "서울경제진흥원",
+   "count": 1,
+   "latest": "2026-12-19",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409434"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "장두원",
+   "count": 1,
+   "latest": "2026-12-19",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409415"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "딥페이크표시",
+   "count": 1,
+   "latest": "2026-12-19",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409415"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "화면캡처",
+   "count": 1,
+   "latest": "2026-12-18",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=408879"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "AI융합비즈연구원",
+   "count": 1,
+   "latest": "2026-12-18",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=408879"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "지식재산처",
+   "count": 1,
+   "latest": "2026-12-15",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407274"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "이화여자대학교",
+   "count": 1,
+   "latest": "2026-12-15",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407060"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "화학공학부",
+   "count": 1,
+   "latest": "2026-12-15",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407060"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "신구대학교",
+   "count": 1,
+   "latest": "2026-12-15",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407060"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "협동조합경영학회",
+   "count": 1,
+   "latest": "2026-12-15",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407060"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "11시",
+   "count": 1,
+   "latest": "2026-12-15",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=407060"
    ],
    "logo": "",
    "show": false
@@ -753,6 +1020,36 @@
    "latest": "2026-12-14",
    "articles": [
     "https://www.fntoday.co.kr/news/articleView.html?idxno=406121"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "5차시",
+   "count": 1,
+   "latest": "2026-12-14",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=406970"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "4차시",
+   "count": 1,
+   "latest": "2026-12-14",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=406970"
+   ],
+   "logo": "",
+   "show": false
+  },
+  {
+   "name": "국정원",
+   "count": 1,
+   "latest": "2026-12-14",
+   "articles": [
+    "https://www.koreaiin.com/news/1000632"
    ],
    "logo": "",
    "show": false
@@ -1118,6 +1415,16 @@
    "show": true
   },
   {
+   "name": "한국지역난방공사",
+   "count": 1,
+   "latest": "2026-06-17",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=386390"
+   ],
+   "logo": "",
+   "show": true
+  },
+  {
    "name": "경찰청",
    "count": 1,
    "latest": "2026-06-17",
@@ -1198,6 +1505,16 @@
    "show": false
   },
   {
+   "name": "군위농업기술센터",
+   "count": 1,
+   "latest": "2026-06-02",
+   "articles": [
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=385444"
+   ],
+   "logo": "",
+   "show": true
+  },
+  {
    "name": "디지털전환교육원",
    "count": 1,
    "latest": "2026-05-31",
@@ -1248,257 +1565,17 @@
    "show": false
   },
   {
-   "name": "4차산업혁명연구원",
-   "count": 1,
-   "latest": "2026-04-22",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=382844"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "디지틸융합교육원",
-   "count": 1,
-   "latest": "2026-04-22",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=382844"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "한국IT전문가협회",
-   "count": 1,
-   "latest": "2026-04-21",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=382821"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "한국정보통신공사협회",
-   "count": 1,
-   "latest": "2026-04-21",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=382821"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "자문위원",
-   "count": 1,
-   "latest": "2026-04-18",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=382643"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "10시",
-   "count": 1,
-   "latest": "2026-03-27",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=380915"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "창의융합대학",
-   "count": 1,
-   "latest": "2026-03-16",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=379907"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "구매처",
-   "count": 1,
-   "latest": "2026-03-10",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=379444"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "AI수석연구원",
-   "count": 1,
-   "latest": "2026-02-28",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=378576"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "농복연계협회",
-   "count": 1,
-   "latest": "2026-02-12",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=377403"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "농협주부대학",
-   "count": 1,
-   "latest": "2026-02-02",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=376302"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "융합연구소",
-   "count": 1,
-   "latest": "2026-01-26",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375720"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "인재개발원",
-   "count": 1,
-   "latest": "2026-01-26",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375720"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "한국농어촌공사",
-   "count": 1,
-   "latest": "2026-01-26",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375720"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "한국도로공사",
-   "count": 1,
-   "latest": "2026-01-26",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375720"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "근로복지공단",
-   "count": 1,
-   "latest": "2026-01-26",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375720"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "송파구청",
-   "count": 1,
-   "latest": "2026-01-26",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375720"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "보령시",
-   "count": 1,
-   "latest": "2026-01-26",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375720"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "신안군",
-   "count": 1,
-   "latest": "2026-01-26",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375720"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "전주문화재단",
-   "count": 1,
-   "latest": "2026-01-26",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375720"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "좋은예감미디어연구소",
-   "count": 1,
-   "latest": "2026-01-26",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375720"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "여성인력개발센터",
-   "count": 1,
-   "latest": "2026-01-24",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375657"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "한국소상공인마케팅협회",
-   "count": 1,
-   "latest": "2026-01-24",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375657"
-   ],
-   "logo": "",
-   "show": true
-  },
-  {
-   "name": "상공회의소",
-   "count": 1,
-   "latest": "2026-01-24",
-   "articles": [
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=375660"
-   ],
-   "logo": "",
-   "show": false
-  },
-  {
-   "name": "공무원",
+   "name": "장흥군청",
    "count": 1,
    "latest": "2026-01-21",
    "articles": [
     "https://www.fntoday.co.kr/news/articleView.html?idxno=375379"
    ],
    "logo": "",
-   "show": false
+   "show": true
   },
   {
-   "name": "장흥군",
+   "name": "공무원",
    "count": 1,
    "latest": "2026-01-21",
    "articles": [

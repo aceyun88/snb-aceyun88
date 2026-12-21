@@ -1,6 +1,675 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "title": "[윤성임 AI리터러시] 17배 빨라진 손, 확인할 시간은 어디서 오나 - 스카이다이브가 드러낸 감독의 값",
+   "date": "2026-12-21",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408188",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/408188_329334_210.png"
+  },
+  {
+   "title": "[윤성임 AI리터러시] AI 티를 지우는 스킬 세 가지, 취향은 어디서 오는가",
+   "date": "2026-12-21",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=405891",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/405891_328106_1156.png"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 챗GPT 마케팅 플러그인, 기획에서 발송까지 한 대화에 - 남는 것은 승인 기록입니다",
+   "date": "2026-12-21",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409385",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/409385_329778_3747.png"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 98세도 챗GPT로 그림을 그립니다 - 시니어 AI 교육, 세 현장에서 배운 법",
+   "date": "2026-12-21",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409455",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/409455_329846_333_v150.jpg"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 앤트로픽 클로드 EFS 공개 베타 - AI에 맡긴 가게 자료, 어디에 남나",
+   "date": "2026-12-21",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=83134&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] LG전자·서울대 피지컬 AI 공동연구센터 - 로봇이 물건을 집고 옮기는 일을 배웁니다",
+   "date": "2026-12-21",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=83124&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 뮤즈 글리머 1.5, 내 가게 컴퓨터에서 인터넷 없이 돌린다 - 32GB 램으로 100만 토큰",
+   "date": "2026-12-21",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=83114&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI활용법] 앤트로픽 EFS 공개 베타, 클로드로 만든 앱도 데이터 무보존 - 저장소는 고객 클라우드",
+   "date": "2026-12-21",
+   "url": "https://www.koreaiin.com/news/1007371",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] LG전자, 서울대와 피지컬 AI 공동연구센터 - 클로이드가 배우는 세 가지 기술",
+   "date": "2026-12-21",
+   "url": "https://www.koreaiin.com/news/1007137",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 뮤즈 글리머 1.5, 인터넷 없이 내 PC에서 돌린다 - 300억 오픈 모델 달라진 다섯 가지",
+   "date": "2026-12-21",
+   "url": "https://www.koreaiin.com/news/1006909",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 피클·뮤즈·닷츠, AI 비서는 왜 기억을 지우는 법부터 다를까",
+   "date": "2026-12-20",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409449",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/409449_329834_2418.png"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 60세 이상 AI 경험률 3.8%에서 13.4% - 어르신 손님 달라지면 가게는 무엇을 바꿀까",
+   "date": "2026-12-20",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=83104&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 제미나이 헬륨, 코딩 비용 20~30% 줄었다 - 사장님 가게 AI 일손에 바뀌는 것",
+   "date": "2026-12-20",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=83074&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 예약 전화는 피클, 인스타는 뮤즈, 일정은 닷츠 - 사장님 가게에 나눠 쓰는 법",
+   "date": "2026-12-20",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82984&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI활용법] 98세도 챗GPT로 그림을 그립니다 - 시니어 AI, 말로 묻고 기록하는 세 가지",
+   "date": "2026-12-20",
+   "url": "https://www.koreaiin.com/news/1006612",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 제미나이 헬륨, 같은 값에 40% 덜 쓰고 2배 빠르다 - 하이드로젠과 달라진 다섯 가지",
+   "date": "2026-12-20",
+   "url": "https://www.koreaiin.com/news/1006515",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 피클, 뮤즈, 닷츠 세 AI 비서 - 기억과 승인 방식 한눈에 비교",
+   "date": "2026-12-20",
+   "url": "https://www.koreaiin.com/news/1006065",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 챗GPT 첫 애플워치 앱은 도츠 전용 - 기업과 교육은 아직 못 쓰는 이유 세 칸",
+   "date": "2026-12-20",
+   "url": "https://www.koreaiin.com/news/1006036",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "실리콘밸리 AI 영화제 빛낸 ‘우리 소상공인’의 품격… 한삼우리옷·홍한복·벨로 케이터링 호평",
+   "date": "2026-12-20",
+   "url": "https://www.koreaiin.com/news/1006021",
+   "source": "한국IT산업뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "[윤성임 AI활용법] 미스트랄 5 나노, 플래시가 오픈웨이트로 풀렸습니다 - 서버 한 장에서 도는 AI, 기관이 먼저 볼 세 칸",
+   "date": "2026-12-20",
+   "url": "https://www.koreaiin.com/news/1005986",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "실리콘밸리 AI 영화제 빛낸 ‘우리 소상공인’의 품격… 한삼우리옷·홍한복·벨로 케이터링 호평",
+   "date": "2026-12-19",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409442",
+   "source": "파이낸스투데이",
+   "series": "기사",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/409442_329821_125_v150.jpg"
+  },
+  {
+   "title": "“기술은 미래를 열고, 사람은 감동을 완성한다”… ‘SVAIFF KOREA 2026’, 한복의 품격으로 세계를 홀리다",
+   "date": "2026-12-19",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409434",
+   "source": "파이낸스투데이",
+   "series": "기사",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/409434_329811_2548_v150.jpg"
+  },
+  {
+   "title": "[윤성임 AI리터러시] AI기본법 개정 초안, AI가 결정할 때 사람은 알아야 합니다 - 고지와 감독, 남는 세 가지 질문",
+   "date": "2026-12-19",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409415",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/409415_329804_292_v150.jpg"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 오픈AI 도츠, 애플워치에서 손목 비서가 됐습니다 - 사장님이 먼저 확인할 세 가지",
+   "date": "2026-12-19",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82934&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 미스트랄 5 나노, 플래시가 오픈웨이트로 풀렸습니다 - 가게 AI 도구 요금이 내려갈 수 있는 이유 세 가지",
+   "date": "2026-12-19",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82854&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] AI가 대신 장 보고 결제합니다 - 에이전틱 AI 커넥트 2026, 사장님 가게가 먼저 준비할 세 줄",
+   "date": "2026-12-19",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82794&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] AI기본법 개정 초안, 사장님 가게에도 해당될까 - 채용과 AI 홍보물, 먼저 볼 세 가지",
+   "date": "2026-12-19",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82744&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 챗GPT 마케팅 플러그인, 사장님 가게 홍보를 한 대화로 - 먼저 준비할 세 가지",
+   "date": "2026-12-19",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82694&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 제미나이에게 가게 일을 맡기는 순서 - 딥 리서치, 나노 바나나 3, 예약까지",
+   "date": "2026-12-19",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82654&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "“기술은 미래를 열고, 사람은 감동을 완성한다”… ‘SVAIFF KOREA 2026’, 한복의 품격으로 세계를 홀리다",
+   "date": "2026-12-19",
+   "url": "https://www.koreaiin.com/news/1005951",
+   "source": "한국IT산업뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "[윤성임 AI활용법] AI 에이전트 오픈랩에 결제 실증까지, 기관은 내년 예산부터 봅니다 - 에이전틱 AI 커넥트 2026이 그린 세 칸",
+   "date": "2026-12-19",
+   "url": "https://www.koreaiin.com/news/1005923",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] AI기본법 개정 초안, 병원과 은행, 채용기업도 AI 활용을 알려야 합니다 - 기관이 먼저 정할 세 가지 기록",
+   "date": "2026-12-19",
+   "url": "https://www.koreaiin.com/news/1005834",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 챗GPT 마케팅 플러그인, 캠페인 하나가 한 대화에서 끝납니다 - 기관이 먼저 정할 세 가지 권한",
+   "date": "2026-12-19",
+   "url": "https://www.koreaiin.com/news/1005670",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 제미나이를 검색창이 아니라 직원으로 씁니다 - 기관이 정할 다섯 단계와 세 개의 승인 지점",
+   "date": "2026-12-19",
+   "url": "https://www.koreaiin.com/news/1005633",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 바이트댄스 시댄스 2.6, 오늘 밤 API로 열렸습니다 - 30초, 참조 50개, 초당 0.62달러, 기관이 먼저 정할 세 칸",
+   "date": "2026-12-19",
+   "url": "https://www.koreaiin.com/news/1005590",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 직원 PC에 AI 에이전트가 들어왔습니다 - 메타 뮤즈 윈도우 앱이 요청하는 세 가지 권한",
+   "date": "2026-12-19",
+   "url": "https://www.koreaiin.com/news/1004977",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 생성형AI 시대, 배움의 무게중심이 學에서 習으로 - 강의 내용을 AI에 다시 묻는 사람 넷 중 하나",
+   "date": "2026-12-18",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=407551",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/407551_328995_4329_v150.jpg"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 농축산임업분야 실증 성과 사례, 농사일의 숫자를 아는 농가가 AI를 부립니다",
+   "date": "2026-12-18",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406112",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/406112_328255_5640_v150.jpg"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 개인용 AI에이전트 메타 뮤즈, 대신 눌러 주는 PC, 남는 것은 승인 기록입니다 - 내 컴퓨터를 만지는 에이전트와 일하는 법",
+   "date": "2026-12-18",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408879",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/408879_329618_5052.png"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 바이트댄스 시댄스 2.6, 가게 홍보영상 초당 137원부터 - 사장님이 먼저 계산할 세 가지",
+   "date": "2026-12-18",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82644&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 매장 사진 한 장으로 30초 광고가 됩니다 - 뮤즈 이미지·비디오 2, 사장님이 먼저 정할 세 가지",
+   "date": "2026-12-18",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82614&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 1,000명 보안 인재 뉴스, 우리 가게와 무관하지 않습니다 - 사장님이 오늘 바꿀 세 가지",
+   "date": "2026-12-18",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82604&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 챗GPT가 우리 가게를 추천하게 하려면 - 도메인 한 장, 로봇 허용 한 줄, 질문 하나",
+   "date": "2026-12-18",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82594&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI활용법] 1,000명을 키운다는데 우리 기관은 몇 명입니까 - 오픈AI 코리아 사이버 액션 플랜 2.0이 남긴 세 칸",
+   "date": "2026-12-18",
+   "url": "https://www.koreaiin.com/news/1004817",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 네이버 블로그만으로는 AI 답변에 닿지 못합니다 - 학습용과 검색용 크롤러, 기관이 먼저 확인할 세 곳",
+   "date": "2026-12-18",
+   "url": "https://www.koreaiin.com/news/1004626",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 말이 끝나기를 기다리지 않는 AI - 제미나이 라이브 듀플렉스 1이 바꾼 대화의 순서, 기관이 정할 세 칸",
+   "date": "2026-12-18",
+   "url": "https://www.koreaiin.com/news/1004497",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 보안 AI는 아무에게나 팔지 않습니다 - 제미나이 티타늄이 기관에 남긴 자격 심사와 검증의 경계",
+   "date": "2026-12-18",
+   "url": "https://www.koreaiin.com/news/1004314",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 폴더를 여는 순간 에이전트가 먼저 실행됩니다 - AI 훌루드, 설정 파일 공격에 기관이 점검할 다섯 곳",
+   "date": "2026-12-18",
+   "url": "https://www.koreaiin.com/news/1003691",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 말로 부리는 컴퓨터, 17배 빨라진 손 - 스카이다이브가 기관에 남긴 권한 세 칸과 시간 한도",
+   "date": "2026-12-18",
+   "url": "https://www.koreaiin.com/news/1003540",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 챗GPT 15가지 기능, 기관은 셋만 보면 됩니다 - 대화창이 작업 공간이 되면서 달라진 메모리·요금제·승인 지점",
+   "date": "2026-12-18",
+   "url": "https://www.koreaiin.com/news/1003424",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 60초 홍보영상, 이제 샷 목록부터 AI와 짭니다 - 구글 플로우 에이전트 개편, 기관이 승인 지점으로 남길 세 곳",
+   "date": "2026-12-18",
+   "url": "https://www.koreaiin.com/news/1003303",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 노래를 만들기 전에 설계도부터 - 구글 리리아 4, 기관이 계약 전에 볼 세 줄",
+   "date": "2026-12-18",
+   "url": "https://www.koreaiin.com/news/1003145",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 빠른 실행의 값은 승인 네 칸에 있습니다 - 네이버 버드, 기관이 먼저 확인할 연결 범위와 열쇠 분리",
+   "date": "2026-12-18",
+   "url": "https://www.koreaiin.com/news/1002946",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 위젯은 작은 계약입니다 - 앱이 닫혀 있어도 일하는 화면의 세 조건",
+   "date": "2026-12-17",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=407591",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/407005_328740_4232.png"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 네이버 개인형 AI 에이전트 '버드', 대신 눌러 주는 비서의 네 칸 - 빨라진 실행과 늦춰진 확정 사이",
+   "date": "2026-12-17",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=407744",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/407005_328740_4232.png"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 손님이 맞장구를 쳐도 끊기지 않는 AI - 우리 가게 전화 응대에 쓸 때와 아직 이른 때",
+   "date": "2026-12-17",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82584&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 보안 AI는 우리 가게에 오지 않습니다 - 대신 점검 결과로 옵니다, 사장님이 물을 세 가지",
+   "date": "2026-12-17",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82574&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 문의는 AI가 나누고 결정은 사장님이 - 작은 판단 모델이 가게에서 맡는 세 자리",
+   "date": "2026-12-17",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82544&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] AI에게 홈페이지 맡긴 사장님, 저장소 열쇠부터 챙기십시오 - AI 코딩 에이전트를 노린 웜에서 가게가 지킬 세 가지",
+   "date": "2026-12-17",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82484&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 말로 시키는 컴퓨터, 사장님 가게는 아직 맥이 필요합니다 - 스카이다이브를 보고 준비할 세 가지",
+   "date": "2026-12-17",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82474&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 챗GPT 15가지 기능, 사장님은 하나만 고르면 됩니다 - 예약 작업·시트 애드온·심층 리서치를 가게 업무에 붙이는 법",
+   "date": "2026-12-17",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82464&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI활용법] 판단만 하는 작은 모델이 에이전트를 빠르게 합니다 - 엔비디아 네모트론 3.5 디시전, 기관이 정할 기준 세 칸",
+   "date": "2026-12-17",
+   "url": "https://www.koreaiin.com/news/1003966",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[AI 에이전트강사코치 윤성임] 2026 AX농업포럼 현장 후기, AI 로보틱스와 농협이 여는 미래 농업",
+   "date": "2026-12-17",
+   "url": "https://blog.naver.com/aceyun88/224519799483",
+   "source": "네이버 블로그",
+   "series": "강의 후기"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 영상 한 편에 남는 세 가지 책임 - 플로우 에이전트가 편해질수록 사람이 쥘 결정",
+   "date": "2026-12-16",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408145",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/407005_328740_4232.png"
+  },
+  {
+   "title": "소셜앤비즈, 공주시 평생학습관 ‘공주시민대학 AI 활용 교육’ 성료…시민 작가 시화집 《공주, 마음에 담다》 출간 결실",
+   "date": "2026-12-16",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=407583",
+   "source": "파이낸스투데이",
+   "series": "기사",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/407583_329033_1931_v150.jpg"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 2026년의 단어는 에이전시 - AI와 나눠 가진 결정권, 그 선을 어디에 그을까",
+   "date": "2026-12-16",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=407556",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/407556_329001_385.png"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 가게 60초 영상, 로고와 사진만 올리면 장면부터 짜 줍니다 - 플로우 에이전트로 사장님이 아낄 세 가지",
+   "date": "2026-12-16",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82454&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 가게 영상 배경음, 이제 한 소절만 다시 만듭니다 - 리리아 4로 사장님이 챙길 세 가지",
+   "date": "2026-12-16",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82444&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 손님이 AI에게 예약을 맡깁니다 - 가게 정보부터 정확해야 하는 세 가지",
+   "date": "2026-12-16",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82434&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 홈 화면 한 장이 오늘의 판이 됩니다 - 클로드 위젯으로 주문과 재고를 눈에 붙이는 법",
+   "date": "2026-12-16",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82424&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] AI 구독료, 한 모델로 다 쓰면 새는 돈이 있습니다 - 일을 세 층으로 나누는 라우터 감각",
+   "date": "2026-12-16",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82404&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "소셜앤비즈, 공주시 평생학습관 ‘공주시민대학 AI 활용 교육’ 성료…시민 작가 시화집 《공주, 마음에 담다》 출간 결실",
+   "date": "2026-12-16",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=01000000&gisa_idx=82414&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "[윤성임 AI활용법] 홈 화면에 놓이는 작은 AI, 기관이 먼저 볼 세 조건 - 클로드 위젯 베타의 갱신 주기·요청 한도·데이터 자리",
+   "date": "2026-12-16",
+   "url": "https://www.koreaiin.com/news/1002570",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "소셜앤비즈, 공주시 평생학습관 ‘공주시민대학 AI 활용 교육’ 성료…시민 작가 시화집 《공주, 마음에 담다》 출간 결실",
+   "date": "2026-12-16",
+   "url": "https://www.koreaiin.com/news/1002510",
+   "source": "한국IT산업뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "[윤성임 AI활용법] AI가 모델을 고르는 시대, 기관이 남길 세 줄 - 클로드 엔터프라이즈 모델 라우터 베타의 조건",
+   "date": "2026-12-16",
+   "url": "https://www.koreaiin.com/news/1002429",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 2026년 올해의 단어는 에이전시, 기관이 다시 긋는 결정권의 경계 - 챗봇에서 에이전트로 넘어간 1년, 승인 지점과 실행 기록, 되돌림 세 줄을 남겨야 한다",
+   "date": "2026-12-16",
+   "url": "https://www.koreaiin.com/news/1002322",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI리터러시] AI가 본 사진과 사람이 내린 판정 사이 - 위조상품 확인 서비스가 남긴 여섯 줄의 조건",
+   "date": "2026-12-15",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=407274",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/407274_328872_4339_v150.jpg"
+  },
+  {
+   "title": "2026 AX농업포럼 성료, 농업 현장과 만난 AI 로보틱스 생태계",
+   "date": "2026-12-15",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=407060",
+   "source": "파이낸스투데이",
+   "series": "기사",
+   "image": "https://cdn.fntoday.co.kr/news/photo/202612/407060_328781_575.png"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] AI가 답을 다 해 주는 시대, 마지막 결정은 사장님 몫입니다 - 값과 환불, 손님께 보내는 말, 직원에게 맡긴 일 셋은 손에 쥐고 계십시오",
+   "date": "2026-12-15",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82394&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 직원 AI 교육, 강의만 듣고 끝내면 남는 게 없습니다",
+   "date": "2026-12-15",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82374&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 손님이 가짜 같다고 할 때, 사장님이 챙길 세 가지 - 영수증 한 장과 상품 사진이 환불을 가릅니다",
+   "date": "2026-12-15",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82354&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 대기업과 35포인트 벌어진 AI 격차, 우리 가게는 왜 매일 못 쓸까",
+   "date": "2026-12-15",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82344&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] AI 안경이 매장 앞에서 가격을 묻는다 - 사장님이 준비할 세 가지",
+   "date": "2026-12-15",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82314&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] AI가 우리 가게 홈페이지를 먼저 뒤진다 - 예약·쿠폰 페이지에 숨겨 둘 가짜 문 하나",
+   "date": "2026-12-15",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82304&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI활용법] 직무별 AI 교육 26.4배, 기관 교육계획이 다시 쓰는 네 줄",
+   "date": "2026-12-15",
+   "url": "https://www.koreaiin.com/news/1002190",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 위조상품 확인은 AI가 1차, 판정은 상표권자가 한다 - 소비자·권리자·플랫폼을 잇는 3자 구조와 기관이 확인할 네 가지",
+   "date": "2026-12-15",
+   "url": "https://www.koreaiin.com/news/1002023",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 매일 6%, 핵심 업무 20%가 말하는 것 - OECD 62개국 7만 명 조사와 기관이 물어야 할 네 가지",
+   "date": "2026-12-15",
+   "url": "https://www.koreaiin.com/news/1001788",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] AI 안경 3강 지형, 승부는 렌즈가 아니라 에이전트에서 갈린다 - 메타 85%, 삼성 41g, 중국은 화면형 71%",
+   "date": "2026-12-15",
+   "url": "https://www.koreaiin.com/news/1001496",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] AI 공격자에게 게임을 깔아 두면 2.7배 느려진다 - 기관이 미끼와 탐지를 함께 설계하는 법",
+   "date": "2026-12-15",
+   "url": "https://www.koreaiin.com/news/1001364",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] 모두의 AI 3사 전면 개방, 기관과 교육 현장이 주목할 실행 격차 - SKT 에이닷올, KT 이음큐브, 카카오 톡톡박사 3색 인프라 분석",
+   "date": "2026-12-15",
+   "url": "https://www.koreaiin.com/news/1001044",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "소셜앤비즈 윤성임 대표, 공주시 평생학습관 공주시민대학 AI 활용 교육 5차시까지 순항, 캔바·플로우·캡컷·브이스토리, 도구마다 맡길 일이 다르다",
+   "date": "2026-12-15",
+   "url": "https://www.koreaiin.com/news/1000806",
+   "source": "한국IT산업뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "메가라이브 콘솔 하나로 강의실이 방송이 되다, 국립목포대 6차산업홍보매니저 과정",
+   "date": "2026-12-15",
+   "url": "https://www.koreaiin.com/news/1000776",
+   "source": "한국IT산업뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "[윤성임 AI활용법] 곡 한 편이 55초에 나온다, 8GB 노트북에서 도는 음악 AI - ACE Music v1 Flash의 루프형 구조와 라이선스 세 갈래",
+   "date": "2026-12-15",
+   "url": "https://www.koreaiin.com/news/1000771",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
   {
    "title": "[윤성임 AI 리터러시] EBS AI이솦 , 무료 AI 교실은 열렸는데, 왜 아직 아무도 앉지 않는가",
    "date": "2026-12-14",
@@ -30,6 +699,92 @@
    "url": "https://koreaiin.com/news/1000776",
    "source": "한국IT산업뉴스",
    "series": "기사"
+  },
+  {
+   "title": "[윤성임 AI리터러시] 12월 15일 '모두의 AI' 동시 개방, 출장 KTX·청약 판별·카톡 한글 수정까지 내 일이 이렇게 달라진다",
+   "date": "2026-12-14",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406997",
+   "source": "파이낸스투데이",
+   "series": "AI 리터러시 칼럼",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/406997_328723_3739_v150.jpg"
+  },
+  {
+   "title": "소셜앤비즈, 공주시 평생학습관 공주시민대학 AI 활용 교육 5차시까지 순항, 이번 주 6차시 종강 앞둬",
+   "date": "2026-12-14",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406970",
+   "source": "파이낸스투데이",
+   "series": "기사",
+   "image": "https://www.fntoday.co.kr/news/thumbnail/202612/406970_328692_4159_v150.jpg"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 내일부터 열리는 '모두의 AI', 사장님은 어디로 들어가야 할까 - SKT 전화 대행·KT 청약/매물·카카오 카톡 선톡, 3사 알짜 비교",
+   "date": "2026-12-14",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82294&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 매장 배경음악, 이제 내 컴퓨터에서 만든다 - 무료로 쓰기 전에 확인할 세 가지",
+   "date": "2026-12-14",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82274&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 우리 가게 영상도 AI로 만드는 시대 - 12월 17일 무료로 볼 수 있는 AI 영화제",
+   "date": "2026-12-14",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82264&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] \"에이전트가 알아서 결제했다고요?\" - 사장님이 잠가야 할 자율 실행 3대 안전고리",
+   "date": "2026-12-14",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82254&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] AI 직원에게 가게 일을 맡기려면 명부부터 - 지원사업 담당자와 사업장 대표가 함께 볼 세 가지",
+   "date": "2026-12-14",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82244&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 메뉴판 글자까지 AI가 그린다지만 - 미드저니 V9, 사장님이 알아 둘 세 가지",
+   "date": "2026-12-14",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82234&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 가게 사진과 통화, 폰 안에서 끝나는 AI가 나왔습니다 - 아직은 개발자용, 사장님이 알아 둘 세 가지",
+   "date": "2026-12-14",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82224&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "소셜앤비즈 윤성임 대표, 공주시 평생학습관 공주시민대학 AI 활용 교육 5차시까지 순항, 동네 가게 전단부터 홍보 영상까지 시민이 직접",
+   "date": "2026-12-14",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=01000000&gisa_idx=82284&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "기사"
+  },
+  {
+   "title": "[윤성임 AI활용법] 57개국 1,213편 AI 영화, 12월 17일 삼성동에 모인다 - SVAIFF KOREA 2026 관전 포인트",
+   "date": "2026-12-14",
+   "url": "https://www.koreaiin.com/news/1000692",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
+  },
+  {
+   "title": "[윤성임 AI활용법] AI 에이전트 도입의 승부처는 모델이 아닌 하네스다 - 과기정통부 제로트러스트와 국정원 지침이 요구하는 공공·기관 4대 인프라",
+   "date": "2026-12-14",
+   "url": "https://www.koreaiin.com/news/1000632",
+   "source": "한국IT산업뉴스",
+   "series": "윤성임 AI활용법"
   },
   {
    "title": "[한국IT산업뉴스 인물인터뷰] 윤성임 국립목포대 담양캠퍼스 교수, 장흥 고향과 서울-담양 오가며 AI로 농수산업 인재 키운다",
@@ -151,11 +906,46 @@
    "series": "강의 후기"
   },
   {
-   "title": "한국평생교육진흥원, '명강사 리더십 캠프' 에서 피클로 강의안 만들기 8단계, 시니어 강사 AI활용 PPT 실전, AI융합강사코치 윤성임",
+   "title": "[윤성임 AI융합비즈마케팅] 손님 사진도 우리 홍보물도, 진짜인지 확인하는 시대 - 사장님이 알아 둘 세 가지",
    "date": "2026-12-13",
-   "url": "https://aceyun88.tistory.com/33",
-   "source": "티스토리",
-   "series": "강의 후기"
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82214&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 예약·결제·안내, 어디까지 AI에게 맡길까 - 12월 15일 모두의 AI, 사장님이 정할 승인 경계 세 줄",
+   "date": "2026-12-13",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82184&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 가게 통화와 교육 영상, 이제 받아쓰기까지 맡기십시오 - 8시간 녹음과 자동 자막, 사장님이 남길 세 가지",
+   "date": "2026-12-13",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82174&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 세금 궁금증, 이제 사장님 말로 물어보세요 - 홈택스 앱 AI 검색, 1월 신고 전에 쓸 세 가지",
+   "date": "2026-12-13",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82164&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 가게 글, AI 직원에게 초안까지 맡기고 발행 버튼은 사장님이 쥐십시오 - 계정을 지키는 세 가지 습관",
+   "date": "2026-12-13",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82154&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 가게 폰을 AI에게 빌려주려면 준비물이 따로 있습니다 - 아이폰은 맥, 갤럭시는 윈도, 마지막 버튼은 사장님",
+   "date": "2026-12-13",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82144&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
   },
   {
    "title": "[윤성임 AI리터러시] 월 200달러 시대 AI 비서 4강 전쟁, 어디에 구독 투자해야 하나, 구독 판단은 '남는 자산이 있는가'이다",
@@ -169,6 +959,41 @@
    "title": "[윤성임 AI융합비즈마케팅] 3년 뒤 세상, 소상공인은 무엇을 준비할까 · EBS AI 사피엔스 5부가 남긴 세 가지",
    "date": "2026-12-12",
    "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82064&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 매장 홍보영상, 이제 소리까지 AI가 듣습니다 - 사장님이 맡길 일과 쥘 일",
+   "date": "2026-12-12",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82134&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] AI 비서 셋 중 가게 일은 어디에 맡길까 · 연결되는 앱과 막힌 문부터 보십시오",
+   "date": "2026-12-12",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82124&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] AI 비서에게 기차표와 주문을 맡겨도 될까 · 코레일·쿠팡·네이버가 닫아 둔 문 세 곳",
+   "date": "2026-12-12",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82094&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] 배너 문구 하나 바꾸려다 디자이너를 다시 부르셨나요 · 나노바나나3는 그림을 세 겹으로 나눠 줍니다",
+   "date": "2026-12-12",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82084&date_y=0&date_m=0",
+   "source": "소상공인뉴스",
+   "series": "AI융합비즈마케팅 칼럼"
+  },
+  {
+   "title": "[윤성임 AI융합비즈마케팅] AI 비서 3종, 사장님 가게에는 무엇이 맞을까 · 전화는 피클, 장보기는 뮤즈, 장부는 듀엣",
+   "date": "2026-12-12",
+   "url": "https://www.sbma.kr/news_gisa/gisa_view.htm?gisa_category=02000000&gisa_idx=82074&date_y=0&date_m=0",
    "source": "소상공인뉴스",
    "series": "AI융합비즈마케팅 칼럼"
   },
@@ -229,13 +1054,6 @@
    "url": "https://koreaiin.com/news/997919",
    "source": "한국IT산업뉴스",
    "series": "기사"
-  },
-  {
-   "title": "작은도서관 홍보를 시스템으로 만드는 5단계: 도구보다 순서가 먼저인 이유",
-   "date": "2026-12-10",
-   "url": "https://aceyun88.tistory.com/29",
-   "source": "티스토리",
-   "series": "강의 후기"
   },
   {
    "title": "소셜앤비즈 윤성임, 동북아공동체ICT포럼 AI 에이전트 특강 성료",
