@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "days": [
+  {
+   "date": "2026-12-24",
+   "count": 9,
+   "items": [
+    {
+     "tier": 1,
+     "source": "OpenAI 공식",
+     "title": "생동감 넘치는 세계",
+     "url": "https://openai.com/index/animating-worlds",
+     "at": "2026-12-23 09:00",
+     "desc": "아티스트가 AI를 사용하여 완전히 편집 가능한 애니메이션을 만들고 다듬을 수 있는 방법에 대한 심층적인 미리 보기.",
+     "title_en": "Animating worlds",
+     "desc_en": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "피규어, 휴머노이드 400대 동시 학습 시설 공개...5분마다 AI 업데이트",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218809",
+     "at": "2026-12-24 01:46",
+     "desc": "휴머노이드 로봇 400대가 설거지를 하며 서로의 경험을 공유하는 대규모 학습 시설이 공개됐다. 개별 로봇이 작업 과정에서 겪은 성공과 실패를 모아 AI 모델을 재학습시키고, 개선된 모델을 전체 로봇에 배포하는 데 불과 5분이 걸린다.피규어 AI는 22일(현지시간) 공식 블로그를 통해 실제 환경에서 수백 대의 로봇을 동시에 강화학습시키는 세계 최대 규모의…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "문샷, 플래그십급 지능에 출력 가격 8분의 1 '키미 플래시' 출시...텐센트도 가세",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218816",
+     "at": "2026-12-24 02:37",
+     "desc": "문샷 AI가 기존 플래그십 모델과 같은 종합 지능 지수를 기록하면서 토큰당 출력 가격은 8분의 1로 낮춘 첫 플래시 모델을 출시했다. 텐센트도 저비용 모델을 공개하는 등 중국 AI 기업들이 최고 성능 경쟁과 함께 실제 서비스 운영 비용을 낮추는 데 힘을 쏟고 있다문샷 AI는 22일(현지시간) 속도와 비용 효율에 초점을 맞춘 '키미 K3.2 플래시(Kimi…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "구글 \"제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218812",
+     "at": "2026-12-24 02:05",
+     "desc": "구글이 '제미나이 4' 모델군을 잇달아 출시한 이후 최고급 유료 요금제인 'AI 울트라'의 구독 건수가 두 배 이상 증가했다고 밝혔다. 제미나이 앱 사용량도 역대 최고치를 기록하는 등 모델 성능 향상이 유료 고객 확보로 이어지고 있다.구글은 22일(현지시간) 공식 블로그를 통해 지난 10월부터 아르곤과 카본, 하이드로젠, 네온을 차례로 출시하면서 이 같은…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218773",
+     "at": "2026-12-23 20:34",
+     "desc": "LG유플러스(대표 홍범식)는 차량용 AI 에이전트 '익시 드라이빙(ixi Driving)'을 출시했다고 23일 밝혔다.익시 드라이빙은 내년 1월 출시 예정인 KG모빌리티(KGM) 신형 렉스턴의 플러그인 하이브리드(PHEV)에 처음 탑재된다. 운전자와 대화로 차량 제어부터 생활 정보 검색까지 다양한 차량용 인포테인먼트(IVI) 기능을 지원한다.운전자가…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와 IDE CLI 발표",
+     "url": "https://news.hada.io/topic?id=39547",
+     "at": "2026-12-23 13:52",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델",
+     "url": "https://news.hada.io/topic?id=39592",
+     "at": "2026-12-24 09:40",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Show GN: zcar-statusline : 토큰 사용 속도를 키트의 스캐너로 보여주는 Claude Code Statusline 플러그인",
+     "url": "https://news.hada.io/topic?id=39594",
+     "at": "2026-12-24 10:06",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Show GN: SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B LLM 구동하기",
+     "url": "https://news.hada.io/topic?id=39545",
+     "at": "2026-12-23 12:25",
+     "desc": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "count": 10,
@@ -1119,104 +1199,6 @@
      "url": "https://www.aitimes.com/news/articleView.html?idxno=218242",
      "at": "2026-12-10 00:51",
      "desc": "마이크로소프트(MS)가 미국 정부에 최첨단 AI 모델의 안전성 평가를 의무화하고 위험한 모델의 출시를 중단할 법적 권한을 마련할 것을 촉구했다. 일부 고위험 AI 기술의 연구개발을 국가 연구소에 맡기는 방안도 제안했다.브래드 스미스 MS 사장은 8일(현지시간) 공식 블로그를 통해 AI 안전 규제에 관한 백서를 공개하고, 미국 의회가 2027년 상반기까지…"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "Gemini에 Nano Banana 3와 새로운 이미지 경험을 소개합니다",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-     "at": "2026-12-09 02:00",
-     "desc": "Gemini에서 Nano Banana 3를 보여주는 YouTube 동영상",
-     "title_en": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-     "desc_en": "a YouTube video showing Nano Banana 3 in Gemini"
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "중대한 취약점에 대한 대응 조치를 조율하여 확대",
-     "url": "https://openai.com/index/vulnerability-response-with-ai",
-     "at": "2026-12-09 03:00",
-     "desc": "OpenAI가 Codex를 사용하여 취약점 대응을 조율하고, 소프트웨어 제품 전반에 걸친 위험을 평가하고, 패치가 제공되기 전에 방어 수단을 테스트하는 방법을 알아보세요.",
-     "title_en": "Scaling a coordinated response to critical vulnerabilities",
-     "desc_en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "Perplexity, Codex와 Daybreak로 AI 검색을 구축하고 보안을 강화합니다",
-     "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-     "at": "2026-12-08 17:00",
-     "desc": "Perplexity 사용자가 GPT-6 Astra와 GPT-6 Sol을 사용하여 복잡한 작업을 완료하는 방법을 살펴보고, Perplexity 엔지니어가 Codex와 Daybreak로 소프트웨어를 구축하는 방법을 확인해 보세요.",
-     "title_en": "Perplexity builds and secures AI search with Codex and Daybreak",
-     "desc_en": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "Millennium, OpenAI 모델 및 전문 지식에 대한 접근성 확대",
-     "url": "https://openai.com/index/millennium-expands-openai-access",
-     "at": "2026-12-08 14:00",
-     "desc": "Millennium은 다년 계약에 따라 ChatGPT 및 Codex에 대한 접근을 확대하고 있습니다. OpenAI 엔지니어들은 투자 회사의 팀과 계속 협력할 것입니다.",
-     "title_en": "Millennium expands access to OpenAI models and expertise",
-     "desc_en": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
-    },
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "지금까지 선보인 이미지 모델 중 최고의 성능을 자랑하는 Nano Banana 3를 사용하여 검색에서 이미지를 생성하고 편집하세요.",
-     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-     "at": "2026-12-09 02:00",
-     "desc": "Nano Banana 3로 Google 검색에서 이미지를 만들고 편집하세요. 정확한 단계별 편집과 투명한 배경을 즐겨보세요. 새로운 기능을 확인해 보세요.",
-     "title_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-     "desc_en": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
-    },
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "Google 애널리틱스의 Ask Advisor를 통해 2027년을 계획하기 전에 2026년에 효과가 있었던 사항을 확인하세요.",
-     "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-     "at": "2026-12-09 02:00",
-     "desc": "Google 애널리틱스의 Ask Advisor를 통해 2026년 결과를 검토하세요. 대화형 Gemini 인사이트를 사용하여 성과를 진단하세요. 자세히 알아보세요.",
-     "title_en": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-     "desc_en": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218236",
-     "at": "2026-12-09 15:24",
-     "desc": "메타가 성능과 비용 효율을 높인 소형 모델 '뮤즈 엠버 1.1(Muse Ember 1.1)'을 출시했다. 오픈AI의 'GPT-6.2 솔'과 동일한 지능 지수 점수를 절반 이하의 비용으로 달성했으며, 코딩 에이전트 성능에서는 자사의 상위 모델인 '뮤즈 원더'까지 넘어섰다.메타는 8일(현지시간) 공식 블로그를 통해 뮤즈 엠버 1.1을 공개했다. 지난달 9일…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "메타, 유럽서 AI 에이전트 '뮤즈' 출시...개인 AI 시장 경쟁 본격화",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218231",
-     "at": "2026-12-09 01:41",
-     "desc": "메타가 개인용 AI 에이전트 '뮤즈(Muse)'를 유럽연합(EU) 시장에 출시했다. 오픈AI와 구글도 유사한 서비스를 해외 시장으로 확대하면서 개인용 AI 에이전트 경쟁이 본격화하고 있다.메타는 7일(현지시간) 18세 이상 EU 이용자를 대상으로 뮤즈를 출시했다고 밝혔다. iOS와 안드로이드 앱, 웹사이트에서 이용할 수 있으며, 기본 기능은 무료로…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218235",
-     "at": "2026-12-09 14:52",
-     "desc": "구글이 정밀 편집 능력을 강화한 차세대 이미지 생성 AI 모델 '나노 바나나 3(Nano Banana 3)'를 출시했다. 이미지의 특정 부분만 수정하거나 개별 요소로 분리해 편집할 수 있도록 해, 어도비 포토샵 등 전문 디자인 소프트웨어의 영역까지 파고들었다.구글은 8일(현지시간) 공식 블로그를 통해 나노 바나나 3를 공개하며 \"지금까지 개발한 이미지…"
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "OpenAI, Codex에서 앱 데모를 녹화하고 PR에 첨부하는 Capture 플러그인 공개",
-     "url": "https://news.hada.io/topic?id=38633",
-     "at": "2026-12-09 09:15",
-     "desc": ""
     }
    ]
   }
