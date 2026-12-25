@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "days": [
+  {
+   "date": "2026-12-25",
+   "count": 8,
+   "items": [
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
+     "at": "2026-12-25 18:45",
+     "desc": "오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. 앤트로픽에 이어 오픈AI도 내부 모델의 존재와 성능을 잇달아 공개하면서, 일반에 출시된 모델만으로는 주요 AI 개발사의 실제 기술 수준을 파악하기 어렵다는 사실이 드러나고 있다.오픈AI는 23일(현지시간) AI 연구 가속화 보고서를 업데이트하고, 내부 모델의…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218835",
+     "at": "2026-12-24 23:52",
+     "desc": "Z.ai가 동일한 신경망 레이어를 반복 실행해 추론 능력을 높이는 '루프 트랜스포머(Loop Transformer)' 기반의 플래그십 모델 'GLM-5.4' 가중치를 공개했다. 엔비디아도 반복 연산 횟수를 조절할 수 있는 소형 모델을 선보이는 등 매개변수 확대와 함께 내부 연산 깊이를 늘리는 모델 개발 경쟁이 본격화하고 있다.Z.ai는 23일 허깅페이스를…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "GPT-에이다, '편집 가능' 애니메이션·게임 공개...\"제작 방식 바뀔 것\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218848",
+     "at": "2026-12-25 02:50",
+     "desc": "오픈AI가 차세대 모델 'GPT-에이다(GPT-Ada)'로 제작한 애니메이션과 게임을 잇달아 공개했다. 단순히 영상이나 이미지를 생성하는 데 그치지 않고 캐릭터와 배경, 움직임 등을 개별적으로 수정할 수 있는 3D 세계를 구축한다는 점에서 영화와 게임 제작 방식이 크게 달라질 것이라는 전망이 나온다.오픈AI는 23일(현지시간) 공식 홈페이지와 X를 통해…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "“공공데이터, 이제 AI 에이전트 위한 개방체계로 전환돼야\"…NIA, 내년 1분기 가이드라인 개정안 발표",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218834",
+     "at": "2026-12-24 23:21",
+     "desc": "37만건에 달하는 공공데이터포털 등록 정보를 AI 에이전트가 효과적으로 검색·접근·결합·재사용할 수 있도록 하기 위한 데이터 재정비가 추진된다.한국지능정보사회진흥원(NIA)은 지난 23일 서울청사에서 세미나를 열고, AI 시대 공공데이터의 발전 방향을 논의했다. 이날 토론에는 박태웅 국가인공지능전략위원회 분과장과 김학래 중앙대학교 교수, 우형제 데이터누리…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안",
+     "url": "https://news.hada.io/topic?id=39647",
+     "at": "2026-12-25 09:00",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "정답 데이터 500개로 나만의 의사결정 모델을 학습시키는 방법",
+     "url": "https://news.hada.io/topic?id=39609",
+     "at": "2026-12-24 12:41",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "AI 에이전트 시대, 머신러닝을 공부하는 학생들은 무엇을 배워야 할까?",
+     "url": "https://news.hada.io/topic?id=39597",
+     "at": "2026-12-24 10:23",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+     "url": "https://news.hada.io/topic?id=39657",
+     "at": "2026-12-25 10:23",
+     "desc": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "count": 9,
@@ -1101,104 +1171,6 @@
      "url": "https://www.aitimes.com/news/articleView.html?idxno=218324",
      "at": "2026-12-11 20:50",
      "desc": "카카오(대표 정신아)는 텍스트와 이미지, 음성을 동시에 이해하는 온디바이스 옴니모달 AI 모델 '카나나-2-o-1.3b'를 허깅페이스에 오픈소스로 공개했다고 11일 밝혔다.13억 매개변수(1.3B) 규모의 경량 모델로 스마트폰 등에서 구동하며, 메모리 사용량을 약 3분의 1로 줄인 4비트 양자화 모델과 추론 가속용 보조 모델도 함께 공개했다.기기 안에서…"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "OpenAI와 Moonshot이 협력하여 폭력 관련 피해를 예방하기 위한 조기 개입 조치를 도입합니다.",
-     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-     "at": "2026-12-10 03:00",
-     "desc": "OpenAI와 Moonshot이 폭력 관련 피해를 방지하기 위해 채팅 내 경고 및 임시 계정 일시 중지 기능을 통해 ChatGPT 보호 장치를 강화하는 방법을 알아보세요.",
-     "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-     "desc_en": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
-    },
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "요건을 충족하는 코딩 에이전트에서 Google AI Ultra 플랜을 사용해 보세요",
-     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-     "at": "2026-12-10 07:30",
-     "desc": "Gemini Spark와 Google AI Ultra가 함께 표시된 미니멀한 편집 배너, '참여하는 코딩 에이전트에서 Gemini 4를 직접 사용하세요'라는 문구, Amp Code, Vercel의 fx, Hermes Agent, omp 등의 칩이 표시되어 있습니다.",
-     "title_en": "Try your Google AI Ultra plan in eligible coding agents",
-     "desc_en": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp,…"
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "제미나이와 함께 결혼식 준비 스트레스를 줄이는 7가지 방법",
-     "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
-     "at": "2026-12-10 02:00",
-     "desc": "다양한 웨딩 아이디어 이미지가 있고 Gemini 프롬프트에 다음과 같이 적혀 있습니다. \"첨부된 평면도와 하객 명단을 사용하여 다음 사항에 따라 하객 좌석을 배치한 대화형 좌석표를 만드세요...",
-     "title_en": "7 ways to take the stress out of wedding planning with Gemini",
-     "desc_en": "Various wedding inspiration images and a Gemini prompt reading: \"Using the attached floor plan and guest list, build an interactive seating chart that seats guests based on the following…"
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "Mazda와 OpenAI가 Astra로 자동차 디자인을 재해석하는 방법",
-     "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-     "at": "2026-12-10 01:00",
-     "desc": "마쓰다와 OpenAI는 시뮬레이션을 통해 충돌 부품을 테스트하고 공기역학을 개선하며 향후 연구에 정보를 제공함으로써 자동차 설계에 활용할 AI 에이전트를 모색하고 있습니다.",
-     "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
-     "desc_en": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "AI는 물과 전기를 얼마나 사용하나요?",
-     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-     "at": "2026-12-09 18:00",
-     "desc": "새로운 연구에서 ChatGPT 및 Codex 쿼리에 대한 답변을 생성하는 데 사용되는 에너지, 물 및 배출량을 추정했습니다. 연구 결과, 방법론 및 한계를 살펴보세요.",
-     "title_en": "How much water and electricity does AI use?",
-     "desc_en": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
-    },
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "당사는 정책 입안자를 위한 AI 리서치 어시스턴트를 공동 설계하고 있습니다.",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-     "at": "2026-12-10 02:00",
-     "desc": "Google은 정책 입안자들이 남아프리카공화국에서 정책 초안을 테스트하는 데 도움이 되는 AI 비서인 Policy Compass를 공동 설계하고 있습니다. 자세한 내용을 확인해 보세요.",
-     "title_en": "We’re co-designing an AI research assistant for policymakers.",
-     "desc_en": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218273",
-     "at": "2026-12-10 15:01",
-     "desc": "구글이 기업용 '제미나이 에이전트(Gemini Agent)'를 전 세계에 출시하고, 직원들과 협업하며 특정 업무를 전담하는 AI 에이전트 '미니(Minis)'를 공개했다. 앤트로픽과 오픈AI의 모델은 물론 마이크로소프트(MS)의 업무용 소프트웨어까지 지원하며 기업용 AI 에이전트 시장 공략에 본격적으로 나섰다.구글은 9일(현지시간) 공식 블로그를 통해…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시...국내 시장 경쟁 본격화",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218278",
-     "at": "2026-12-10 18:56",
-     "desc": "메타가 개인용 AI 에이전트 '뮤즈(Muse)'를 국내에 정식 출시했다. 오픈AI의 '닷츠(Dots)'에 이어 메타도 가세하며 국내 개인 AI 에이전트 시장의 경쟁이 본격화할 전망이다.알렉산더 왕 메타 최고AI책임자(CAIO)는 10일 X를 통해 한글로 \"안녕하세요, 한국\"이라는 인사와 함께 뮤즈의 국내 출시 소식을 전했다. 뮤즈 공식 X 계정에도…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218268",
-     "at": "2026-12-10 02:43",
-     "desc": "중국 셍슈 AI(ShengShu AI)가 사용자의 음성과 지시에 실시간으로 반응하는 AI 아바타와 영상 편집 모델을 오픈웨이트로 공개했다. 영상 생성 AI가 완성된 결과물을 제작하는 도구에서 사용자와 실시간으로 상호작용하는 도구로 진화하고 있다.셍슈 AI는 7일(현지시간) 칭화대학교와 공동 개발한 차세대 영상 생성 모델 '비두 S3(Vidu S3)'의…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "MS \"정부에 위험한 AI 출시 중단 권한 부여해야\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218242",
-     "at": "2026-12-10 00:51",
-     "desc": "마이크로소프트(MS)가 미국 정부에 최첨단 AI 모델의 안전성 평가를 의무화하고 위험한 모델의 출시를 중단할 법적 권한을 마련할 것을 촉구했다. 일부 고위험 AI 기술의 연구개발을 국가 연구소에 맡기는 방안도 제안했다.브래드 스미스 MS 사장은 8일(현지시간) 공식 블로그를 통해 AI 안전 규제에 관한 백서를 공개하고, 미국 의회가 2027년 상반기까지…"
     }
    ]
   }
