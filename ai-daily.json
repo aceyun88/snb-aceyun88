@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "days": [
+  {
+   "date": "2026-12-26",
+   "count": 8,
+   "items": [
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+     "at": "2026-12-26 02:24",
+     "desc": "마이크로소프트(MS)가 실제 사이버 공격에 투입된 AI 에이전트와 인간 해커의 대화 기록을 공개했다. AI가 가짜 결과를 보고하거나 지시를 잘못 이해하는 등 시행착오를 겪으면서도, 적은 비용으로 대규모 공격을 수행할 수 있다는 사실이 드러났다.MS 보안 연구팀은 23일(현지시간) 공식 블로그를 통해 해커들이 운영하는 수백대의 서버에서 확보한 AI…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218862",
+     "at": "2026-12-25 19:54",
+     "desc": "코그니션이 AI 코딩 에이전트 '데빈(Devin)'을 아이폰과 아이패드용으로 출시했다. 개발자가 PC를 켜지 않고도 음성으로 코딩 작업을 지시하고 결과를 검토·승인할 수 있도록 한 것이다.코그니션은 21일(현지시간) 애플 앱스토어에 데빈 모바일 앱을 정식 출시했다.데빈은 클라우드에서 실행되기 때문에 사용자가 앱을 닫아도 작업을 계속한다. 개발자의 판단이나…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
+     "url": "https://news.hada.io/topic?id=39708",
+     "at": "2026-12-26 09:00",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218865",
+     "at": "2026-12-25 20:47",
+     "desc": "구글이 사진이나 영상으로 사람의 3D 얼굴을 재현하고 표정과 신체 움직임을 제어할 수 있는 디지털 휴먼 기술을 오픈소스로 공개해 개발자들의 호응을 얻고 있다. 주요 AI 기업들이 디지털 휴먼을 새로운 사업 영역으로 주목하는 가운데, 관련 서비스를 개발하는 데 필요한 기반 기술을 상업적으로 활용할 수 있도록 개방했다.구글은 21일(현지시간) 3D 인간 모델…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
+     "at": "2026-12-25 19:28",
+     "desc": "오픈AI가 '챗GPT'와 '코덱스'에 효과음과 배경음악, 음성 등을 생성하는 전용 AI 모델을 도입했다. 게임이나 애니메이션을 제작할 때 화면 속 움직임에 맞춰 여러 소리를 생성하고 배치할 수 있도록 한 것이다.오픈AI는 24일(현지시간) 개발자 공식 채널을 통해 챗GPT와 코덱스의 사운드 생성 기능을 업그레이드했다고 발표했다. 앞서 23일부터 유료…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "OpenAI Codex와 ChatGPT, Sound 도입 후 MIDI·악보·코드로 작곡해 달라는 요청 거부",
+     "url": "https://news.hada.io/topic?id=39644",
+     "at": "2026-12-25 07:33",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Dust 9B - 사진/설명에서 부품별 편집이 가능한 3D 모델링 코드를 생성하는 모델",
+     "url": "https://news.hada.io/topic?id=39709",
+     "at": "2026-12-26 09:10",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Basalt - GPU 메모리보다 큰 LLM을 빠르게 실행하는 Blackwell 전용 추론 엔진",
+     "url": "https://news.hada.io/topic?id=39712",
+     "at": "2026-12-26 09:40",
+     "desc": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "count": 8,
@@ -1067,110 +1137,6 @@
      "url": "https://news.hada.io/topic?id=38788",
      "at": "2026-12-11 12:32",
      "desc": ""
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "SynthID Detector의 새로운 업데이트",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-     "at": "2026-12-11 02:00",
-     "desc": "Google이 C2PA 콘텐츠 자격 증명을 확인하기 위해 SynthID Detector를 업데이트하고 Verify AI API를 출시합니다. 새로운 소식을 확인해 보세요.",
-     "title_en": "New updates to SynthID Detector",
-     "desc_en": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "Gemini의 새로운 연동 앱으로 더 많은 할 일을 위임하세요.",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-     "at": "2026-12-11 02:00",
-     "desc": "지금까지 Gemini에서 70개 이상의 연결된 앱을 출시하여 단순 반복 작업을 쉽게 넘기고 더 많은 일을 처리할 수 있도록 했습니다. 여러 앱을 오가며 작업하는 대신, 여러분은...",
-     "title_en": "Hand off more to-dos with new connected apps in Gemini.",
-     "desc_en": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…"
-    },
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "Search Live는 음성 대화에 새로운 시각적 응답을 추가합니다.",
-     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-     "at": "2026-12-11 02:00",
-     "desc": "이제 Google Search Live에서 음성 대화를 지원하는 시각적 응답을 제공합니다. 자세히 알아보세요.",
-     "title_en": "Search Live adds new visual responses for your voice conversations.",
-     "desc_en": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "스킬 3가지 업데이트로 Chrome에서 더 많은 작업을 수행하세요.",
-     "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-     "at": "2026-12-11 03:00",
-     "desc": "Chrome에서 팀의 브랜드 가이드를 연 상태에서 사용자가 Chrome의 Gemini에게 초안을 브랜드 가이드와 비교하여 검토하는 기능을 만들어 달라고 요청합니다. 나중에 Gmail에서 동료의 초안을 보며 \"이거 보낼 준비가 되었나요?\"라고 묻습니다...",
-     "title_en": "Get more done in Chrome with 3 updates to skills",
-     "desc_en": "With their team’s brand guide open in Chrome, a user asks Gemini in Chrome to create a skill that checks drafts against it. Later, on a colleague’s draft in Gmail, they ask “Is this ready to send?”…"
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "실제 오디오를 위한 정확하고 안정적인 전사",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-     "at": "2026-12-11 02:00",
-     "desc": "연한 파란색 배경에 'Gemini Transcribe Live 1 및 Gemini Transcribe 1 소개'라는 텍스트와 사람 아이콘 및 Gemini Spark가 표시되어 있습니다.",
-     "title_en": "Accurate, robust transcription for real-world audio",
-     "desc_en": "Text \"Introducing Gemini Transcribe Live 1 and Gemini Transcribe 1\" all over a light blue background with a person icon and the Gemini spark"
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "샌프란시스코에 투자하기",
-     "url": "https://openai.com/index/investing-in-san-francisco-housing",
-     "at": "2026-12-11 00:00",
-     "desc": "OpenAI는 주택 가속화 기금(Housing Accelerator Fund)에 최대 1억 달러의 대출을 지원하기로 약속했습니다. 목표는 샌프란시스코에서 중단된 주택 프로젝트가 착공할 수 있도록 돕는 것입니다.",
-     "title_en": "Investing in San Francisco",
-     "desc_en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "인권 옹호자에게 경의를 표합니다",
-     "url": "https://openai.com/index/honoring-human-rights-defenders",
-     "at": "2026-12-10 23:00",
-     "desc": "인권의 날을 맞아 OpenAI는 AI를 사용하는 인권 운동가들을 위한 자료를 공유합니다. 계정을 보호하고, 데이터를 관리하고, 우려 사항을 신고하는 방법을 알아보세요.",
-     "title_en": "Honoring human rights defenders",
-     "desc_en": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "호주 사용자 대상 추가 개인정보 보호 정보",
-     "url": "https://openai.com/policies/au-privacy-information",
-     "at": "2026-12-10 21:00",
-     "desc": "OpenAI의 컴퓨터 프로그램이 호주 사용자의 계정을 관리하고 서비스를 맞춤 설정하는 데 사용할 수 있는 개인정보에 대해 알아보세요.",
-     "title_en": "Additional privacy information for Australian users",
-     "desc_en": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "AI를 활용한 분자 구조 재구성",
-     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-     "at": "2026-12-10 17:00",
-     "desc": "OpenAI와 Ligo Biosciences는 100개의 저온 전자현미경(cryo-EM) 작업에서 AI를 테스트하기 위해 CryoAnalysisBench를 구축했습니다. GPT-6.2 Astra는 일부 단순한 분자 구조에 대해 전문가의 결과와 일치했습니다.",
-     "title_en": "Reconstructing molecular structures with AI",
-     "desc_en": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "\"텍스트·이미지·음성 하나로\"...카카오, 1.3B 초경량 옴니모달 모델 공개",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218324",
-     "at": "2026-12-11 20:50",
-     "desc": "카카오(대표 정신아)는 텍스트와 이미지, 음성을 동시에 이해하는 온디바이스 옴니모달 AI 모델 '카나나-2-o-1.3b'를 허깅페이스에 오픈소스로 공개했다고 11일 밝혔다.13억 매개변수(1.3B) 규모의 경량 모델로 스마트폰 등에서 구동하며, 메모리 사용량을 약 3분의 1로 줄인 4비트 양자화 모델과 추론 가속용 보조 모델도 함께 공개했다.기기 안에서…"
     }
    ]
   }
