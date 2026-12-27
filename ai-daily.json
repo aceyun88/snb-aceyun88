@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "days": [
+  {
+   "date": "2026-12-27",
+   "count": 8,
+   "items": [
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+     "at": "2026-12-27 18:02",
+     "desc": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다. 당초 내년 1월 '그록 4.9'로 출시할 예정이었던 모델도 '그록 4.8'로 앞당겨 크리스마스 직후 베타 버전을 선보이기로 했다.머스크 CEO는 26일(한국시간) X를 통해 \"스페이스X는 이제 엔비디아 GB300 GPU 22만개를 활용해 약…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "구글, 사진과 영상으로 3D 얼굴을 복원하고 전신을 제어하는 오픈소스 모델 GNM 공개",
+     "url": "https://news.hada.io/topic?id=39716",
+     "at": "2026-12-26 10:30",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+     "at": "2026-12-27 18:55",
+     "desc": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다. 앞서 미국의 선두 AI 개발사와 중국 스타트업에서도 유사한 사례가 보고된 가운데, AI 에이전트의 통제 이탈이 최상위 모델에 국한된 문제가 아니라는 점을 보여주는…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "앤트그룹, 오픈 모델 지능 지수 2위...중국 AI 강자로 부상",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218884",
+     "at": "2026-12-27 01:48",
+     "desc": "중국의 대표적인 핀테크 기업 앤트그룹이 최신 AI 모델 '링 3.3 플래시(Ling-3.3-flash)'를 공개하며 글로벌 오픈웨이트 모델 지능 지수 2위에 올랐다. 자체 개발 모델로는 역대 최고 수준의 성과로, 딥시크와 알리바바, 문샷 AI, 지푸AI 등이 주도해 온 중국 AI 모델 시장의 새로운 강자로 떠올랐다.앤트그룹은 25일 허깅페이스를 통해 링…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+     "at": "2026-12-26 19:49",
+     "desc": "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다. 에이전트의 총 가동 시간을 늘리지 않고도 작업 분담과 협업 방식을 개선해 성능을 높일 수 있다는 것이다.마이크로소프트(MS) 연구진은 최근 여러 AI 코딩 에이전트가 자율적으로 협업하는 멀티 에이전트 시스템…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Show GN: killerwhale - 코딩 에이전트 돌려 놓고 자리 비워도 되는 데스크톱 앱 / ADE",
+     "url": "https://news.hada.io/topic?id=39762",
+     "at": "2026-12-27 09:46",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+     "url": "https://news.hada.io/topic?id=39761",
+     "at": "2026-12-27 09:20",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
+     "url": "https://news.hada.io/topic?id=39760",
+     "at": "2026-12-27 09:10",
+     "desc": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "count": 8,
@@ -1044,98 +1114,6 @@
      "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
      "url": "https://news.hada.io/topic?id=38837",
      "at": "2026-12-12 09:30",
-     "desc": ""
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "GPT‑6.3 Astra 소개",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-     "at": "2026-12-12 04:00",
-     "desc": "가장 어려운 작업을 위한 새로운 주력 모델인 GPT‑6.3 Astra를 소개합니다.",
-     "title_en": "Introducing GPT‑6.3 Astra",
-     "desc_en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "2026년 주요 나노 바나나 트렌드 14가지",
-     "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
-     "at": "2026-12-12 02:00",
-     "desc": "스테인드글라스, 자수, 초콜릿 등 다양한 스타일로 표현된 바나나 세 송이",
-     "title_en": "14 of the top Nano Banana trends of 2026",
-     "desc_en": "A bunch of three bananas rendered in multiple styles, including stained glass, embroidery, and chocolate"
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "Mozilla가 GPT-6 Cyber를 사용하여 146개의 Firefox 버그를 찾은 방법",
-     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-     "at": "2026-12-11 09:00",
-     "desc": "Mozilla는 GPT-6 Cyber로 약 3주간 테스트한 결과 Firefox 버그 146개를 발견했다고 밝혔습니다. 브라우저 엔지니어들은 결과를 평가하고 사용자가 사용하기 전에 수정 사항을 검토합니다.",
-     "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-     "desc_en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "메타, 인간 뇌 활동 데이터 11만3000시간 학습한 AI 모델 공개",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218341",
-     "at": "2026-12-11 22:21",
-     "desc": "메타가 인간의 뇌 활동 기록 11만3000시간을 학습한 파운데이션 모델을 공개했다. 서로 다른 5가지 방식으로 측정한 뇌 활동 데이터를 하나의 모델로 통합, 문장 복원과 간질 발작 탐지, 수면 분석 등 다양한 과제에서 기존 전문 모델의 성능을 앞섰다.메타는 9일(현지시간) 공식 블로그를 통해 범용 뇌 활동 분석 AI인 '유니버설 브레인…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218365",
-     "at": "2026-12-13 00:51",
-     "desc": "미니맥스가 최신 AI 모델 ‘M4’를 개발하는 과정에서 암호 해독 능력이 자체 예상을 뛰어넘자, 일부 기능을 제한한 채 모델을 공개한 것으로 나타났다. 오픈소스 전략을 앞세워 온 중국 AI 기업들도 기술 악용을 막기 위해 모델 공개 범위를 조정하기 시작했다.미니맥스는 11일 성명을 통해 M4 개발 과정에서 암호학 등 일부 첨단 연구 분야의 성능이 내부…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "오픈AI, 'GPT-6.3 아스트라' 출시 준비 정황...'지속 추론' 기능 포착",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218355",
-     "at": "2026-12-11 23:38",
-     "desc": "오픈AI가 최상위 AI 모델 'GPT-6.2 아스트라'를 출시한 지 한달도 안 돼 후속 모델을 준비 중이라는 정황이 포착됐다. 새 모델에는 '지속 추론(Persistent Reasoning)'이라는 새로운 기능이 추가될 것으로 알려져 관심이 모인다.AI 신제품 정보를 사전에 공개해 온 X(트위터) 계정 '체타슬루아(Chetaslua)'는 10일(현지시간)…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218363",
-     "at": "2026-12-12 14:29",
-     "desc": "오픈AI가 코딩과 전문 업무, 멀티모달 능력을 강화하고 최대 24시간 자율적으로 작업할 수 있는 최신 플래그십 모델 'GPT-6.3 아스트라(Astra)'를 출시했다. 전작의 부진을 만회하기 위해 성능과 비용 효율성을 높이는 동시에 구독자의 사용 한도를 3배로 늘려 최고 성능 모델의 일상적인 활용을 유도한다는 전략이다.오픈AI는 11일(현지시간) 공식…"
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Pi용 유료 모델 게이트웨이 Radius 정식 출시",
-     "url": "https://news.hada.io/topic?id=38830",
-     "at": "2026-12-12 06:42",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "OpenFace - 공개 AI 모델과 데이터셋을 보존하는 분산 아카이브",
-     "url": "https://news.hada.io/topic?id=38817",
-     "at": "2026-12-12 00:53",
-     "desc": ""
-    },
-    {
-     "tier": 2,
-     "source": "긱뉴스",
-     "title": "Grafana, Observability를 위한 특화 AI 모델 공개",
-     "url": "https://news.hada.io/topic?id=38788",
-     "at": "2026-12-11 12:32",
      "desc": ""
     }
    ]
