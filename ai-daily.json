@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "days": [
+  {
+   "date": "2026-12-30",
+   "count": 10,
+   "items": [
+    {
+     "tier": 1,
+     "source": "구글 AI 블로그",
+     "title": "2026년 가장 중요한 발표 60가지",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+     "at": "2026-12-30 00:00",
+     "desc": "Google 제품, 하드웨어 및 AI 출시 비주얼을 보여주는 애니메이션 3D 컬러 블록의 어두운 그리드 위에 있는 큰 크림색 2026",
+     "title_en": "60 of our biggest announcements in 2026",
+     "desc_en": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals"
+    },
+    {
+     "tier": 1,
+     "source": "구글 AI 블로그",
+     "title": "2026년 12월에 발표한 최신 AI 소식",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+     "at": "2026-12-30 00:00",
+     "desc": "연한 파란색 배경에 Gemini Titanium, Nano Banana 3, Lyria 4 카드가 있고, 그 위로 Frontier 및 Creative 모델을 강조하는 곡선이 그려져 있습니다.",
+     "title_en": "The latest AI news we announced in December 2026",
+     "desc_en": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+     "at": "2026-12-30 15:52",
+     "desc": "구글이 해커의 공격으로 최고급 AI 모델인 '제미나이 4 카본'과 고속 처리 모델인 '하이드로젠'의 코드를 탈취당했다. 주요 AI 개발사의 모델 코드가 해킹으로 유출된 첫 공개 사례로 평가되는 가운데, AI의 핵심 자산인 모델 가중치까지 유출됐는지는 확인되지 않았다.구글은 29일(현지시간) 공식 블로그를 통해 지난 24~25일 제미나이 모델을 가동하는…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "샤오미, 영상 속 3D 공간 실시간 이해하는 40억 매개변수 AI 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218979",
+     "at": "2026-12-30 02:06",
+     "desc": "샤오미가 영상을 보면서 주변 환경을 3차원 공간으로 파악하고 물체의 거리와 방향을 실시간으로 추론하는 AI 모델을 공개했다. 별도의 3D 공간 재구성 시스템 없이 하나의 AI 모델로 초당 약 30프레임의 공간 정보를 처리할 수 있는 것이 특징이다.샤오미와 중국 화중과학기술대학교 공동 연구진은 24일 아카이브를 통해 영상 속 3D 공간 재구성과 공간 추론…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "원익로보틱스, CES서 5지 로봇손 장착 자율이동형 로봇 공개",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218972",
+     "at": "2026-12-29 22:57",
+     "desc": "원익로보틱스가 내년 1월 CES 2027에서 자율이동형 양팔 로봇 ‘BMR(Bimanual Manipulator Robot)’과 촉각 센서가 탑재된 5지 로봇 손(핸드) ‘알레그로 핸드 V6’를 선보인다.‘지능에는 손이 필요하다(Intelligence Needs Hands)’는 핵심 메시지를 내건 이 회사는 AI의 인식·판단 능력을 실제 작업 수행으로…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "GPU 메모리당 문서 저장 3배↑...노타, ICLR 논문 채택",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218975",
+     "at": "2026-12-30 01:19",
+     "desc": "노타(대표 채명수)는 자사 연구진이 참여한 논문 2편이 머신러닝 학회 'ICLR 2027'에 채택됐다고 29일 밝혔다.두 연구는 AI 에이전트 확산으로 늘어난 GPU 메모리 수요에 대응해 모델 구동에 필요한 메모리 사용량을 줄이는 데 초점을 맞췄다.노타 연구진이 공동 1저자와 교신저자로 참여한 '리캡-KV(RECAP-KV)'는 AI가 문서를 처음 읽을 때…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Show GN: FFmpeg 예제 찾다가 답답해서 직접 만든 Modern C++20 플레이어와 MCP 서버",
+     "url": "https://news.hada.io/topic?id=39978",
+     "at": "2026-12-30 10:51",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "ZONOS3-Small - 여러 사람의 대화와 감정, 주변 소리까지 이해하고 생성하는 오디오 모델",
+     "url": "https://news.hada.io/topic?id=39971",
+     "at": "2026-12-30 09:10",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "OpenUncensored - 무검열 AI 모델 83종을 비교하고 사용할 수 있는 라우터 서비스",
+     "url": "https://news.hada.io/topic?id=39937",
+     "at": "2026-12-29 17:36",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Show GN: Crowdians - AI와 내린 결정과 맥락은 따로 기록하고 다시 불러오는 도구",
+     "url": "https://news.hada.io/topic?id=39976",
+     "at": "2026-12-30 10:26",
+     "desc": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "count": 8,
