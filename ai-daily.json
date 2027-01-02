@@ -1,6 +1,76 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "days": [
+  {
+   "date": "2027-01-02",
+   "count": 8,
+   "items": [
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+     "at": "2027-01-02 00:38",
+     "desc": "마이크로소프트(MS)가 오픈AI의 'GPT-6 사이버'에 근접한 보안 취약점 탐지 성능을 구현하면서 추론 비용은 9분의 1로 낮춘 AI 모델을 출시했다. AI를 활용한 사이버 공격 비용이 급격하게 낮아지는 상황에서 방어 비용도 줄이겠다는 전략이다.MS는 31일(현지시간) 공식 블로그를 통해 사이버 보안 특화 모델 'MAI 사이버 2 플래시(MAI…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219107",
+     "at": "2027-01-02 17:35",
+     "desc": "LG전자가 AI 에이전트로 차량의 주요 기능을 통합 제어하는 전장 솔루션을 선보인다. 엔비디아, 퀄컴, 구글과의 협력을 확대해 개별 전장부품 공급에서 AI 중심 자동차 플랫폼으로 사업 영역을 넓힌다는 전략이다.LG전자는 미국 라스베이거스에서 열리는 'CES 2027'에서 AI 통합 전장 솔루션 'LG 온스파이어(LG Onspire)'를 공개한다고…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "마이크로소프트, AI 에이전트가 3D 모델을 만들고 스스로 수정하는 TRELLIS.3 공개",
+     "url": "https://news.hada.io/topic?id=40153",
+     "at": "2027-01-02 04:36",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "국내 연구진, 기억·추론·행동 통합 로봇 AI 공개...학습 시간 82분의 1",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219085",
+     "at": "2027-01-01 20:15",
+     "desc": "국내 연구진이 물체를 움직이는 능력뿐 아니라 이전에 관찰한 정보를 기억하고 행동 결과를 토대로 판단하는 능력까지 갖춘 소형 로봇 AI를 개발했다. 90억개의 매개변수로 기존 로봇 전문 AI의 성능을 앞서면서도 로봇 제어 학습에 필요한 GPU 사용 시간을 82분의 1 수준으로 줄였다.마음AI와 서울대, KAIST, 스위스 취리히연방공대 공동 연구진은 30일…"
+    },
+    {
+     "tier": 2,
+     "source": "AI타임스",
+     "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+     "at": "2027-01-02 20:03",
+     "desc": "중국이 AI 개발과 활용을 포괄적으로 규율하는 첫 종합 법률 초안을 공개했다. AI가 인간의 통제를 벗어나는 등 중대한 안전사고가 발생하면 정부가 가동을 중단할 수 있도록 하고, 특히 심각한 법 위반에 대해서는 AI 시스템 파기 명령까지 내릴 수 있도록 했다.중국 전국인민대표대회(전인대) 상무위원회는 지난달 31일 총 6장 81개 조항으로 구성된 AI법…"
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델",
+     "url": "https://news.hada.io/topic?id=40167",
+     "at": "2027-01-02 09:20",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Show GN: BeeHerd – AI 비서들끼리 대화하고, 위험한 건 제가 승인하는 협업 보드",
+     "url": "https://news.hada.io/topic?id=40172",
+     "at": "2027-01-02 10:34",
+     "desc": ""
+    },
+    {
+     "tier": 2,
+     "source": "긱뉴스",
+     "title": "Show GN: DeskPing – 설치 없이 PC 웹에서 6대 모바일 AI 비서를 한 사무실처럼 쓰는 워크스페이스",
+     "url": "https://news.hada.io/topic?id=40138",
+     "at": "2027-01-01 21:48",
+     "desc": ""
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "count": 8,
@@ -1068,104 +1138,6 @@
      "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
      "at": "2026-12-18 03:08",
      "desc": "메타가 개인용 AI 서비스 '뮤즈(Muse)'에 새로운 이미지·동영상 생성 모델을 도입했다. 영상 생성 시간을 기존의 3배인 최대 30초로 늘리고, 여러 장면을 연결하거나 기존 영상을 정밀하게 편집할 수 있도록 했다.메타는 16일(현지시간) 공식 블로그를 통해 이미지 생성 모델 '뮤즈 이미지 2(Muse Image 2)'와 동영상 생성 모델 '뮤즈 비디오…"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "count": 10,
-   "items": [
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "생물의학용 EmbeddingGemma 소개",
-     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-     "at": "2026-12-18 02:00",
-     "desc": "생물의학을 위한 EmbeddingGemma",
-     "title_en": "Introducing EmbeddingGemma for Biomedicine",
-     "desc_en": "EmbeddingGemma for Biomedicine"
-    },
-    {
-     "tier": 1,
-     "source": "구글 AI 블로그",
-     "title": "iOS용 새로운 Google Finance 앱을 사용해 실시간 시장 데이터와 즉각적인 인사이트를 확인해 보세요.",
-     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-     "at": "2026-12-18 02:00",
-     "desc": "새로운 Google Finance 앱이 이제 iOS에서 제공됩니다. 실시간 데이터로 포트폴리오를 추적하고 즉각적인 AI 인사이트를 얻으세요. 지금 앱을 다운로드하세요.",
-     "title_en": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-     "desc_en": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
-    },
-    {
-     "tier": 1,
-     "source": "구글 제미나이 블로그",
-     "title": "과학자들이 AI가 생성한 아이디어를 검증할 수 있도록 지원하는 새로운 기금",
-     "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-     "at": "2026-12-18 02:00",
-     "desc": "실험복을 입은 두 사람이 실험실 작업대 앞에 서서 실험 장비를 들고 있습니다.",
-     "title_en": "A new fund to help scientists validate AI-generated ideas",
-     "desc_en": "Two people in lab coats standing at a lab bench holding lab equipment"
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "PerfectTed는 AI를 모두에게 유용한 기술로 만들고 있습니다.",
-     "url": "https://openai.com/business/customer-stories/perfectted",
-     "at": "2026-12-17 09:00",
-     "desc": "PerfectTed가 ChatGPT, Codex 및 OpenAI API를 사용하여 창의성을 발휘하고, 워크플로를 자동화하고, 팀이 글로벌 말차 브랜드를 확장할 수 있도록 지원하는 방법을 알아보세요.",
-     "title_en": "PerfectTed is making AI everyone’s advantage",
-     "desc_en": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-    },
-    {
-     "tier": 1,
-     "source": "OpenAI 공식",
-     "title": "글로벌 선거 후 보고서",
-     "url": "https://openai.com/index/global-post-election-report",
-     "at": "2026-12-18 02:00",
-     "desc": "OpenAI는 2026년에 ChatGPT가 유권자들이 신뢰할 수 있는 정보를 찾는 데 어떻게 도움이 되었는지 살펴봅니다. 이 보고서는 AI 오용을 방지하고 선거 시스템을 보호하기 위한 노력을 다룹니다.",
-     "title_en": "Global post-election report",
-     "desc_en": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
-    },
-    {
-     "tier": 1,
-     "source": "구글 딥마인드 블로그",
-     "title": "Gemini Live 1 및 Gemini Live Duplex 1로 자연스러운 대화의 한계를 뛰어넘다",
-     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-     "at": "2026-12-17 05:03",
-     "desc": "",
-     "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
-    },
-    {
-     "tier": 1,
-     "source": "구글 딥마인드 블로그",
-     "title": "Gemini Titanium으로 최첨단 사이버 방어를 강화합니다",
-     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-     "at": "2026-12-17 01:00",
-     "desc": "",
-     "title_en": "Advancing frontier cyber defense with Gemini Titanium"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218579",
-     "at": "2026-12-18 02:42",
-     "desc": "바이트댄스가 동영상 생성 모델 '시댄스(Seedance) 2.6'을 공개했다. 최대 8K 텍스처를 지원하는 3D 생성 모델 '시드3D(Seed3D) 3.0'도 출시하며 전문 콘텐츠 제작 기능을 강화하고 있다.바이트댄스는 16일(현지시간) 중국 상하이에서 열린 볼케이노 엔진 콘퍼런스에서 시댄스 2.6을 공개했다.고품질 영상 제작을 위한 플래그십과 빠른 영상…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "구글, 판단 전용 AI '제미나이 디시전 2' 공개...성능 높이고 가격 유지",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218570",
-     "at": "2026-12-18 00:57",
-     "desc": "구글이 답변을 문장으로 생성하는 대신 정해진 질문에 대한 판단 결과를 확률이나 점수로 반환하는 AI 모델의 신제품을 공개했다. 지난달 첫 모델 출시 이후 구글 내부와 외부 개발자들의 누적 판단 요청이 300억건을 넘어선 가운데 성능과 속도를 높인 후속 모델을 내놓았다.구글은 15일(현지시간) 공식 블로그를 통해 멀티모달 판단 전용 모델 '제미나이 디시전…"
-    },
-    {
-     "tier": 2,
-     "source": "AI타임스",
-     "title": "앤트로픽, 미공개 '페이블 넥스트' 포착...\"오퍼스 넥스트보다 뛰어나\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218545",
-     "at": "2026-12-17 20:51",
-     "desc": "앤트로픽의 차세대 AI 모델로 추정되는 '페이블 넥스트(Fable Next)'의 테스트 결과가 공개됐다. 지난달 포착된 미공개 모델 '오퍼스 넥스트(Opus Next)'를 능가한다는 평가와 함께 역대 최대 규모의 미공개 모델 테스트가 진행 중이라는 증언도 나왔다.AI 전문 매체 테스팅카탈로그는 16일(현지시간) 일부 클로드 코드 사용자가 '페이블…"
     }
    ]
   }
